@@ -150,8 +150,10 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
   .fun-tx{grid-column:1 / -1;text-align:left;padding-left:72pt}
   .passo .n{font-size:22pt}
   .card[style*="span 3"]{grid-column:span 1 !important}
-  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
   table{min-width:560px}
+  .card,.blk,.grid,.grid>*{min-width:0;max-width:100%}
+  html,body{overflow-x:hidden}
   .kpi6{grid-template-columns:1fr 1fr}
 </style>
 </head>
