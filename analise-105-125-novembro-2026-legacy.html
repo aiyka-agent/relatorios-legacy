@@ -17,26 +17,7 @@
   --thead:#10223D; --ok:#22C55E; --warn:#F59E0B; --bad:#F04545;
 }
 @page{size:900pt 1273pt;margin:0}
-@media screen{
-  body{width:100%;max-width:1200px;margin:0 auto}
-  .page{padding:32px 24px 40px}
-  html{scroll-behavior:smooth}
-}
-@media screen and (max-width:900px){
-  .g3,.g2{grid-template-columns:1fr}
-  .head{flex-direction:column;gap:18pt}
-  .head > div:last-child{text-align:left !important}
-  .head > div:last-child .small{text-align:left !important;max-width:100% !important}
-  .foot{flex-direction:column;gap:20pt}
-  .foot > div:last-child{text-align:left !important;max-width:100% !important}
-  h1{font-size:26pt}
-  .fun-row{grid-template-columns:72pt 1fr;row-gap:4pt}
-  .fun-tx{grid-column:1 / -1;text-align:left;padding-left:72pt}
-  .passo .n{font-size:22pt}
-  .card[style*="span 3"]{grid-column:span 1 !important}
-  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  table{min-width:560px}
-  .kpi6{grid-template-columns:1fr 1fr}
+
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#010816}
@@ -152,6 +133,26 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 .nota{margin-top:9pt;font-size:8.2pt;color:var(--txt3);line-height:1.5}
 .foot{margin-top:34pt;padding-top:18pt;border-top:1px solid var(--bd);display:flex;
   justify-content:space-between;gap:30pt}
+@media screen{
+  body{width:100%;max-width:1200px;margin:0 auto}
+  .page{padding:32px 24px 40px}
+  html{scroll-behavior:smooth}
+}
+@media screen and (max-width:900px){
+  .g3,.g2{grid-template-columns:1fr}
+  .head{flex-direction:column;gap:18pt}
+  .head > div:last-child{text-align:left !important}
+  .head > div:last-child .small{text-align:left !important;max-width:100% !important}
+  .foot{flex-direction:column;gap:20pt}
+  .foot > div:last-child{text-align:left !important;max-width:100% !important}
+  h1{font-size:26pt}
+  .fun-row{grid-template-columns:72pt 1fr;row-gap:4pt}
+  .fun-tx{grid-column:1 / -1;text-align:left;padding-left:72pt}
+  .passo .n{font-size:22pt}
+  .card[style*="span 3"]{grid-column:span 1 !important}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{min-width:560px}
+  .kpi6{grid-template-columns:1fr 1fr}
 </style>
 </head>
 <body>
