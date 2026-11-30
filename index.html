@@ -128,10 +128,15 @@ tbody td{padding:8.5pt 11pt;text-align:right;border-bottom:1px solid rgba(255,25
 tbody td:first-child{text-align:left;color:var(--txt2);min-width:150pt}
 /* tabela larga de criativos: cabe inteira na margem */
 .t-wide table{width:100%;table-layout:fixed}
-.t-wide th,.t-wide td{padding:7pt 5pt;font-size:9.5pt;text-align:center;vertical-align:middle;word-break:normal}
-.t-wide th{font-size:7.2pt;letter-spacing:.04em}
-.t-wide td:first-child,.t-wide th:first-child{text-align:left;width:25%;min-width:0;padding-left:10pt;font-size:9.3pt;line-height:1.3}
-.t-wide .chip{font-size:7.2pt;padding:2.5pt 6pt;white-space:nowrap}
+.t-wide th,.t-wide td{padding:7pt 3pt;font-size:9.1pt;text-align:center;vertical-align:middle;white-space:nowrap}
+.t-wide th{font-size:6.9pt;letter-spacing:.03em}
+.t-wide td:first-child,.t-wide th:first-child{text-align:left;padding-left:10pt;padding-right:8pt;
+  font-size:9.1pt;line-height:1.3;white-space:normal;min-width:0}
+.t-wide .chip{font-size:7pt;padding:2.5pt 5.5pt;white-space:nowrap}
+/* larguras fixas: nome, gasto, mql, cpmql, rm, c/rm, rr, vendas, c/venda, faturamento, roas, decisao */
+.t-wide col.c-nome{width:23.5%} .t-wide col.c-din{width:8.2%}  .t-wide col.c-num{width:4.6%}
+.t-wide col.c-cpm{width:8.4%}   .t-wide col.c-fat{width:9.4%}  .t-wide col.c-roas{width:5.6%}
+.t-wide col.c-dec{width:9.6%}
 tbody tr:last-child td{border-bottom:none}
 tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 
@@ -542,8 +547,9 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 <div class="faixa">Criativos da 105 <span class="sep">·</span> topo ao fundo do funil</div>
 <div class="card">
   <div class="tablewrap t-wide"><table>
+    <colgroup><col class="c-nome"><col class="c-din"><col class="c-num"><col class="c-cpm"><col class="c-num"><col class="c-din"><col class="c-num"><col class="c-num"><col class="c-din"><col class="c-fat"><col class="c-roas"><col class="c-dec"></colgroup>
     <thead>
-      <tr><th>Anúncio</th><th>Gasto</th><th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo/RM</th><th>RR</th><th>Vendas</th><th>Custo/venda</th><th>Faturamento</th><th>ROAS</th><th>Decisão</th></tr>
+      <tr><th>Anúncio</th><th>Gasto</th><th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo/<br>RM</th><th>RR</th><th>Vendas</th><th>Custo/<br>venda</th><th>Fatura-<br>mento</th><th>ROAS</th><th>Decisão</th></tr>
     </thead>
     <tbody>
       <tr class="tot"><td>1294 - POR QUE TOMAM O MOUNJARO</td><td>R$ 36.620</td><td>375</td><td>R$ 97,65</td><td>87</td><td>R$ 421</td><td>64</td><td>9</td><td>R$ 4.069</td><td>R$ 85.000</td><td>2,32</td><td><span class="chip c-ok">Manter</span></td></tr>
@@ -569,8 +575,9 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 <div class="faixa">Criativos da 125 <span class="sep">·</span> topo ao fundo do funil</div>
 <div class="card">
   <div class="tablewrap t-wide"><table>
+    <colgroup><col class="c-nome"><col class="c-din"><col class="c-num"><col class="c-cpm"><col class="c-num"><col class="c-din"><col class="c-num"><col class="c-num"><col class="c-din"><col class="c-fat"><col class="c-roas"><col class="c-dec"></colgroup>
     <thead>
-      <tr><th>Anúncio</th><th>Gasto</th><th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo/RM</th><th>RR</th><th>Vendas</th><th>Custo/venda</th><th>Faturamento</th><th>ROAS</th><th>Decisão</th></tr>
+      <tr><th>Anúncio</th><th>Gasto</th><th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo/<br>RM</th><th>RR</th><th>Vendas</th><th>Custo/<br>venda</th><th>Fatura-<br>mento</th><th>ROAS</th><th>Decisão</th></tr>
     </thead>
     <tbody>
       <tr class="tot"><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>R$ 24.786</td><td>489</td><td>R$ 50,69</td><td>28</td><td>R$ 885</td><td>22</td><td>4</td><td>R$ 6.197</td><td>R$ 82.000</td><td>3,31</td><td><span class="chip c-ok">Escalar</span></td></tr>
