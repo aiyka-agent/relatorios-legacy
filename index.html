@@ -86,7 +86,20 @@ h3{font-family:'Urbanist',sans-serif;font-weight:700;font-size:12.5pt}
 .bar .fill.ok{background:linear-gradient(90deg,#15803d,#22C55E)}
 .bar .fill.warn{background:linear-gradient(90deg,#b45309,#F59E0B)}
 .bar .fill.bad{background:linear-gradient(90deg,#b91c1c,#F04545)}
-.bar .mark{position:absolute;top:-3pt;bottom:-3pt;width:1.6pt;background:#fff;border-radius:2pt}
+.bar .mark{position:absolute;top:-3.5pt;bottom:-3.5pt;width:1.6pt;background:#E8EDF5;border-radius:2pt;box-shadow:0 0 0 1.5pt rgba(1,8,22,.75)}
+.bar .mark .mklbl{position:absolute;top:-10.5pt;left:50%;transform:translateX(-50%);font-size:6.4pt;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--txt3);white-space:nowrap;font-weight:600}
+.fill.neu{background:#3B4A63}
+table.vs td,table.vs th{text-align:center;font-size:11.2pt;padding:7.5pt 10pt}
+table.vs td.met{text-align:left;color:var(--txt2);font-size:10.4pt;min-width:150pt}
+table.vs tbody td{font-weight:600;color:#fff}
+table.vs tbody tr:nth-child(even){background:rgba(255,255,255,.022)}
+table.vs td.win{color:var(--ok);font-weight:700}
+table.vs td.win::after{content:'';display:inline-block;width:4.5pt;height:4.5pt;border-radius:50%;
+  background:var(--ok);margin-left:5pt;vertical-align:middle}
+table.vs th .cp{display:block;font-size:14pt;font-weight:700;color:#fff;letter-spacing:0;font-family:var(--ft)}
+table.vs th .cps{display:block;font-size:7.6pt;color:var(--txt3);font-weight:500;letter-spacing:.05em;margin-top:1pt}
+.blk .bar{margin-top:13pt}
 .chip{display:inline-block;font-size:7.4pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
   padding:3pt 8pt;border-radius:999pt;white-space:nowrap}
 .c-ok{background:rgba(34,197,94,.14);color:#4ade80;border:1px solid rgba(34,197,94,.35)}
@@ -216,25 +229,23 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">MQLs no mês</div>
     <div class="val">977</div>
     <div class="meta">Meta do mês: 533</div>
-    <div class="bar"><div class="fill ok" style="width:100%"></div><div class="mark" style="left:52.8%"></div></div>
+    <div class="bar"><div class="fill ok" style="width:94.3%"></div><div class="mark" style="left:51.5%"><span class="mklbl">meta</span></div></div>
     <div class="blkfoot"><span class="small">Esperado até hoje: 516</span><span class="chip c-ok">189% do ritmo</span></div>
   </div>
 
   <div class="blk">
     <div class="name">CPMQL</div>
     <div class="val">R$ 78,41</div>
-    <div class="meta">Meta do mês: R$ 150,00</div>
-    <div class="bar" style="margin-bottom:4pt"><div class="fill ok" style="width:52.3%"></div></div>
-    <div class="small" style="margin-bottom:3pt">Realizado</div>
-    <div class="bar" style="margin-top:0"><div class="fill" style="width:100%;background:#6B7890"></div></div>
-    <div class="blkfoot"><span class="small">Meta · menor é melhor</span><span class="chip c-ok">48% abaixo</span></div>
+    <div class="meta">Teto do mês: R$ 150,00</div>
+    <div class="bar"><div class="fill ok" style="width:49.3%"></div><div class="mark" style="left:94.3%"><span class="mklbl">teto</span></div></div>
+    <div class="blkfoot"><span class="small">Derivado da BP · menor é melhor</span><span class="chip c-ok">48% abaixo</span></div>
   </div>
 
   <div class="blk">
     <div class="name">Investimento</div>
     <div class="val">R$ 76.611</div>
-    <div class="meta">Meta do mês: R$ 80.000</div>
-    <div class="bar"><div class="fill" style="width:95.8%"></div><div class="mark" style="left:96.7%"></div></div>
+    <div class="meta">Teto do mês: R$ 80.000</div>
+    <div class="bar"><div class="fill ok" style="width:90.3%"></div><div class="mark" style="left:94.3%"><span class="mklbl">teto</span></div></div>
     <div class="blkfoot"><span class="small">Esperado até hoje: R$ 77.333</span><span class="chip c-ok">No trilho</span></div>
   </div>
 
@@ -242,7 +253,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">Reuniões marcadas</div>
     <div class="val">200</div>
     <div class="meta">Meta do mês: 133</div>
-    <div class="bar"><div class="fill ok" style="width:100%"></div><div class="mark" style="left:64.5%"></div></div>
+    <div class="bar"><div class="fill ok" style="width:94.3%"></div><div class="mark" style="left:62.7%"><span class="mklbl">meta</span></div></div>
     <div class="blkfoot"><span class="small">Esperado até hoje: 129</span><span class="chip c-ok">155% do ritmo</span></div>
   </div>
 
@@ -250,7 +261,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">Reuniões realizadas</div>
     <div class="val">140</div>
     <div class="meta">Meta do mês: 80</div>
-    <div class="bar"><div class="fill ok" style="width:100%"></div><div class="mark" style="left:55%"></div></div>
+    <div class="bar"><div class="fill ok" style="width:94.3%"></div><div class="mark" style="left:53.9%"><span class="mklbl">meta</span></div></div>
     <div class="blkfoot"><span class="small">Esperado até hoje: 77</span><span class="chip c-ok">182% do ritmo</span></div>
   </div>
 
@@ -258,37 +269,31 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">Vendas</div>
     <div class="val">21</div>
     <div class="meta">Meta do mês: 24</div>
-    <div class="bar"><div class="fill warn" style="width:87.5%"></div><div class="mark" style="left:95.8%"></div></div>
+    <div class="bar"><div class="fill warn" style="width:82.5%"></div><div class="mark" style="left:94.3%"><span class="mklbl">meta</span></div></div>
     <div class="blkfoot"><span class="small">Esperado até hoje: 23</span><span class="chip c-warn">91% do ritmo</span></div>
   </div>
 
   <div class="blk">
     <div class="name">Custo por reunião marcada</div>
     <div class="val">R$ 383</div>
-    <div class="meta">Referência: R$ 601</div>
-    <div class="bar" style="margin-bottom:4pt"><div class="fill ok" style="width:63.7%"></div></div>
-    <div class="small" style="margin-bottom:3pt">Realizado</div>
-    <div class="bar" style="margin-top:0"><div class="fill" style="width:100%;background:#6B7890"></div></div>
+    <div class="meta">Teto do mês: R$ 601</div>
+    <div class="bar"><div class="fill ok" style="width:60.1%"></div><div class="mark" style="left:94.3%"><span class="mklbl">teto</span></div></div>
     <div class="blkfoot"><span class="small">Derivado da BP · menor é melhor</span><span class="chip c-ok">36% abaixo</span></div>
   </div>
 
   <div class="blk">
     <div class="name">Custo por reunião realizada</div>
     <div class="val">R$ 547</div>
-    <div class="meta">Referência: R$ 1.000</div>
-    <div class="bar" style="margin-bottom:4pt"><div class="fill ok" style="width:54.7%"></div></div>
-    <div class="small" style="margin-bottom:3pt">Realizado</div>
-    <div class="bar" style="margin-top:0"><div class="fill" style="width:100%;background:#6B7890"></div></div>
+    <div class="meta">Teto do mês: R$ 1.000</div>
+    <div class="bar"><div class="fill ok" style="width:51.6%"></div><div class="mark" style="left:94.3%"><span class="mklbl">teto</span></div></div>
     <div class="blkfoot"><span class="small">Derivado da BP · menor é melhor</span><span class="chip c-ok">45% abaixo</span></div>
   </div>
 
   <div class="blk">
     <div class="name">Custo por venda</div>
     <div class="val">R$ 3.648</div>
-    <div class="meta">Referência: R$ 3.333</div>
-    <div class="bar" style="margin-bottom:4pt"><div class="fill warn" style="width:100%"></div></div>
-    <div class="small" style="margin-bottom:3pt">Realizado</div>
-    <div class="bar" style="margin-top:0"><div class="fill" style="width:91.4%;background:#6B7890"></div></div>
+    <div class="meta">Teto do mês: R$ 3.333</div>
+    <div class="bar"><div class="fill warn" style="width:94.3%"></div><div class="mark" style="left:86.2%"><span class="mklbl">teto</span></div></div>
     <div class="blkfoot"><span class="small">Derivado da BP · menor é melhor</span><span class="chip c-warn">9% acima</span></div>
   </div>
 
@@ -296,7 +301,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">Leads</div>
     <div class="val">1.990</div>
     <div class="meta">A BP não traz meta de lead</div>
-    <div class="bar"><div class="fill" style="width:100%"></div></div>
+    <div class="bar"><div class="fill neu" style="width:100%"></div></div>
     <div class="blkfoot"><span class="small">Sem referência de meta</span><span class="chip c-neu">Sem meta</span></div>
   </div>
 
@@ -304,7 +309,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">CPL</div>
     <div class="val">R$ 38,50</div>
     <div class="meta">A BP não traz meta de CPL</div>
-    <div class="bar"><div class="fill" style="width:100%"></div></div>
+    <div class="bar"><div class="fill neu" style="width:100%"></div></div>
     <div class="blkfoot"><span class="small">Sem referência de meta</span><span class="chip c-neu">Sem meta</span></div>
   </div>
 
@@ -312,7 +317,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     <div class="name">Faturamento</div>
     <div class="val">R$ 246.800</div>
     <div class="meta">Meta do mês: R$ 216.000</div>
-    <div class="bar"><div class="fill ok" style="width:100%"></div><div class="mark" style="left:96.7%"></div></div>
+    <div class="bar"><div class="fill ok" style="width:94.3%"></div><div class="mark" style="left:82.6%"><span class="mklbl">meta</span></div></div>
     <div class="blkfoot"><span class="small">Esperado até hoje: R$ 208.800</span><span class="chip c-ok">118% do ritmo</span></div>
   </div>
 
@@ -369,53 +374,33 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 </div>
 
 <div class="faixa">Campanhas lado a lado <span class="sep">·</span> topo e fundo de funil</div>
-<div class="grid g2">
-
-  <div class="card">
-    <div class="camp-head">
-      <div><div class="lbl-mut">Legado Empresarial</div>
-        <h3 style="margin-top:3pt">105 · [Legado] [CAD] [CBO]</h3></div>
-      <span class="chip c-ok">ROAS 3,17</span>
-    </div>
-    <div class="kpi6">
-      <div><div class="k">Investimento</div><div class="v">R$ 50.999</div></div>
-      <div><div class="k">MQL</div><div class="v">472</div></div>
-      <div><div class="k">CPMQL</div><div class="v">R$ 108,05</div></div>
-      <div><div class="k">Reuniões marcadas</div><div class="v">127</div></div>
-      <div><div class="k">Custo por RM</div><div class="v">R$ 402</div></div>
-      <div><div class="k">Reuniões realizadas</div><div class="v">97</div></div>
-      <div><div class="k">Vendas</div><div class="v">15</div></div>
-      <div><div class="k">Custo por venda</div><div class="v">R$ 3.400</div></div>
-      <div><div class="k">Faturamento</div><div class="v">R$ 161.800</div></div>
-    </div>
-    <div class="leitura">
-      MQL caro que converte bem. Responde por 15 das 19 vendas do mês com dois terços da verba.
-    </div>
+<div class="card">
+  <div class="tablewrap"><table class="vs">
+    <thead>
+      <tr><th style="text-align:left">Métrica</th>
+          <th><span class="cp">105</span><span class="cps">Legado Empresarial</span></th>
+          <th><span class="cp">125</span><span class="cps">Black Legacy</span></th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="met">Investimento</td><td>R$ 50.999</td><td>R$ 25.612</td></tr>
+      <tr><td class="met">MQL</td><td>472</td><td>505</td></tr>
+      <tr><td class="met">CPMQL</td><td>R$ 108,05</td><td class="win">R$ 50,72</td></tr>
+      <tr><td class="met">Reuniões marcadas</td><td>127</td><td>29</td></tr>
+      <tr><td class="met">Custo por RM</td><td class="win">R$ 402</td><td>R$ 883</td></tr>
+      <tr><td class="met">Reuniões realizadas</td><td>97</td><td>22</td></tr>
+      <tr><td class="met">Vendas</td><td>15</td><td>4</td></tr>
+      <tr><td class="met">Custo por venda</td><td class="win">R$ 3.400</td><td>R$ 6.403</td></tr>
+      <tr><td class="met">Faturamento</td><td>R$ 161.800</td><td>R$ 82.000</td></tr>
+      <tr><td class="met">ROAS</td><td>3,17</td><td>3,20</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota" style="margin-top:12pt">
+    Destaque marca a campanha com melhor resultado naquela linha. São produtos diferentes, com réguas de MQL
+    diferentes: a 105 conta faturamento de 71 mil ou mais e a 125 conta o evento Lead_ie com 51 mil ou mais.
+    Custo por agendamento é o custo por RM.
   </div>
-
-  <div class="card">
-    <div class="camp-head">
-      <div><div class="lbl-mut">Black Legacy</div>
-        <h3 style="margin-top:3pt">125 · [ACADEMY] [CAD] [CBO]</h3></div>
-      <span class="chip c-ok">ROAS 3,20</span>
-    </div>
-    <div class="kpi6">
-      <div><div class="k">Investimento</div><div class="v">R$ 25.612</div></div>
-      <div><div class="k">MQL</div><div class="v">505</div></div>
-      <div><div class="k">CPMQL</div><div class="v">R$ 50,72</div></div>
-      <div><div class="k">Reuniões marcadas</div><div class="v">29</div></div>
-      <div><div class="k">Custo por RM</div><div class="v">R$ 883</div></div>
-      <div><div class="k">Reuniões realizadas</div><div class="v">22</div></div>
-      <div><div class="k">Vendas</div><div class="v">4</div></div>
-      <div><div class="k">Custo por venda</div><div class="v">R$ 6.403</div></div>
-      <div><div class="k">Faturamento</div><div class="v">R$ 82.000</div></div>
-    </div>
-    <div class="leitura">
-      MQL barato que converte mal. Gera mais MQL que a 105 e marca um quarto das reuniões.
-    </div>
-  </div>
-
 </div>
+
 <div class="card card-glow" style="margin-top:14pt">
   <div class="sinal"><div class="dot d-warn"></div><div>
     <b>CPMQL barato não significa venda barata</b>
