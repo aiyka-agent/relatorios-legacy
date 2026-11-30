@@ -2,6 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
 <title>Análise 105 e 125 · Novembro 2026 · Legacy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,6 +17,27 @@
   --thead:#10223D; --ok:#22C55E; --warn:#F59E0B; --bad:#F04545;
 }
 @page{size:900pt 1273pt;margin:0}
+@media screen{
+  body{width:100%;max-width:1200px;margin:0 auto}
+  .page{padding:32px 24px 40px}
+  html{scroll-behavior:smooth}
+}
+@media screen and (max-width:900px){
+  .g3,.g2{grid-template-columns:1fr}
+  .head{flex-direction:column;gap:18pt}
+  .head > div:last-child{text-align:left !important}
+  .head > div:last-child .small{text-align:left !important;max-width:100% !important}
+  .foot{flex-direction:column;gap:20pt}
+  .foot > div:last-child{text-align:left !important;max-width:100% !important}
+  h1{font-size:26pt}
+  .fun-row{grid-template-columns:72pt 1fr;row-gap:4pt}
+  .fun-tx{grid-column:1 / -1;text-align:left;padding-left:72pt}
+  .passo .n{font-size:22pt}
+  .card[style*="span 3"]{grid-column:span 1 !important}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{min-width:560px}
+  .kpi6{grid-template-columns:1fr 1fr}
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#010816}
 html,body{min-height:100%}
@@ -397,7 +421,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 <div class="grid g2">
   <div class="card">
     <h3 style="margin-bottom:12pt">105 · Legado</h3>
-    <table>
+    <div class="tablewrap"><table>
       <thead><tr><th>Métrica</th><th>16 a 22/11</th><th>23 a 29/11</th></tr></thead>
       <tbody>
         <tr><td>Investimento</td><td>R$ 11.019</td><td>R$ 11.142</td></tr>
@@ -407,7 +431,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
         <tr class="tot"><td>CPMQL</td><td>R$ 96,66</td><td>R$ 134,25</td></tr>
         <tr><td>Lead &gt; MQL</td><td>65,1%</td><td>67,5%</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <div class="leitura">
       Mesma verba, 52 leads a menos e CPMQL 39% maior. O CTR saiu de 1,4% a 1,5% para 1,01% a 1,17%
       com o CPM estável em R$ 77 a R$ 80. Causa provável: fadiga de criativo, não encarecimento de leilão.
@@ -415,7 +439,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
   </div>
   <div class="card">
     <h3 style="margin-bottom:12pt">125 · Black Legacy</h3>
-    <table>
+    <div class="tablewrap"><table>
       <thead><tr><th>Métrica</th><th>16 a 22/11</th><th>23 a 29/11</th></tr></thead>
       <tbody>
         <tr><td>Investimento</td><td>R$ 5.319</td><td>R$ 5.527</td></tr>
@@ -425,7 +449,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
         <tr class="tot"><td>CPMQL</td><td>R$ 50,18</td><td>R$ 47,65</td></tr>
         <tr><td>Lead &gt; MQL</td><td>43,3%</td><td>43,1%</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <div class="leitura">
       Estável e melhorando de leve em todas as linhas. Não há sinal de fadiga no período.
       É onde existe folga para testar escala, se o fundo de funil da 125 confirmar.
@@ -435,7 +459,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 
 <div class="faixa">Quadro completo <span class="sep">·</span> 01 a 29 de novembro</div>
 <div class="card">
-  <table>
+  <div class="tablewrap"><table>
     <thead>
       <tr><th>Métrica</th><th>105 · Legado</th><th>125 · Black</th><th>Somadas</th><th>Referência</th><th>Status</th></tr>
     </thead>
@@ -460,7 +484,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
       <tr><td>Faturamento</td><td>sem dados</td><td>sem dados</td><td>R$ 246.800</td><td>R$ 208.800 até hoje</td><td><span class="chip c-ok">118%</span></td></tr>
       <tr><td>ROAS</td><td>sem dados</td><td>sem dados</td><td>3,22</td><td>5,2 (a conferir)</td><td><span class="chip c-warn">A conferir</span></td></tr>
     </tbody>
-  </table>
+  </table></div>
   <div class="nota">
     As linhas marcadas como sem dados não estão separadas por campanha porque o fundo de funil vem da BP,
     que consolida 105 e 125. A separação existe no Sales Ops Hub, que hoje não está acessível para a Aiyka.
@@ -481,13 +505,13 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
   <div class="grid g2" style="margin-top:16pt">
     <div class="blk">
       <div class="name">105 · fadiga do 1294 em curso</div>
-      <table style="margin-top:10pt">
+      <div class="tablewrap"><table style="margin-top:10pt">
         <thead><tr><th>Janela</th><th>CPMQL</th><th>CTR</th></tr></thead>
         <tbody>
           <tr><td>16 a 22/11</td><td>R$ 101,61</td><td>2,05%</td></tr>
           <tr class="tot"><td>23 a 29/11</td><td>R$ 144,53</td><td>1,77%</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <div class="leitura" style="font-size:9pt">
         A deterioração da campanha inteira é este anúncio. CPM estável, CTR em queda: é criativo cansando,
         não encarecimento de leilão.
@@ -495,13 +519,13 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
     </div>
     <div class="blk">
       <div class="name">125 · o 1275 segue estável</div>
-      <table style="margin-top:10pt">
+      <div class="tablewrap"><table style="margin-top:10pt">
         <thead><tr><th>Janela</th><th>CPMQL</th><th>CTR</th></tr></thead>
         <tbody>
           <tr><td>16 a 22/11</td><td>R$ 50,12</td><td>2,48%</td></tr>
           <tr class="tot"><td>23 a 29/11</td><td>R$ 52,63</td><td>2,60%</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <div class="leitura" style="font-size:9pt">
         Mesmo risco estrutural da 105, sem sinal de fadiga no período. Vale ter substitutos prontos antes
         de precisar deles.
@@ -512,7 +536,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 
 <div class="faixa">Criativos da 105 <span class="sep">·</span> 01 a 29 de novembro</div>
 <div class="card">
-  <table>
+  <div class="tablewrap"><table>
     <thead>
       <tr><th>Anúncio</th><th>Gasto</th><th>MQL</th><th>CPMQL</th><th>CPMQL 16 a 22</th><th>CPMQL 23 a 29</th><th>Decisão</th></tr>
     </thead>
@@ -527,7 +551,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
       <tr><td>1293 · IMPOSTO · IMG · I.A</td><td>R$ 42</td><td>0</td><td>—</td><td>—</td><td>—</td><td><span class="chip c-neu">Esperar</span></td></tr>
       <tr><td>1235 · EXECUTORIA · VID · MATHEUS</td><td>R$ 0</td><td>0</td><td>—</td><td>—</td><td>—</td><td><span class="chip c-neu">Sem gasto</span></td></tr>
     </tbody>
-  </table>
+  </table></div>
   <div class="nota">
     Decisões pela escada de troca da 105 e 125, contra a meta de CPMQL de R$ 150 da BP, parando no primeiro gatilho.
     Anúncio com gasto abaixo de 3x a meta (R$ 450) e zero MQL entra como Esperar, não como Pausar.<br>
@@ -538,7 +562,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
 
 <div class="faixa">Criativos da 125 <span class="sep">·</span> 01 a 29 de novembro</div>
 <div class="card">
-  <table>
+  <div class="tablewrap"><table>
     <thead>
       <tr><th>Anúncio</th><th>Gasto</th><th>MQL</th><th>CPMQL</th><th>CPMQL 16 a 22</th><th>CPMQL 23 a 29</th><th>Decisão</th></tr>
     </thead>
@@ -551,7 +575,7 @@ tbody tr.tot td{font-weight:700;background:rgba(65,133,244,.08)}
       <tr><td>1273 · BLACKFRIDAY · VID · CLAILTON</td><td>R$ 27</td><td>0</td><td>—</td><td>—</td><td>—</td><td><span class="chip c-neu">Esperar</span></td></tr>
       <tr><td>1270 · BLACKFRIDAY · VID · CLAILTON</td><td>R$ 21</td><td>0</td><td>—</td><td>—</td><td>—</td><td><span class="chip c-neu">Esperar</span></td></tr>
     </tbody>
-  </table>
+  </table></div>
   <div class="nota">
     Nenhum criativo da 125 está em fadiga. Os dois anúncios gerados por I.A (1282 e 1284) tiveram alta de CTR
     na última semana, mas com volume baixo demais para conclusão.<br>
