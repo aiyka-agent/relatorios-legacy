@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Dossiê de Mídia Paga · Novembro 2026 · Legacy</title>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#010816;--card:#0B1527;--card2:#0E1B30;--line:#1B2740;--txt:#E8EDF5;--txt2:#A9B6CC;
+      --txt3:#6B7890;--azul:#4185F4;--ok:#2BBF7E;--warn:#E8A33D;--bad:#E25757;
+      --ft:'Urbanist',sans-serif;--fb:'Red Hat Display',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--txt);font-family:var(--fb);padding:40px 20px 70px;
+     -webkit-font-smoothing:antialiased;line-height:1.5}
+.wrap{max-width:1200px;margin:0 auto}
+.voltar{display:inline-block;color:var(--txt3);text-decoration:none;font-size:12.5px;margin-bottom:22px}
+.voltar:hover{color:var(--azul)}
+.capa{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:8px}
+.marca{font-family:var(--ft);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+       color:var(--azul);font-weight:700;margin-bottom:11px}
+h1{font-family:var(--ft);font-size:34px;font-weight:800;letter-spacing:-.015em;line-height:1.12}
+.capa .sub{color:var(--txt2);font-size:14.5px;margin-top:10px;max-width:700px}
+.faixa{font-family:var(--ft);font-size:11px;letter-spacing:.17em;text-transform:uppercase;
+       font-weight:700;color:#fff;background:linear-gradient(90deg,#1D4F9E,#4185F4);
+       padding:9px 16px;border-radius:7px;margin:40px 0 15px}
+.sep{opacity:.5;margin:0 5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px 22px;margin-bottom:12px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--txt3);font-weight:700}
+.v{font-family:var(--ft);font-size:25px;font-weight:700;color:#fff;margin-top:5px;letter-spacing:-.01em}
+.v.sm{font-size:20px}
+.nt{color:var(--txt2);font-size:12px;margin-top:4px;line-height:1.45}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{font-family:var(--ft);font-size:9.3px;letter-spacing:.07em;text-transform:uppercase;color:var(--txt3);
+   font-weight:700;text-align:right;padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{text-align:right;padding:9px 7px;border-bottom:1px solid rgba(27,39,64,.55);color:var(--txt);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+tbody tr:hover{background:rgba(255,255,255,.022)}
+tr.tot td{font-weight:700;color:#fff;background:rgba(65,133,244,.055)}
+tr.div td{border-bottom:1px solid var(--line)}
+.cc{display:inline-block;font-size:8.6px;font-weight:700;letter-spacing:.06em;padding:1.5px 5px;
+    border-radius:20px;background:rgba(65,133,244,.16);color:#7FB0FF;margin-left:7px;vertical-align:1px}
+.up{color:var(--ok);font-weight:600}.dn{color:var(--bad);font-weight:600}.nd{color:var(--txt3)}
+.chip{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+      padding:3px 8px;border-radius:30px;white-space:nowrap}
+.c-ok{background:rgba(43,191,126,.15);color:#4FD6A0}
+.c-warn{background:rgba(232,163,61,.15);color:#F0BC6E}
+.c-bad{background:rgba(226,87,87,.15);color:#F08585}
+.c-neu{background:rgba(107,120,144,.15);color:#9AA8BF}
+.ev{display:flex;gap:11px;margin-bottom:13px;align-items:flex-start}
+.ev .dia{font-family:var(--ft);font-size:10px;font-weight:700;color:var(--azul);letter-spacing:.06em;
+         background:rgba(65,133,244,.12);padding:3px 8px;border-radius:5px;flex:none;margin-top:2px;min-width:52px;text-align:center}
+.ev b{font-size:13.5px;color:#fff;font-weight:700}
+.ev .d{color:var(--txt2);font-size:12.6px;margin-top:3px;line-height:1.5}
+.lead{font-family:var(--ft);font-size:16.5px;font-weight:700;color:#fff;margin-bottom:7px;line-height:1.3}
+.p{color:var(--txt2);font-size:13.2px;line-height:1.62}
+.p + .lead{margin-top:19px}
+.nota{color:var(--txt3);font-size:11.3px;line-height:1.6;margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}
+.barra{height:7px;background:#16233C;border-radius:4px;overflow:hidden;margin-top:9px}
+.barra i{display:block;height:100%;border-radius:4px;background:var(--azul)}
+.barra i.ok{background:var(--ok)}.barra i.warn{background:var(--warn)}
+.rod{margin-top:46px;padding-top:22px;border-top:1px solid var(--line);color:var(--txt3);
+     font-size:11.3px;line-height:1.75;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.alvo{display:flex;gap:11px;align-items:flex-start;margin-bottom:14px}
+.num{font-family:var(--ft);font-size:12px;font-weight:800;color:#fff;background:var(--azul);
+     width:23px;height:23px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.num.w{background:var(--warn)}.num.b{background:var(--bad)}
+@media(max-width:860px){.g4,.g3,.g2{grid-template-columns:1fr 1fr}h1{font-size:26px}
+  body{padding:28px 14px 50px}.v{font-size:21px}}
+@media(max-width:560px){.g4,.g3,.g2{grid-template-columns:1fr}table{font-size:11.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="voltar" href="../">← Todos os relatórios</a>
+
+<div class="capa">
+  <div class="marca">Legacy Executoria</div>
+  <h1>Dossiê de Mídia Paga · Novembro 2026</h1>
+  <div class="sub">
+    Consolidado do mês com a evolução de setembro a novembro. Campanhas 105 (Legado) e 125 (Black Legacy),
+    período de 01 a 29/11/2026.
+  </div>
+</div>
+
+<div class="faixa">Evolução da mídia paga <span class="sep">·</span> setembro a novembro 2026</div>
+<div class="card">
+  <div class="tablewrap"><table>
+    <thead><tr><th>Métrica</th><th>Setembro</th><th>Outubro</th><th>Novembro</th><th>Nov vs Out</th><th>Nov vs Set</th></tr></thead>
+    <tbody>
+      <tr><td>Investimento</td><td>R$ 60.816</td><td>R$ 79.949</td><td>R$ 76.611</td><td class="up">-4,2%</td><td class="dn">+26,0%</td></tr>
+      <tr><td>Leads</td><td>327</td><td>984</td><td>1.990</td><td class="up">+102,2%</td><td class="up">+508,6%</td></tr>
+      <tr><td>CPL</td><td>R$ 162,22</td><td>R$ 69,94</td><td>R$ 38,50</td><td class="up">-45,0%</td><td class="up">-76,3%</td></tr>
+      <tr><td>Lead › MQL</td><td>68,5%</td><td>46,6%</td><td>49,1%</td><td class="up">+2,5 p.p.</td><td class="dn">-19,4 p.p.</td></tr>
+      <tr><td>MQL</td><td>224</td><td>459</td><td>977</td><td class="up">+112,9%</td><td class="up">+336,2%</td></tr>
+      <tr class="tot"><td>CPMQL</td><td>R$ 236,81</td><td>R$ 149,93</td><td>R$ 78,41</td><td class="up">-47,7%</td><td class="up">-66,9%</td></tr>
+      <tr><td>MQL › RM</td><td>43,3%</td><td>24,8%</td><td>16,0%</td><td class="dn">-8,8 p.p.</td><td class="dn">-27,3 p.p.</td></tr>
+      <tr><td>RM</td><td>97</td><td>114</td><td>156</td><td class="up">+36,8%</td><td class="up">+60,8%</td></tr>
+      <tr><td>Custo por RM</td><td>R$ 546,86</td><td>R$ 603,66</td><td>R$ 491,10</td><td class="up">-18,6%</td><td class="up">-10,2%</td></tr>
+      <tr><td>RM › RR</td><td>58,8%</td><td>66,7%</td><td>76,3%</td><td class="up">+9,6 p.p.</td><td class="up">+17,5 p.p.</td></tr>
+      <tr><td>RR</td><td>57</td><td>76</td><td>119</td><td class="up">+56,6%</td><td class="up">+108,8%</td></tr>
+      <tr><td>Custo por RR</td><td>R$ 930,62</td><td>R$ 905,49</td><td>R$ 643,79</td><td class="up">-28,9%</td><td class="up">-30,8%</td></tr>
+      <tr><td>RR › Venda</td><td>35,1%</td><td>25,0%</td><td>16,0%</td><td class="dn">-9,0 p.p.</td><td class="dn">-19,1 p.p.</td></tr>
+      <tr><td>Vendas</td><td>25</td><td>19</td><td>19</td><td class="nd">0,0%</td><td class="dn">-24,0%</td></tr>
+      <tr><td>Ticket médio</td><td>R$ 18.960</td><td>R$ 19.626</td><td>R$ 12.832</td><td class="dn">-34,6%</td><td class="dn">-32,3%</td></tr>
+      <tr><td>Faturamento</td><td>R$ 474.000</td><td>R$ 372.900</td><td>R$ 243.800</td><td class="dn">-34,6%</td><td class="dn">-48,6%</td></tr>
+      <tr class="tot"><td>ROAS</td><td>7,8x</td><td>5,4x</td><td>3,2x</td><td class="dn">-2,2x</td><td class="dn">-4,6x</td></tr>
+      <tr><td>Custo de mídia por venda</td><td>R$ 2.433</td><td>R$ 3.622</td><td>R$ 4.032</td><td class="dn">+11,3%</td><td class="dn">+65,7%</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota">
+    Setembro e outubro repetem os valores publicados nos dossiês anteriores. Novembro vem do mesmo recorte:
+    só mídia paga das campanhas 105 e 125, investimento pela planilha de mídia (conciliada com a BP) e fundo
+    de funil pelo Pipedrive, por entrada na etapa. Outubro somava R$ 79.949 incluindo o impulsionamento do
+    orgânico (R$ 11.132); novembro traz R$ 76.611 só das duas campanhas de captação.
+  </div>
+</div>
+
+<div class="faixa">Resumo do mês</div>
+<div class="card">
+  <div class="lead">Novembro foi o mês de maior volume e menor retorno da série</div>
+  <div class="p">
+    Com investimento praticamente igual ao de outubro (R$ 76,6 mil contra R$ 79,9 mil), o mês dobrou os leads
+    (1.990 contra 984), dobrou os MQLs (977 contra 459) e derrubou o CPMQL para R$ 78,41, o menor de 2026.
+    O fundo de funil também cresceu: 156 reuniões marcadas e 119 realizadas, os melhores números da série.<br><br>
+    O que não acompanhou foi a venda. Foram 19 vendas, o mesmo de outubro, com faturamento de R$ 243,8 mil
+    contra R$ 372,9 mil. O ROAS caiu de 5,4x para 3,2x e o custo de mídia por venda subiu para R$ 4.032.
+    A causa está em dois lugares: <b>RR › venda caiu de 25% para 16%</b> e <b>o ticket médio caiu de
+    R$ 19.626 para R$ 12.832</b>, reflexo da entrada da Black Legacy com ticket menor.
+  </div>
+</div>
+
+<div class="faixa">Principais acontecimentos <span class="sep">·</span> novembro 2026</div>
+<div class="card">
+  <div class="ev"><div class="dia">06/11</div><div>
+    <b>Entrou a série NEW LEGADO na 105</b>
+    <div class="d">Os criativos 1294 (POR QUE TOMAM O MOUNJARO) e 1295 (VOCE DOMINA SEU PRODUTO) subiram no mesmo dia.
+    O 1294 virou o principal anúncio da conta e terminou o mês com 89% da verba da campanha.</div>
+  </div></div>
+  <div class="ev"><div class="dia">11/11</div><div>
+    <b>Plano de verba revisado</b>
+    <div class="d">Corte de 20% na 105 e 25% na 125, com previsão de fechar o mês em R$ 79.135. O acumulado de
+    R$ 76.611 em 29 dias ficou dentro do planejado, sem estouro.</div>
+  </div></div>
+  <div class="ev"><div class="dia">Mês</div><div>
+    <b>Black Legacy no primeiro mês cheio</b>
+    <div class="d">A 125 rodou novembro inteiro (em outubro tinha 25 dias) e trouxe 1.281 leads e 505 MQL,
+    com CPMQL de R$ 50,72, menos da metade do da 105.</div>
+  </div></div>
+  <div class="ev"><div class="dia">Mês</div><div>
+    <b>Concentração de verba em dois criativos</b>
+    <div class="d">O 1294 ficou com 89% da 105 e o 1275 com 97% da 125. Juntos, R$ 61,4 mil dos R$ 76,6 mil
+    investidos no mês, ou 80% do total.</div>
+  </div></div>
+  <div class="ev"><div class="dia">Mês</div><div>
+    <b>Campanha 119 ativa contra o registro de pausa</b>
+    <div class="d">A casa registra a 119 como pausada em 13/11, mas a API mostra a campanha ativa com
+    R$ 1.345 gastos em novembro. Precisa de conferência.</div>
+  </div></div>
+</div>
+
+<div class="faixa">Safra e total <span class="sep">·</span> de onde veio a receita de novembro</div>
+<div class="grid g4">
+  <div class="card">
+    <div class="k">Faturamento da safra</div>
+    <div class="v">R$ 147.800</div>
+    <div class="nt">16 vendas de leads captados em novembro</div>
+  </div>
+  <div class="card">
+    <div class="k">Da receita paga do mês</div>
+    <div class="v">60,6%</div>
+    <div class="nt">veio de leads do próprio mês</div>
+  </div>
+  <div class="card">
+    <div class="k">ROAS só da safra</div>
+    <div class="v">1,9x</div>
+    <div class="nt">R$ 147,8 mil ÷ R$ 76,6 mil</div>
+  </div>
+  <div class="card">
+    <div class="k">Tempo mediano até a venda</div>
+    <div class="v">3 dias</div>
+    <div class="nt">81% fecham em até 15 dias</div>
+  </div>
+</div>
+<div class="grid g3" style="margin-top:12px">
+  <div class="card">
+    <div class="k">Retroativo</div>
+    <div class="v sm">R$ 96.000</div>
+    <div class="nt">4 vendas de leads pagos de meses anteriores, 39,4% da receita paga do mês</div>
+  </div>
+  <div class="card">
+    <div class="k">Acumulado da mídia paga</div>
+    <div class="v sm">R$ 243.800</div>
+    <div class="nt">19 vendas · ROAS 3,2x</div>
+  </div>
+  <div class="card">
+    <div class="k">Conversão da safra até agora</div>
+    <div class="v sm">1,6%</div>
+    <div class="nt">16 vendas sobre 977 MQL</div>
+  </div>
+</div>
+<div class="card" style="margin-top:12px">
+  <div class="lead">A safra de novembro não se pagou dentro do mês</div>
+  <div class="p">
+    O ROAS só da safra é 1,9x, contra 5,0x em outubro. A mídia de novembro trouxe o dobro de MQL e devolveu
+    menos receita no próprio mês. Parte disso é tempo: a mediana até a venda é de 3 dias e 81% fecham em até
+    15 dias, então a safra de novembro ainda deve crescer em dezembro, mas não a ponto de alcançar outubro.<br><br>
+    O retroativo pesou mais que o normal: <b>39,4% da receita paga veio de lead de meses anteriores</b>,
+    contra 10,5% em outubro (2 de 19 vendas). São R$ 96 mil de 4 vendas, com ticket médio de R$ 24 mil,
+    bem acima do ticket da safra (R$ 9.238).
+  </div>
+</div>
+
+<div class="faixa">Consolidado geral <span class="sep">·</span> novembro 2026</div>
+<div class="card">
+  <div class="k" style="margin-bottom:13px">Marketing [Legado] · mídia paga (Meta)</div>
+  <div class="grid g4">
+    <div><div class="k">Investimento</div><div class="v sm">R$ 76.611</div><div class="nt">105 R$ 50.999 · 125 R$ 25.612</div></div>
+    <div><div class="k">Leads · CPL</div><div class="v sm">1.990 · R$ 38,50</div><div class="nt">Lead › MQL 49,1%</div></div>
+    <div><div class="k">MQL · CPMQL</div><div class="v sm">977 · R$ 78,41</div><div class="nt">meta da BP: R$ 150</div></div>
+    <div><div class="k">RM · custo por RM</div><div class="v sm">156 · R$ 491,10</div><div class="nt">MQL › RM 16,0%</div></div>
+    <div><div class="k">RR · custo por RR</div><div class="v sm">119 · R$ 643,79</div><div class="nt">RM › RR 76,3%</div></div>
+    <div><div class="k">Vendas</div><div class="v sm">19</div><div class="nt">mídia paga · 16 da safra</div></div>
+    <div><div class="k">Faturamento</div><div class="v sm">R$ 243.800</div><div class="nt">ROAS 3,2x</div></div>
+    <div><div class="k">Ticket médio</div><div class="v sm">R$ 12.832</div><div class="nt">custo de mídia por venda R$ 4.032</div></div>
+  </div>
+</div>
+
+<div class="grid g2">
+  <div class="card">
+    <div class="k" style="margin-bottom:12px">Lead Web · campanha 105 · novembro</div>
+    <div class="grid g2">
+      <div><div class="k">Gasto</div><div class="v sm">R$ 50.999</div><div class="nt">alcance 277.234 · freq. 2,4</div></div>
+      <div><div class="k">CPM · CTR</div><div class="v sm">R$ 76,29 · 1,75%</div><div class="nt">CPC R$ 6,25</div></div>
+      <div><div class="k">Leads · CPL</div><div class="v sm">709 · R$ 71,93</div><div class="nt">Lead › MQL 66,6%</div></div>
+      <div><div class="k">MQL · CPMQL</div><div class="v sm">472 · R$ 108,05</div><div class="nt">faixa de 71 a 100 mil para cima</div></div>
+      <div><div class="k">RM · custo por RM</div><div class="v sm">127 · R$ 402</div><div class="nt">MQL › RM 26,9%</div></div>
+      <div><div class="k">RR · custo por RR</div><div class="v sm">97 · R$ 526</div><div class="nt">RM › RR 76,4%</div></div>
+      <div><div class="k">Vendas · CAC</div><div class="v sm">15 · R$ 3.400</div><div class="nt">RR › venda 15,5%</div></div>
+      <div><div class="k">Faturamento</div><div class="v sm">R$ 161.800</div><div class="nt">ROAS 3,2x</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="k" style="margin-bottom:12px">Black Legacy · campanha 125 · novembro</div>
+    <div class="grid g2">
+      <div><div class="k">Gasto</div><div class="v sm">R$ 25.612</div><div class="nt">alcance 113.004 · freq. 2,3</div></div>
+      <div><div class="k">CPM · CTR</div><div class="v sm">R$ 100,58 · 2,78%</div><div class="nt">CPC R$ 4,75</div></div>
+      <div><div class="k">Leads · CPL</div><div class="v sm">1.281 · R$ 19,99</div><div class="nt">Lead › MQL 39,4%</div></div>
+      <div><div class="k">MQL · CPMQL</div><div class="v sm">505 · R$ 50,72</div><div class="nt">faixa de 51 a 70 mil para cima</div></div>
+      <div><div class="k">RM · custo por RM</div><div class="v sm">29 · R$ 883</div><div class="nt">MQL › RM 5,7%</div></div>
+      <div><div class="k">RR · custo por RR</div><div class="v sm">22 · R$ 1.164</div><div class="nt">RM › RR 75,9%</div></div>
+      <div><div class="k">Vendas · CAC</div><div class="v sm">4 · R$ 6.403</div><div class="nt">RR › venda 18,2%</div></div>
+      <div><div class="k">Faturamento</div><div class="v sm">R$ 82.000</div><div class="nt">ROAS 3,2x</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">A Black traz lead barato que quase não chega na reunião</div>
+  <div class="p">
+    A 125 gerou mais MQL que a 105 (505 contra 472) com metade do investimento, mas só 5,7% desses MQL viraram
+    reunião marcada, contra 26,9% na 105. O CPMQL de R$ 50,72 parece excelente até o custo por reunião: R$ 883
+    contra R$ 402 da 105. No custo por venda a distância dobra: <b>R$ 6.403 contra R$ 3.400</b>.<br><br>
+    No fim, ROAS praticamente igual nas duas, 3,2x. Isso significa que a régua de decisão não pode ser o
+    CPMQL: as duas campanhas chegam ao mesmo retorno por caminhos opostos, e a 125 consome muito mais
+    capacidade comercial por venda gerada.
+  </div>
+</div>
+
+<div class="faixa">Criativos <span class="sep">·</span> novembro 2026</div>
+<div class="card">
+  <div class="tablewrap"><table>
+    <thead><tr><th>Anúncio</th><th>Gasto</th><th>CPM</th><th>CTR</th><th>MQL</th><th>CPMQL</th>
+      <th>RM</th><th>RR</th><th>Vendas</th><th>CAC</th><th>Faturamento</th><th>ROAS</th></tr></thead>
+    <tbody>
+      <tr class="tot"><td>1294 - POR QUE TOMAM O MOUNJARO<span class="cc">105</span></td><td>R$ 36.620</td><td>R$ 71,13</td><td>1,91%</td><td>375</td><td>R$ 98</td><td>87</td><td>64</td><td>9</td><td>R$ 4.069</td><td>R$ 85.000</td><td>2,3x</td></tr>
+      <tr class="tot"><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR<span class="cc">125</span></td><td>R$ 24.786</td><td>R$ 101,00</td><td>2,71%</td><td>489</td><td>R$ 51</td><td>28</td><td>22</td><td>4</td><td>R$ 6.197</td><td>R$ 82.000</td><td>3,3x</td></tr>
+      <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL<span class="cc">105</span></td><td>R$ 6.680</td><td>R$ 144,12</td><td>1,61%</td><td>43</td><td>R$ 155</td><td>17</td><td>16</td><td>1</td><td>R$ 6.680</td><td>R$ 5.000</td><td>0,7x</td></tr>
+      <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA<span class="cc">105</span></td><td>R$ 4.510</td><td>R$ 64,06</td><td>1,00%</td><td>35</td><td>R$ 129</td><td>11</td><td>8</td><td>3</td><td>R$ 1.503</td><td>R$ 47.800</td><td>10,6x</td></tr>
+      <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO<span class="cc">105</span></td><td>R$ 2.849</td><td>R$ 84,60</td><td>1,10%</td><td>15</td><td>R$ 190</td><td>11</td><td>8</td><td>1</td><td>R$ 2.849</td><td>R$ 5.000</td><td>1,8x</td></tr>
+      <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO<span class="cc">125</span></td><td>R$ 366</td><td>R$ 86,86</td><td>2,80%</td><td>5</td><td>R$ 73</td><td>1</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1272 - FATUROU O ANO TODO CADE O DINHEIRO<span class="cc">125</span></td><td>R$ 225</td><td>R$ 82,71</td><td>3,02%</td><td>2</td><td>R$ 112</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1282 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR<span class="cc">125</span></td><td>R$ 169</td><td>R$ 142,82</td><td>16,91%</td><td>2</td><td>R$ 84</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL<span class="cc">105</span></td><td>R$ 153</td><td>R$ 101,37</td><td>1,59%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO<span class="cc">105</span></td><td>R$ 103</td><td>R$ 88,14</td><td>2,66%</td><td>1</td><td>R$ 103</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL<span class="cc">105</span></td><td>R$ 84</td><td>R$ 104,94</td><td>1,37%</td><td>0</td><td>—</td><td>1</td><td>1</td><td>1</td><td>R$ 84</td><td>R$ 19.000</td><td>225,5x</td></tr>
+      <tr><td>1284 - SUA EMPRESA FATURA MAS CADE O DINHEIRO<span class="cc">125</span></td><td>R$ 46</td><td>R$ 66,37</td><td>3,49%</td><td>1</td><td>R$ 46</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1293 - IMPOSTO DIRETO DO SEU CAIXA<span class="cc">105</span></td><td>R$ 42</td><td>R$ 148,91</td><td>0,70%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1273 - VOCE JA TENTOU DE TUDO<span class="cc">125</span></td><td>R$ 27</td><td>R$ 73,55</td><td>3,05%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1270 - EMPRESAS EM RECUPERACAO JUDICIAL<span class="cc">125</span></td><td>R$ 21</td><td>R$ 59,35</td><td>1,41%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota">
+    RM, RR e vendas pelo Pipedrive, por entrada na etapa entre 01 e 29/11, atribuídos pelo utm_term do Negócio.
+    O 1277 aparece com ROAS alto por um único negócio de R$ 19.000 atribuído a R$ 84 de gasto: é ruído de
+    amostra, não resultado. Criativos com menos de R$ 20 de gasto ficaram fora da tabela.
+  </div>
+</div>
+
+<div class="grid g2">
+  <div class="card">
+    <div class="lead">O 1261 foi o criativo mais eficiente do mês: ROAS 10,6x</div>
+    <div class="p">
+      Com R$ 4.510, ou 9% do gasto da 105, fez 3 vendas e R$ 47,8 mil. O 1294, que gastou 8 vezes mais,
+      fez 9 vendas e R$ 85 mil: ROAS 2,3x. O custo por venda do 1261 é R$ 1.503 contra R$ 4.069 do 1294.<br><br>
+      O gancho dele é o mais concreto da conta: "FATURA BEM MAS O CAIXA NÃO FECHA" nomeia a dor com o número
+      na mão. Os outros três da 105 falam do mesmo tema de forma abstrata ("faturamento não é lucro") e
+      vendem pior. É hipótese com 4 criativos, não conclusão, mas é testável rápido.
+    </div>
+  </div>
+  <div class="card">
+    <div class="lead">O 1294 está em fadiga e leva 89% da verba</div>
+    <div class="p">
+      O CPMQL dele subiu de R$ 101,61 na semana de 16 a 22/11 para R$ 144,53 na semana de 23 a 29/11,
+      com CTR caindo de 2,05% para 1,77%. Ele ainda é o maior gerador de MQL da conta e tem a melhor
+      qualificação de reunião, então não se pausa.<br><br>
+      O risco é estrutural: <b>89% da 105 em um criativo e 97% da 125 em outro</b>. Se qualquer um dos
+      dois cair, o mês cai junto. A saída é subir substitutos ao lado, não trocar de uma vez.
+    </div>
+  </div>
+</div>
+
+<div class="faixa">Motivos de perda <span class="sep">·</span> leads criados no mês</div>
+<div class="grid g2">
+  <div class="card">
+    <div class="tablewrap"><table>
+      <thead><tr><th>Motivo da perda</th><th>Setembro</th><th>Outubro</th><th>Novembro</th></tr></thead>
+      <tbody>
+        <tr><td>Nunca respondeu</td><td>16,4%</td><td>15,3%</td><td>23,4%</td></tr>
+        <tr><td>Não tem interesse</td><td>18,0%</td><td>17,8%</td><td>21,1%</td></tr>
+        <tr class="tot"><td>Lead Falso</td><td>9,8%</td><td>20,3%</td><td>10,6%</td></tr>
+        <tr><td>Parou de responder</td><td>23,0%</td><td>19,5%</td><td>8,6%</td></tr>
+        <tr><td>Não é o momento</td><td>9,8%</td><td>9,3%</td><td>7,6%</td></tr>
+        <tr><td>Sem contato e sem nome da empresa</td><td class="nd">—</td><td class="nd">—</td><td>6,9%</td></tr>
+        <tr><td>Não tem como pagar</td><td>18,0%</td><td>3,4%</td><td>5,0%</td></tr>
+        <tr><td>Não estava buscando a solução</td><td class="nd">—</td><td class="nd">—</td><td>4,3%</td></tr>
+        <tr><td>Sem perfil para nenhum produto</td><td class="nd">—</td><td class="nd">—</td><td>3,0%</td></tr>
+        <tr><td>Fechou com a concorrência</td><td class="nd">—</td><td class="nd">—</td><td>2,6%</td></tr>
+        <tr><td>3+ No show</td><td>0%</td><td>0,8%</td><td>1,7%</td></tr>
+        <tr><td>Outros motivos</td><td class="nd">—</td><td>13,6%</td><td>5,2%</td></tr>
+      </tbody>
+    </table></div>
+    <div class="nota">
+      Novembro: 303 negócios perdidos das campanhas 105 (114) e 125 (189) criados no mês, no Pipedrive.
+      Muitos negócios de novembro ainda estão abertos, então a distribuição deve mudar.
+    </div>
+  </div>
+  <div class="card">
+    <div class="lead">Falta de contato voltou a ser o principal motivo</div>
+    <div class="p">
+      "Nunca respondeu" subiu de 15,3% para 23,4% e, somado a "parou de responder", responde por
+      <b>32% das perdas</b>. Com o dobro de leads entrando, o primeiro contato ficou mais lento.
+      Isso é capacidade e velocidade de pré-venda, não qualidade de mídia.
+    </div>
+    <div class="lead">"Lead Falso" caiu pela metade</div>
+    <div class="p">
+      De 20,3% em outubro para 10,6%. Foram 32 marcações, sendo <b>26 da Black e 6 da 105</b>.
+      Praticamente todo o problema está concentrado na 125.
+    </div>
+    <div class="lead">Um motivo novo apareceu: "sem contato e sem nome da empresa"</div>
+    <div class="p">
+      21 negócios, ou 6,9%. É registro que chegou incompleto ao CRM. Vale olhar o formulário e o
+      tracking da 125, onde 56% dos leads chegam com utm_content vazio ou com a macro não resolvida.
+    </div>
+  </div>
+</div>
+
+<div class="faixa">E-mail marketing <span class="sep">·</span> disparos de novembro</div>
+<div class="grid g4">
+  <div class="card"><div class="k">Campanhas enviadas</div><div class="v sm">31</div><div class="nt">Mailchimp</div></div>
+  <div class="card"><div class="k">Envios</div><div class="v sm">21.660</div><div class="nt">base de 6.057 inscritos</div></div>
+  <div class="card"><div class="k">Taxa de abertura</div><div class="v sm">35,5%</div><div class="nt">7.684 aberturas únicas</div></div>
+  <div class="card"><div class="k">Taxa de clique</div><div class="v sm">0,2%</div><div class="nt">38 cliques únicos</div></div>
+</div>
+<div class="card" style="margin-top:12px">
+  <div class="lead">Abertura saudável, clique quase inexistente</div>
+  <div class="p">
+    35,5% de abertura é um bom número para base fria. O clique de 0,2% não é: são 38 cliques em 21.660 envios.
+    Ou o CTA não está claro nos e-mails, ou os links não estão sendo rastreados corretamente pelo Mailchimp.
+    Vale verificar o rastreamento antes de concluir que o conteúdo não converte.<br><br>
+    Também houve 154 descadastros no mês, sobre uma base de 6.057 inscritos.
+  </div>
+  <div class="nota">
+    Fonte: API do Mailchimp, campanhas com envio entre 01 e 29/11. <b>Vendas influenciadas por disparo e as
+    métricas de WhatsApp não entram nesta versão</b>: dependem do painel Disparos &amp; Campanhas do Sales Ops
+    Hub, ao qual a Aiyka ainda não tem acesso. A régua da casa credita o disparo apenas quando a reunião é
+    marcada em até 7 dias do envio.
+  </div>
+</div>
+
+<div class="faixa">Recomendações para dezembro</div>
+<div class="card">
+  <div class="alvo"><div class="num b">1</div><div>
+    <b>Testar o gancho do 1261 em escala.</b>
+    <div class="nt">ROAS de 10,6x com 9% da verba da 105, contra 2,3x do 1294 que leva 89%. Subir variações
+    do gancho "FATURA BEM MAS O CAIXA NÃO FECHA" como anúncios novos no mesmo conjunto, sem editar nem
+    pausar o ativo. É o teste de maior retorno esperado do mês.</div>
+  </div></div>
+  <div class="alvo"><div class="num b">2</div><div>
+    <b>Diversificar a verba do 1294 antes que ele caia.</b>
+    <div class="nt">CPMQL subindo 42% em uma semana e CTR caindo. Ele ainda gera MQL, então entram
+    substitutos ao lado e a verba se redistribui conforme eles provarem fundo de funil.</div>
+  </div></div>
+  <div class="alvo"><div class="num w">3</div><div>
+    <b>Revisar a régua da Black ou separar a fila comercial dela.</b>
+    <div class="nt">5,7% de MQL › RM contra 26,9% da 105, e 26 dos 32 "Lead Falso" do mês. O lead da 125
+    é barato no topo e caro na reunião. Ou a régua de MQL da campanha precisa subir, ou a fila de
+    atendimento dela precisa ser separada.</div>
+  </div></div>
+  <div class="alvo"><div class="num w">4</div><div>
+    <b>Levar a velocidade de primeiro contato ao comercial.</b>
+    <div class="nt">32% das perdas são falta de resposta, e RR › venda caiu de 25% para 16%. A mídia
+    entregou 119 reuniões realizadas contra 77 previstas pela BP. O gargalo não está na aquisição.
+    Entra como sugestão, não como tarefa.</div>
+  </div></div>
+  <div class="alvo"><div class="num">5</div><div>
+    <b>Conferir o rastreamento de clique do e-mail e o utm_content da 125.</b>
+    <div class="nt">0,2% de clique em 21.660 envios e 56% dos leads da Black chegando com utm_content
+    vazio ou com macro não resolvida. Os dois são problemas de medição, não de mídia, e atrapalham
+    qualquer decisão por conjunto.</div>
+  </div></div>
+</div>
+
+<div class="faixa">Pendências desta versão</div>
+<div class="card">
+  <div class="p">
+    <b>WhatsApp, vendas influenciadas por disparo e impulsionamento do orgânico</b> não entram: dependem do
+    Sales Ops Hub, sem acesso até o momento.<br><br>
+    <b>A BP e o CRM divergem no fundo de funil.</b> A BP registra 200 reuniões marcadas, 140 realizadas e
+    21 vendas; o Pipedrive traz 156, 119 e 19. A diferença de 44, 21 e 2 é compatível com reunião realizada
+    sem a marcação preenchida, mas precisa de confirmação. Este dossiê usa os números do CRM, que são os
+    únicos que se separam por campanha.<br><br>
+    <b>A régua de ROAS da BP está em aberto.</b> A BP pede 5,2x, mas a própria meta de faturamento dividida
+    pelo investimento planejado dá 2,7x. As duas campanhas entregaram 3,2x: acima de 2,7 e abaixo de 5,2.
+  </div>
+</div>
+
+<div class="rod">
+  <div>
+    Período: 01 a 29/11/2026 · publicado em 01/12/2026<br>
+    Fontes: Meta Ads (API Graph v21.0, conta act_746137414111847), Pipedrive (FUNIL LEGADO),
+    Mailchimp, planilha de mídia e BP 2026.<br>
+    Recorte: só mídia paga das campanhas 105 e 125, por última atividade no mês. Orgânico, indicação e Quiz ficam fora.
+  </div>
+  <div style="text-align:right">
+    Produzido por Aiyka<br>Marketing e Tráfego Pago · Legacy
+  </div>
+</div>
+
+</div>
+</body>
+</html>
