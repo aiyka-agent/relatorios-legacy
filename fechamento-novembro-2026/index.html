@@ -322,20 +322,70 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 
 <div class="tablewrap card">
 <table>
-<thead><tr><th>Anúncio</th><th>Campanha</th><th>Investimento</th><th>% da verba</th><th>Leads</th><th>CPL</th></tr></thead>
+<thead><tr>
+  <th>Anúncio</th><th>Camp.</th><th>Investimento</th><th>% verba</th><th>MQL</th><th>CPMQL</th>
+  <th>MQL›RM</th><th>RM</th><th>RM›RR</th><th>RR</th><th>RR›V</th><th>Vendas</th>
+  <th>Custo/venda</th><th>Ticket</th><th>Faturamento</th><th>ROAS</th>
+</tr></thead>
 <tbody>
-  <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td>105</td><td>R$ 37.767</td><td>47,9%</td><td>769</td><td>R$ 49,11</td></tr>
-  <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>125</td><td>R$ 25.429</td><td>32,2%</td><td class="nd">sem dado</td><td class="nd">conversa, não lead</td></tr>
-  <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td>105</td><td>R$ 6.817</td><td>8,6%</td><td>90</td><td>R$ 75,75</td></tr>
-  <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td>105</td><td>R$ 4.651</td><td>5,9%</td><td>70</td><td>R$ 66,44</td></tr>
-  <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td>105</td><td>R$ 2.924</td><td>3,7%</td><td>32</td><td>R$ 91,38</td></tr>
-  <tr class="tot"><td>Outros 11 anúncios</td><td class="nd">105 e 125</td><td>R$ 1.289</td><td>1,6%</td><td>2</td><td class="nd">sem dado</td></tr>
+  <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td>105</td><td>R$ 37.767</td><td>47,9%</td>
+      <td>769</td><td>R$ 49,11</td><td class="dn">12,2%</td><td>94</td><td>62,8%</td><td>59</td>
+      <td>16,9%</td><td>10</td><td>R$ 3.777</td><td>R$ 8.800</td><td>R$ 88.000</td><td>2,33x</td></tr>
+  <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>125</td><td>R$ 25.429</td><td>32,3%</td>
+      <td class="nd">conversa</td><td class="nd">não se aplica</td><td class="nd">não se aplica</td><td>36</td><td>69,4%</td><td>25</td>
+      <td class="up">24,0%</td><td>6</td><td>R$ 4.238</td><td>R$ 15.367</td><td>R$ 92.200</td><td>3,63x</td></tr>
+  <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td>105</td><td>R$ 6.817</td><td>8,7%</td>
+      <td>90</td><td>R$ 75,74</td><td>21,1%</td><td>19</td><td>73,7%</td><td>14</td>
+      <td class="dn">7,1%</td><td>1</td><td class="dn">R$ 6.817</td><td>R$ 5.000</td><td>R$ 5.000</td><td class="dn">0,73x</td></tr>
+  <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td>105</td><td>R$ 4.651</td><td>5,9%</td>
+      <td>70</td><td>R$ 66,44</td><td>17,1%</td><td>12</td><td class="dn">33,3%</td><td>4</td>
+      <td class="up">100,0%</td><td>4</td><td class="up">R$ 1.163</td><td>R$ 11.950</td><td>R$ 47.800</td><td class="up">10,28x</td></tr>
+  <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td>105</td><td>R$ 2.924</td><td>3,7%</td>
+      <td>32</td><td>R$ 91,38</td><td class="up">37,5%</td><td>12</td><td>66,7%</td><td>8</td>
+      <td>12,5%</td><td>1</td><td>R$ 2.924</td><td>R$ 5.000</td><td>R$ 5.000</td><td>1,71x</td></tr>
+  <tr><td>Outros 11 anúncios</td><td class="nd">105 e 125</td><td>R$ 1.218</td><td>1,5%</td>
+      <td>37</td><td>R$ 32,92</td><td class="nd">10,8%</td><td>4</td><td class="nd">525,0%</td><td>21</td>
+      <td>4,8%</td><td>1</td><td>R$ 1.218</td><td>R$ 17.000</td><td>R$ 17.000</td><td class="up">13,96x</td></tr>
+  <tr class="tot"><td><b>Total 105 + 125</b></td><td class="nd">todas</td><td><b>R$ 78.806</b></td><td>100%</td>
+      <td><b>998</b></td><td>R$ 78,96</td><td><b>17,7%</b></td><td><b>177</b></td><td><b>74,0%</b></td><td><b>131</b></td>
+      <td><b>17,6%</b></td><td><b>23</b></td><td>R$ 3.426</td><td>R$ 11.087</td><td><b>R$ 255.000</b></td><td><b>3,24x</b></td></tr>
 </tbody>
 </table>
 <div class="nota">
-  16 anúncios gastaram no mês, mas <b>80% da verba ficou em dois</b>. A 125 otimiza para conversa no
-  Direct, por isso não tem lead de formulário atribuído no nível do anúncio.
+  Investimento e MQL vêm da planilha de mídia e da Meta; <b>RM, RR, vendas e faturamento vêm do Pipedrive</b>,
+  atribuídos pelo campo utm_term do negócio (o criativo que gerou a conversão), com as etapas contadas por
+  entrada dentro de novembro e a venda pela data de ganho no mês.<br>
+  <b>1275:</b> a 125 otimiza para conversa no Direct, então não tem MQL de formulário por anúncio, mas tem
+  fundo de funil atribuído. Por isso CPMQL e MQL › RM não se aplicam a ela.<br>
+  <b>Outros 11:</b> o RM › RR de 525% não é erro de conta, é consequência do recorte: são negócios que
+  entraram em Reunião Realizada dentro de novembro vindos de criativos antigos, sem ter passado por
+  Agendamento Closer no mesmo mês. Mostra que esses 21 RR são maturação de meses anteriores, não resultado
+  da verba de novembro.
 </div>
+</div>
+
+<div class="card">
+  <div class="lead">O que a tabela completa revela</div>
+  <div class="p">
+    <b>O 1294 levou 47,9% da verba e entregou 34,5% do faturamento, com ROAS de 2,33x.</b> Ele gera MQL em
+    volume e barato (R$ 49,11, o melhor da operação), mas converte só 12,2% em reunião, a pior taxa entre os
+    cinco. Volume de topo não virou fundo de funil na mesma proporção.
+  </div>
+  <div class="dest">
+    <b>O 1261 é o oposto exato: 5,9% da verba, ROAS de 10,28x e custo por venda de R$ 1.163</b>, contra
+    R$ 3.777 do 1294. São 4 vendas em 4 reuniões realizadas. A amostra é pequena, mas a direção é clara:
+    <b>a verba está no criativo errado.</b>
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>O 1264 é o único com ROAS abaixo de 1:</b> R$ 6.817 investidos para R$ 5.000 de faturamento, 0,73x.
+    Ele converte bem até a reunião (21,1% de MQL › RM, 73,7% de RM › RR) e trava no fechamento: 7,1% de
+    RR › venda, 1 venda em 14 reuniões. Candidato natural a corte ou a revisão de oferta.
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>O 1275 sustenta a 125 sozinho:</b> R$ 92.200, o maior faturamento por criativo do mês, com ticket de
+    R$ 15.367, 56% acima do ticket médio geral. A 125 tem o pior MQL › RM da operação, mas quem chega na
+    reunião por ela compra mais e compra maior.
+  </div>
 </div>
 
 <div class="card">
@@ -404,104 +454,68 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   </div>
 </div>
 
-<div class="faixa">6 · Dezembro <span class="sep">·</span> metas, investimento e onde melhorar</div>
-
-<div class="card">
-  <div class="lead">O mês tem 18 dias, não 31</div>
-  <div class="p">
-    A empresa fecha <b>dia 18</b>. Isso muda a conta inteira: são <b>18 dias corridos e 14 dias úteis</b>
-    de operação comercial, contra 30 corridos e 21 úteis em novembro. <b>Um terço do mês não existe</b>,
-    e lead que entra depois do dia 15 provavelmente só será trabalhado em janeiro.
-  </div>
-  <div class="dest">
-    Consequência prática: <b>não adianta investir até o dia 31.</b> Verba colocada na semana do Natal
-    gera lead que ninguém atende. O recorte útil de mídia para conversão em dezembro vai até
-    aproximadamente <b>15/12</b>, para dar três dias de atendimento antes do fechamento.
-  </div>
-</div>
-
-<div class="grid g4">
-  <div class="card">
-    <div class="k">Meta de faturamento</div>
-    <div class="v">R$ 513.000</div>
-    <div class="nt">hub, Meta do mês · 59 contratos</div>
-  </div>
-  <div class="card">
-    <div class="k">Realizado até 02/12</div>
-    <div class="v">R$ 348</div>
-    <div class="nt">0,1% da meta</div>
-  </div>
-  <div class="card">
-    <div class="k">Forecast no CRM</div>
-    <div class="v">R$ 440.097</div>
-    <div class="nt">23 negócios na etapa Forecast</div>
-  </div>
-  <div class="card">
-    <div class="k">Dias úteis restantes</div>
-    <div class="v">13</div>
-    <div class="nt">de 02/12 até 18/12</div>
-  </div>
-</div>
-
-<div class="faixa2">Investimento de dezembro até agora</div>
-
-<div class="tablewrap card">
-<table>
-<thead><tr>
-  <th>Campanha</th><th>Investido<br>01 a 02/12</th><th>Leads</th><th>CPL</th><th>CPM</th><th>CTR</th>
-</tr></thead>
-<tbody>
-  <tr><td>105 Legado Empresarial</td><td>R$ 2.413,52</td><td>16</td><td>R$ 150,84</td><td>R$ 56,90</td><td>1,53%</td></tr>
-  <tr><td>125 Black Legacy</td><td>R$ 1.007,58</td><td class="nd">15 eventos</td><td class="nd">R$ 67,17</td><td>R$ 72,67</td><td>2,30%</td></tr>
-  <tr class="div"><td><b>Captação (105 + 125)</b></td><td><b>R$ 3.421,10</b></td><td>31</td><td>R$ 110,36</td><td class="nd">média</td><td class="nd">média</td></tr>
-  <tr><td>127 Lançamento Clailton</td><td>R$ 774,81</td><td>157</td><td>R$ 4,93</td><td>R$ 41,40</td><td>4,50%</td></tr>
-  <tr><td>119 Insta Clailton</td><td>R$ 40,45</td><td class="nd">tráfego de perfil</td><td class="nd">não se aplica</td><td>R$ 13,36</td><td>5,95%</td></tr>
-  <tr><td>121 Insta Legacy</td><td>R$ 244,46</td><td class="nd">tráfego de perfil</td><td class="nd">não se aplica</td><td>R$ 14,36</td><td>4,66%</td></tr>
-  <tr class="tot"><td>Total da conta</td><td>R$ 4.480,82</td><td class="nd">recortes diferentes</td><td class="nd">não somável</td><td class="nd">média</td><td class="nd">média</td></tr>
-</tbody>
-</table>
-<div class="nota">
-  Dois dias de dados, amostra pequena para conclusão de criativo. <b>CPL de R$ 150,84 na 105 é 3,9x o CPL
-  médio de novembro (R$ 38,48)</b>, e isso é esperado nos primeiros dias de mês: a campanha reaprende e
-  o volume ainda não diluiu o custo. Vale acompanhar, não corrigir ainda.<br>
-  A 125 e a 127 contam conversão por evento personalizado, a 105 conta por lead do pixel: por isso a
-  coluna de leads não soma entre elas. As campanhas 119 e 121 são tráfego de perfil e não entram na
-  régua de captação.
-</div>
-</div>
+<div class="faixa">6 · Dezembro <span class="sep">·</span> cenários de investimento e onde melhorar</div>
 
 <div class="faixa2">Três cenários de investimento até 18/12</div>
 
+<div class="card">
+  <div class="lead">O mês tem 18 dias, e isso define a conta</div>
+  <div class="p">
+    A empresa fecha <b>dia 18</b>: são 18 dias corridos e 14 dias úteis, contra 30 e 21 em novembro.
+    Projetei o funil inteiro de cada cenário com o CPL e <b>as taxas de conversão do comercial em
+    novembro</b>: Lead › MQL 48,7%, MQL › RM 17,7%, RM › RR 74,0%, RR › Venda 17,6% e ticket de R$ 11.087.
+  </div>
+</div>
+
 <div class="tablewrap card">
 <table>
 <thead><tr>
-  <th>Cenário</th><th>Verba até 18/12</th><th>Leads</th><th>MQL</th><th>RM</th><th>Vendas</th><th>Faturamento</th><th>% da meta</th>
+  <th>Cenário</th><th>Verba</th><th>Leads</th><th>CPL</th><th>MQL</th><th>CPMQL</th>
+  <th>RM</th><th>Custo/RM</th><th>RR</th><th>Custo/RR</th><th>Vendas</th><th>Custo/venda</th>
+  <th>Faturamento</th><th>ROAS</th><th>% da meta</th>
 </tr></thead>
 <tbody>
-  <tr><td><b>A. Manter o ritmo atual</b><br><span class="nd">R$ 1.711/dia de captação</span></td>
-      <td>R$ 30.800</td><td>800</td><td>390</td><td>69</td><td>9</td><td>R$ 99.620</td><td class="dn">19,4%</td></tr>
-  <tr><td><b>B. Voltar ao ritmo de novembro</b><br><span class="nd">R$ 2.627/dia</span></td>
-      <td>R$ 47.286</td><td>1.229</td><td>598</td><td>106</td><td>14</td><td>R$ 152.953</td><td class="dn">29,8%</td></tr>
-  <tr><td><b>C. Concentrar, novembro +30%</b><br><span class="nd">R$ 3.415/dia até 15/12</span></td>
-      <td>R$ 61.472</td><td>1.598</td><td>778</td><td>138</td><td>18</td><td>R$ 198.839</td><td class="dn">38,8%</td></tr>
+  <tr><td><b>A. Ritmo atual</b><br><span class="nd">R$ 1.711/dia</span></td>
+      <td>R$ 30.798</td><td>800</td><td>R$ 38,48</td><td>390</td><td>R$ 79,01</td>
+      <td>69</td><td>R$ 446</td><td>51</td><td>R$ 603</td><td>9,0</td><td>R$ 3.428</td>
+      <td>R$ 99.620</td><td>3,23x</td><td class="dn">19,4%</td></tr>
+  <tr><td><b>B. Ritmo de novembro</b><br><span class="nd">R$ 2.627/dia</span></td>
+      <td>R$ 47.286</td><td>1.229</td><td>R$ 38,48</td><td>598</td><td>R$ 79,01</td>
+      <td>106</td><td>R$ 446</td><td>78</td><td>R$ 603</td><td>13,8</td><td>R$ 3.428</td>
+      <td>R$ 152.953</td><td>3,23x</td><td class="dn">29,8%</td></tr>
+  <tr><td><b>C. Novembro +30%, concentrado</b><br><span class="nd">R$ 3.415/dia até 15/12</span></td>
+      <td>R$ 61.472</td><td>1.598</td><td>R$ 38,48</td><td>778</td><td>R$ 79,01</td>
+      <td>138</td><td>R$ 446</td><td>102</td><td>R$ 603</td><td>17,9</td><td>R$ 3.428</td>
+      <td>R$ 198.839</td><td>3,23x</td><td class="dn">38,8%</td></tr>
+  <tr class="div"><td><b>C + consertar MQL › RM</b><br><span class="nd">mesma verba, taxa de outubro (24,8%)</span></td>
+      <td>R$ 61.472</td><td>1.598</td><td>R$ 38,48</td><td>778</td><td>R$ 79,01</td>
+      <td class="up">193</td><td class="up">R$ 319</td><td class="up">143</td><td class="up">R$ 431</td>
+      <td class="up">25,1</td><td class="up">R$ 2.447</td><td class="up">R$ 278.600</td><td class="up">4,53x</td><td>54,3%</td></tr>
 </tbody>
 </table>
 <div class="nota">
-  Projeção com o CPL e as taxas de conversão de novembro. <b>Nenhum cenário de mídia fecha a meta de
-  R$ 513 mil</b>, e isso não é pessimismo: é a aritmética de um mês de 18 dias com as taxas atuais. A meta
-  depende principalmente do <b>forecast de R$ 440 mil já no CRM</b>, que é fundo de funil de meses
-  anteriores, não de lead novo de dezembro.
+  CPL, CPMQL, custo por RM e por RR são iguais nos três primeiros cenários porque as taxas são as mesmas:
+  <b>só a verba muda, a eficiência não</b>. Por isso a quarta linha importa mais que as três primeiras.<br>
+  <b>Nenhum cenário de mídia fecha os R$ 513 mil</b>, e isso é aritmética de um mês de 18 dias com as taxas
+  atuais, não pessimismo. A meta depende do <b>forecast de R$ 440 mil já no CRM</b>, que é fundo de funil de
+  meses anteriores e não de lead novo de dezembro.
 </div>
 </div>
 
 <div class="card">
-  <div class="lead">Minha recomendação: cenário C, concentrado</div>
+  <div class="lead">Minha recomendação: cenário C, concentrado, com a quarta linha como alvo</div>
   <div class="p">
     <b>Investir mais por dia, em menos dias.</b> Concentrar o cenário C entre hoje e 15/12 em vez de
     espalhar até 31/12 faz o lead chegar enquanto ainda tem quem atenda. Depois do dia 15, manter só o
     lançamento (127), que tem evento próprio em 16/12, e cortar captação.
   </div>
   <div class="dest">
+    <b>Mas o ganho maior está na quarta linha da tabela, não na terceira.</b> A mesma verba do cenário C,
+    com MQL › RM de volta aos 24,8% de outubro, sai de R$ 198.839 para <b>R$ 278.600</b>: 55 reuniões a
+    mais, 7 vendas a mais e o custo por venda caindo de R$ 3.428 para R$ 2.447, <b>sem um real a mais de
+    mídia</b>. Verba resolve volume; taxa resolve eficiência, e é a taxa que está quebrada.
+  </div>
+  <div class="p" style="margin-top:9px">
     <b>Ressalva honesta:</b> o cenário C só se paga se o fundo de funil absorver. Com MQL › RM em 17,7%,
     subir verba gera MQL que fica parado. <b>Se o comercial não tiver capacidade de atender 778 MQLs em
     14 dias úteis, o cenário B é mais responsável</b> que o C. Essa resposta é do comercial, não minha.
