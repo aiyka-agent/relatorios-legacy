@@ -44,6 +44,13 @@ th{font-family:var(--ft);font-size:9.3px;letter-spacing:.07em;text-transform:upp
    font-weight:700;text-align:right;padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{text-align:right;padding:9px 7px;border-bottom:1px solid rgba(27,39,64,.55);color:var(--txt);white-space:nowrap}
 th:first-child,td:first-child{text-align:left;white-space:normal}
+/* tabelas largas: primeira coluna com largura minima para o nome nao quebrar em 6 linhas */
+.tbl-larga table{min-width:1320px}
+.tbl-larga th:first-child,.tbl-larga td:first-child{min-width:290px;position:sticky;left:0;
+  background:#0e141d;z-index:2;padding-right:14px;line-height:1.35}
+.tbl-larga tbody tr:hover td:first-child{background:#141c27}
+.tbl-larga tr.tot td:first-child{background:#101a28}
+.tbl-larga th{white-space:nowrap}
 tbody tr:hover{background:rgba(255,255,255,.022)}
 tr.tot td{font-weight:700;color:#fff;background:rgba(65,133,244,.055)}
 tr.div td{border-bottom:1px solid var(--line)}
@@ -340,7 +347,7 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 
 <div class="faixa">4 · Criativos <span class="sep">·</span> onde a verba foi e o que ela trouxe</div>
 
-<div class="tablewrap card">
+<div class="tablewrap card tbl-larga">
 <table>
 <thead><tr>
   <th>Anúncio</th><th>Camp.</th><th>Investimento</th><th>% verba</th><th>Leads</th><th>CPL</th>
@@ -376,7 +383,7 @@ a.lk:hover{border-bottom-color:#7FB0FF}
       <td>4</td><td>R$ 21,07</td><td>3</td><td>R$ 28,09</td><td>33,3%</td><td>1</td>
       <td>100,0%</td><td>1</td><td class="up">100,0%</td><td>1</td><td class="up">R$ 84</td><td>R$ 19.000</td>
       <td>R$ 19.000</td><td class="up">225,47x</td></tr>
-  <tr><td>Oito anúncios com gasto residual<br><span class="nd">1263, 1270, 1272, 1273, 1282, 1284, 1293 e 1295</span></td>
+  <tr><td>Outros anúncios<br><span class="nd">oito peças, gasto residual, nenhuma reunião</span></td>
       <td class="nd">105 e 125</td><td>R$ 818</td><td>1,0%</td>
       <td>8</td><td>R$ 102,28</td><td>4</td><td>R$ 204,57</td><td>0,0%</td><td>0</td>
       <td>sem reunião marcada</td><td>0</td><td>sem reunião realizada</td><td>0</td><td>sem venda</td><td>sem venda</td>
@@ -390,7 +397,8 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 <div class="nota">
   <b>Todos os 15 anúncios com gasto nas campanhas 105 e 125 em novembro estão aqui.</b> Aparecem individualmente
   os que gastaram R$ 400 ou mais <b>ou</b> que geraram reunião ou venda, por pouco que tenham gastado. Os outros
-  oito, que somam R$ 818 e não geraram reunião nenhuma, estão agrupados na penúltima linha.<br>
+  oito somam R$ 818 (1,0% da verba) e não geraram reunião nenhuma, então entram agrupados: não vale ocupar
+  oito linhas da tabela com gasto residual e resultado zero.<br>
   Investimento, leads e CPL pela API da Meta (R$ 78.877,19, contra R$ 78.805,59 da planilha de mídia: 0,09% de
   diferença). MQL pelas planilhas por campanha, atribuído por utm_term. <b>A coluna de MQL não soma o total:</b> por
   anúncio dá 1.468 e o total oficial é 998, porque as planilhas por campanha e a planilha de mídia aplicam a
@@ -433,9 +441,9 @@ a.lk:hover{border-bottom-color:#7FB0FF}
     a melhor taxa entre os anúncios que escalaram.
   </div>
   <div class="p" style="margin-top:9px">
-    <b>Nove anúncios gastaram R$ 1.205 somados e não geraram nenhuma reunião:</b> os oito agrupados mais o
-    1274. Não é desperdício relevante (1,5% da verba), é teste que não pegou. Vale olhar se algum merece
-    segunda chance com verba de teste, em vez de morrer com R$ 20 gastos.
+    <b>Nove anúncios somam R$ 1.205 (1,5% da verba) e nenhuma venda:</b> os oito agrupados, que não geraram
+    nem reunião, mais o 1274, que marcou 2 e não realizou nenhuma. Não é desperdício relevante, é teste que
+    não pegou. Vale olhar se algum merece segunda chance com verba de teste, em vez de morrer com R$ 20 gastos.
   </div>
 </div>
 
@@ -614,17 +622,18 @@ a.lk:hover{border-bottom-color:#7FB0FF}
     não tem criativo novo. <b>O CPL implícito é R$ 48,70</b>, derivado da taxa Lead › MQL de 48,7%. As outras
     taxas são as do comercial em novembro: MQL › RM 17,7%, RM › RR 74,0%, RR › Venda 17,6% e ticket de
     R$ 11.087.<br><br>
-    <b>Mas nada disso está travado:</b> os campos abaixo são editáveis. Mude o CPL, qualquer uma das quatro
+    <b>Mas nada disso está travado:</b> os campos abaixo são editáveis. Mude o CPMQL, qualquer uma das quatro
     taxas, o ticket ou a meta, e as faixas de R$ 45 mil a R$ 75 mil recalculam na hora. É para você testar
-    cenário de melhoria de custo e de comercial sem depender de mim.
+    cenário de melhoria de custo e de comercial sem depender de mim. <b>A régua é o CPMQL, não o CPL:</b> o
+    custo por lead aparece na tabela como número derivado, porque é consequência, não premissa.
   </div>
 </div>
 
 <div class="calc">
   <div class="clab" style="margin-bottom:11px">Premissas · mexa nos campos e a tabela recalcula</div>
   <div class="calcg">
-    <div class="cf"><label>CPL</label><input id="i_cpl" type="number" step="0.01" value="48.70">
-      <div class="hint">nov: R$ 38,48</div></div>
+    <div class="cf"><label>CPMQL</label><input id="i_cpmql" type="number" step="1" value="100">
+      <div class="hint">nov: R$ 78,96 · out: R$ 147,78</div></div>
     <div class="cf"><label>Lead › MQL</label><input id="i_lm" type="number" step="0.1" value="48.7">
       <div class="hint">nov: 48,7%</div></div>
     <div class="cf"><label>MQL › RM</label><input id="i_mrm" type="number" step="0.1" value="17.7">
@@ -650,7 +659,7 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   <div class="alerta" id="alerta"></div>
 </div>
 
-<div class="tablewrap card">
+<div class="tablewrap card tbl-larga">
 <table>
 <thead><tr>
   <th>Verba do mês</th><th>Até 18/12</th><th>19 a 31/12</th><th>Leads</th><th>CPL</th>
@@ -660,9 +669,12 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 <tbody id="corpo"></tbody>
 </table>
 <div class="nota">
-  <b>Os campos acima são editáveis:</b> mude o CPL ou qualquer taxa e as quatro faixas de verba recalculam na
-  hora. Os valores que abrem a página são a projeção conservadora (CPMQL de R$ 100, que equivale a CPL de
-  R$ 48,70, com as taxas do comercial em novembro). Os atalhos trocam tudo de uma vez.<br>
+  <b>Os campos acima são editáveis:</b> mude o CPMQL ou qualquer taxa e as quatro faixas de verba recalculam
+  na hora. A página abre na projeção conservadora: CPMQL de R$ 100 com as taxas do comercial em novembro. Os
+  atalhos trocam tudo de uma vez.<br>
+  <b>O MQL é a base da conta:</b> a verba dividida pelo CPMQL dá o número de MQLs, e o restante do funil sai
+  das taxas. Leads e CPL aparecem como derivados (MQL dividido por Lead › MQL), para conferência, não como
+  premissa.<br>
   <b>Com taxas fixas, o ROAS é igual nas quatro faixas:</b> só o volume muda, a eficiência não. Dobrar a verba
   dobra o faturamento e mantém o retorno, então escolher a verba é decisão de caixa e de capacidade de
   atendimento. <b>Quem muda o retorno é a taxa</b>, e é isso que os atalhos mostram.<br>
@@ -675,10 +687,10 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 var FX = [45000, 50000, 60000, 75000];
 var JA = 3421, D1 = 16, D2 = 13, RED = 0.4;
 var PRESETS = {
-  nov:       {cpl:38.48, lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
-  cpmql100:  {cpl:48.70, lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
-  comercial: {cpl:38.48, lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087},
-  ambos:     {cpl:48.70, lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087}
+  nov:       {cpmql:78.96, lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
+  cpmql100:  {cpmql:100,   lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
+  comercial: {cpmql:78.96, lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087},
+  ambos:     {cpmql:100,   lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087}
 };
 function br(n, d) {
   if (!isFinite(n)) return 'n/a';
@@ -687,7 +699,7 @@ function br(n, d) {
 function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
 function preset(k) {
   var p = PRESETS[k];
-  document.getElementById('i_cpl').value  = p.cpl;
+  document.getElementById('i_cpmql').value = p.cpmql;
   document.getElementById('i_lm').value   = p.lm;
   document.getElementById('i_mrm').value  = p.mrm;
   document.getElementById('i_rmrr').value = p.rmrr;
@@ -696,15 +708,16 @@ function preset(k) {
   calc();
 }
 function calc() {
-  var cpl = num('i_cpl'), lm = num('i_lm')/100, mrm = num('i_mrm')/100,
+  var cpmql = num('i_cpmql'), lm = num('i_lm')/100, mrm = num('i_mrm')/100,
       rmrr = num('i_rmrr')/100, rrv = num('i_rrv')/100, tk = num('i_tk'), meta = num('i_meta');
+  var cpl = cpmql * lm;
   var av = [];
-  if (cpl <= 0) av.push('CPL tem de ser maior que zero.');
+  if (cpmql <= 0) av.push('CPMQL tem de ser maior que zero.');
   [['Lead \u203a MQL', lm], ['MQL \u203a RM', mrm], ['RM \u203a RR', rmrr], ['RR \u203a Venda', rrv]].forEach(function(x){
     if (x[1] > 1) av.push(x[0] + ' acima de 100%.');
   });
   if (mrm > 0.45) av.push('MQL \u203a RM de ' + br(mrm*100,1) + '% \u00e9 bem acima do melhor m\u00eas (43,3% em setembro): confira se \u00e9 cen\u00e1rio ou otimismo.');
-  if (cpl < 25) av.push('CPL de R$ ' + br(cpl,2) + ' nunca aconteceu nas campanhas 105 e 125: o melhor foi R$ 31,76 em novembro somando org\u00e2nico.');
+  if (cpmql < 60) av.push('CPMQL de R$ ' + br(cpmql,2) + ' nunca aconteceu nas campanhas 105 e 125: o melhor m\u00eas foi R$ 78,96 em novembro.');
   var al = document.getElementById('alerta');
   al.innerHTML = av.length ? '<b>Aten\u00e7\u00e3o:</b> ' + av.join(' ') : '';
   al.className = av.length ? 'alerta on' : 'alerta';
@@ -712,15 +725,15 @@ function calc() {
   var html = '';
   FX.forEach(function(v, i) {
     var r1 = (v - JA) / (D1 + RED * D2), r2 = r1 * RED;
-    var leads = v / cpl, mql = leads * lm, rm = mql * mrm, rr = rm * rmrr, vd = rr * rrv;
+      var mql = v / cpmql, leads = lm > 0 ? mql / lm : 0, rm = mql * mrm, rr = rm * rmrr, vd = rr * rrv;
     var fat = vd * tk, roas = fat / v, pm = meta > 0 ? 100 * fat / meta : 0;
     var cls = pm >= 50 ? 'up' : (pm < 25 ? 'dn' : '');
     var rcls = roas >= 4 ? 'up' : (roas < 2 ? 'dn' : '');
     html += '<tr' + (i === FX.length - 1 ? ' class="tot"' : '') + '>'
       + '<td><b>R$ ' + br(v/1000) + ' mil</b></td>'
       + '<td>R$ ' + br(r1) + '/dia</td><td>R$ ' + br(r2) + '/dia</td>'
-      + '<td>' + br(leads) + '</td><td>R$ ' + br(cpl,2) + '</td>'
-      + '<td>' + br(mql) + '</td><td>R$ ' + br(mql > 0 ? v/mql : NaN, 2) + '</td>'
+      + '<td>' + br(leads) + '</td><td>R$ ' + br(leads > 0 ? v/leads : NaN, 2) + '</td>'
+      + '<td><b>' + br(mql) + '</b></td><td>R$ ' + br(cpmql,2) + '</td>'
       + '<td>' + br(rm) + '</td><td>R$ ' + br(rm > 0 ? v/rm : NaN) + '</td>'
       + '<td>' + br(rr) + '</td><td>R$ ' + br(rr > 0 ? v/rr : NaN) + '</td>'
       + '<td><b>' + br(vd,1) + '</b></td><td>R$ ' + br(vd > 0 ? v/vd : NaN) + '</td>'
@@ -730,7 +743,7 @@ function calc() {
   });
   document.getElementById('corpo').innerHTML = html;
 }
-['i_cpl','i_lm','i_mrm','i_rmrr','i_rrv','i_tk','i_meta'].forEach(function(id){
+['i_cpmql','i_lm','i_mrm','i_rmrr','i_rrv','i_tk','i_meta'].forEach(function(id){
   document.getElementById(id).addEventListener('input', calc);
 });
 calc();
@@ -747,7 +760,7 @@ calc();
   <div class="dest">
     <b>Se for para escolher uma coisa só, escolha a taxa, não a verba.</b> R$ 60 mil com MQL › RM de outubro
     entrega R$ 214.863; R$ 75 mil com a taxa de novembro entrega R$ 191.687. <b>São R$ 15 mil menos de mídia
-    e R$ 23 mil mais de faturamento.</b> Dá para conferir na calculadora: deixe o CPL em 48,70, troque
+    e R$ 23 mil mais de faturamento.</b> Dá para conferir na calculadora: deixe o CPMQL em 100, troque
     MQL › RM para 24,8 e compare a linha de R$ 60 mil com a de R$ 75 mil no valor original.
   </div>
   <div class="p" style="margin-top:9px">
@@ -756,10 +769,10 @@ calc();
     você preferir um corte único no dia 18 ou um degrau diferente, eu refaço a conta.
   </div>
   <div class="p" style="margin-top:9px">
-    <b>Por que usei CPMQL de R$ 100 e não os R$ 78,96 de novembro:</b> é a premissa conservadora que você
-    pediu, e ela derruba o ROAS projetado de 3,23x para 2,56x. Se o CPMQL real de dezembro ficar perto do de
-    novembro, todos os números de faturamento sobem cerca de 27%. <b>Prefiro errar para baixo numa projeção
-    que vai virar decisão de verba.</b>
+    <b>Por que a página abre em CPMQL de R$ 100 e não nos R$ 78,96 de novembro:</b> é a premissa conservadora,
+    e ela derruba o ROAS projetado de 3,24x para 2,56x. O atalho "Novembro realizado" mostra o outro extremo.
+    <b>Prefiro abrir errando para baixo numa projeção que vai virar decisão de verba</b>, e deixar você subir
+    a régua se achar justo.
   </div>
 </div>
 
