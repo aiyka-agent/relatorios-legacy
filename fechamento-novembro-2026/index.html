@@ -44,13 +44,16 @@ th{font-family:var(--ft);font-size:9.3px;letter-spacing:.07em;text-transform:upp
    font-weight:700;text-align:right;padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{text-align:right;padding:9px 7px;border-bottom:1px solid rgba(27,39,64,.55);color:var(--txt);white-space:nowrap}
 th:first-child,td:first-child{text-align:left;white-space:normal}
-/* tabelas largas: primeira coluna com largura minima para o nome nao quebrar em 6 linhas */
-.tbl-larga table{min-width:1320px}
-.tbl-larga th:first-child,.tbl-larga td:first-child{min-width:290px;position:sticky;left:0;
-  background:#0e141d;z-index:2;padding-right:14px;line-height:1.35}
+/* tabelas largas: coluna de identificacao fixa, demais colunas compactas para caber sem rolagem */
+.tbl-larga th,.tbl-larga td{padding:8px 5px;font-size:11.5px}
+.tbl-larga th:first-child,.tbl-larga td:first-child{position:sticky;left:0;
+  background:#0e141d;z-index:2;padding-right:11px;line-height:1.3}
 .tbl-larga tbody tr:hover td:first-child{background:#141c27}
 .tbl-larga tr.tot td:first-child{background:#101a28}
 .tbl-larga th{white-space:nowrap}
+.tbl-criativos th:first-child,.tbl-criativos td:first-child{width:170px;min-width:170px}
+.tbl-criativos th,.tbl-criativos td{padding:8px 4px}
+.tbl-calc th:first-child,.tbl-calc td:first-child{width:120px;min-width:120px;white-space:nowrap}
 tbody tr:hover{background:rgba(255,255,255,.022)}
 tr.tot td{font-weight:700;color:#fff;background:rgba(65,133,244,.055)}
 tr.div td{border-bottom:1px solid var(--line)}
@@ -347,51 +350,167 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 
 <div class="faixa">4 · Criativos <span class="sep">·</span> onde a verba foi e o que ela trouxe</div>
 
-<div class="tablewrap card tbl-larga">
+<div class="tablewrap card tbl-larga tbl-criativos">
 <table>
 <thead><tr>
-  <th>Anúncio</th><th>Camp.</th><th>Investimento</th><th>% verba</th><th>Leads</th><th>CPL</th>
+  <th>Anúncio</th><th>Camp.</th><th>Investimento</th><th>% verba</th>
   <th>MQL</th><th>CPMQL</th><th>MQL›RM</th><th>RM</th><th>RM›RR</th><th>RR</th><th>RR›V</th>
-  <th>Vendas</th><th>Custo/venda</th><th>Ticket</th><th>Faturamento</th><th>ROAS</th>
+  <th>Vendas</th><th>Custo/venda</th><th>Faturamento</th><th>ROAS</th>
 </tr></thead>
 <tbody>
-  <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td>105</td><td>R$ 37.767</td><td>47,9%</td>
-      <td>1.041</td><td>R$ 36,28</td><td>769</td><td>R$ 49,11</td><td class="dn">12,2%</td><td>94</td>
-      <td>72,3%</td><td>68</td><td>14,7%</td><td>10</td><td>R$ 3.777</td><td>R$ 8.800</td>
-      <td>R$ 88.000</td><td>2,33x</td></tr>
-  <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>125</td><td>R$ 25.429</td><td>32,2%</td>
-      <td>857</td><td>R$ 29,67</td><td>496</td><td>R$ 51,27</td><td class="dn">7,5%</td><td>37</td>
-      <td>75,7%</td><td>28</td><td class="up">25,0%</td><td>7</td><td>R$ 3.633</td><td>R$ 13.600</td>
-      <td>R$ 95.200</td><td>3,74x</td></tr>
-  <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td>105</td><td>R$ 6.817</td><td>8,6%</td>
-      <td>129</td><td>R$ 52,85</td><td>90</td><td>R$ 75,74</td><td>21,1%</td><td>19</td>
-      <td>89,5%</td><td>17</td><td class="dn">5,9%</td><td>1</td><td class="dn">R$ 6.817</td><td>R$ 5.000</td>
-      <td>R$ 5.000</td><td class="dn">0,73x</td></tr>
-  <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td>105</td><td>R$ 4.651</td><td>5,9%</td>
-      <td>127</td><td>R$ 36,62</td><td>70</td><td>R$ 66,44</td><td>17,1%</td><td>12</td>
-      <td>66,7%</td><td>8</td><td class="up">37,5%</td><td>3</td><td class="up">R$ 1.550</td><td>R$ 14.267</td>
-      <td>R$ 42.800</td><td class="up">9,20x</td></tr>
-  <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td>105</td><td>R$ 2.924</td><td>3,7%</td>
-      <td>41</td><td>R$ 71,32</td><td>32</td><td>R$ 91,38</td><td class="up">37,5%</td><td>12</td>
-      <td>75,0%</td><td>9</td><td>11,1%</td><td>1</td><td>R$ 2.924</td><td>R$ 5.000</td>
-      <td>R$ 5.000</td><td>1,71x</td></tr>
-  <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO</td><td>125</td><td>R$ 386</td><td>0,5%</td>
-      <td>6</td><td>R$ 64,40</td><td>4</td><td>R$ 96,60</td><td>50,0%</td><td>2</td>
-      <td>0,0%</td><td>0</td><td>sem reunião realizada</td><td>0</td><td>sem venda</td><td>sem venda</td>
-      <td>R$ 0</td><td class="dn">0,00x</td></tr>
-  <tr class="div"><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL</td><td>105</td><td>R$ 84</td><td>0,1%</td>
-      <td>4</td><td>R$ 21,07</td><td>3</td><td>R$ 28,09</td><td>33,3%</td><td>1</td>
-      <td>100,0%</td><td>1</td><td class="up">100,0%</td><td>1</td><td class="up">R$ 84</td><td>R$ 19.000</td>
-      <td>R$ 19.000</td><td class="up">225,47x</td></tr>
-  <tr><td>Outros anúncios<br><span class="nd">oito peças, gasto residual, nenhuma reunião</span></td>
-      <td class="nd">105 e 125</td><td>R$ 818</td><td>1,0%</td>
-      <td>8</td><td>R$ 102,28</td><td>4</td><td>R$ 204,57</td><td>0,0%</td><td>0</td>
-      <td>sem reunião marcada</td><td>0</td><td>sem reunião realizada</td><td>0</td><td>sem venda</td><td>sem venda</td>
-      <td>R$ 0</td><td class="dn">0,00x</td></tr>
-  <tr class="tot"><td><b>Total 105 + 125</b></td><td class="nd">todas</td><td><b>R$ 78.877</b></td><td>100%</td>
-      <td><b>2.213</b></td><td>R$ 35,64</td><td><b>998</b></td><td>R$ 79,04</td><td><b>17,7%</b></td><td><b>177</b></td>
-      <td><b>74,0%</b></td><td><b>131</b></td><td><b>17,6%</b></td><td><b>23</b></td><td>R$ 3.430</td>
-      <td>R$ 11.087</td><td><b>R$ 255.000</b></td><td><b>3,23x</b></td></tr>
+  <tr>
+      <td>1294 - POR QUE TOMAM O MOUNJARO</td>
+      <td>105</td>
+      <td>R$ 37.767</td>
+      <td>47,9%</td>
+      <td>769</td>
+      <td>R$ 49,11</td>
+      <td class="dn">12,2%</td>
+      <td>94</td>
+      <td>72,3%</td>
+      <td>68</td>
+      <td>14,7%</td>
+      <td>10</td>
+      <td>R$ 3.777</td>
+      <td>R$ 88.000</td>
+      <td>2,33x</td>
+  </tr>
+  <tr>
+      <td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td>
+      <td>125</td>
+      <td>R$ 25.429</td>
+      <td>32,2%</td>
+      <td>496</td>
+      <td>R$ 51,27</td>
+      <td class="dn">7,5%</td>
+      <td>37</td>
+      <td>75,7%</td>
+      <td>28</td>
+      <td class="up">25,0%</td>
+      <td>7</td>
+      <td>R$ 3.633</td>
+      <td>R$ 95.200</td>
+      <td>3,74x</td>
+  </tr>
+  <tr>
+      <td>1264 - FATURAMENTO NAO E LUCRO REAL</td>
+      <td>105</td>
+      <td>R$ 6.817</td>
+      <td>8,6%</td>
+      <td>90</td>
+      <td>R$ 75,74</td>
+      <td>21,1%</td>
+      <td>19</td>
+      <td>89,5%</td>
+      <td>17</td>
+      <td class="dn">5,9%</td>
+      <td>1</td>
+      <td class="dn">R$ 6.817</td>
+      <td>R$ 5.000</td>
+      <td class="dn">0,73x</td>
+  </tr>
+  <tr>
+      <td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td>
+      <td>105</td>
+      <td>R$ 4.651</td>
+      <td>5,9%</td>
+      <td>70</td>
+      <td>R$ 66,44</td>
+      <td>17,1%</td>
+      <td>12</td>
+      <td>66,7%</td>
+      <td>8</td>
+      <td class="up">37,5%</td>
+      <td>3</td>
+      <td class="up">R$ 1.550</td>
+      <td>R$ 42.800</td>
+      <td class="up">9,20x</td>
+  </tr>
+  <tr>
+      <td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td>
+      <td>105</td>
+      <td>R$ 2.924</td>
+      <td>3,7%</td>
+      <td>32</td>
+      <td>R$ 91,38</td>
+      <td class="up">37,5%</td>
+      <td>12</td>
+      <td>75,0%</td>
+      <td>9</td>
+      <td>11,1%</td>
+      <td>1</td>
+      <td>R$ 2.924</td>
+      <td>R$ 5.000</td>
+      <td>1,71x</td>
+  </tr>
+  <tr>
+      <td>1274 - POR QUE ELE CRESCE E VOCE NAO</td>
+      <td>125</td>
+      <td>R$ 386</td>
+      <td>0,5%</td>
+      <td>4</td>
+      <td>R$ 96,60</td>
+      <td>50,0%</td>
+      <td>2</td>
+      <td>0,0%</td>
+      <td>0</td>
+      <td class="nd">n/a</td>
+      <td>0</td>
+      <td class="nd">n/a</td>
+      <td>R$ 0</td>
+      <td class="dn">0,00x</td>
+  </tr>
+  <tr class="div">
+      <td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL</td>
+      <td>105</td>
+      <td>R$ 84</td>
+      <td>0,1%</td>
+      <td>3</td>
+      <td>R$ 28,09</td>
+      <td>33,3%</td>
+      <td>1</td>
+      <td>100,0%</td>
+      <td>1</td>
+      <td class="up">100,0%</td>
+      <td>1</td>
+      <td class="up">R$ 84</td>
+      <td>R$ 19.000</td>
+      <td class="up">225,47x</td>
+  </tr>
+  <tr>
+      <td>Outros anúncios<br><span class="nd">oito peças, gasto residual, nenhuma reunião</span></td>
+      <td class="nd">105 e 125</td>
+      <td>R$ 818</td>
+      <td>1,0%</td>
+      <td>4</td>
+      <td>R$ 204,57</td>
+      <td>0,0%</td>
+      <td>0</td>
+      <td class="nd">n/a</td>
+      <td>0</td>
+      <td class="nd">n/a</td>
+      <td>0</td>
+      <td class="nd">n/a</td>
+      <td>R$ 0</td>
+      <td class="dn">0,00x</td>
+  </tr>
+  <tr class="tot">
+      <td><b>Total 105 + 125</b></td>
+      <td class="nd">todas</td>
+      <td><b>R$ 78.877</b></td>
+      <td>100%</td>
+      <td><b>998</b></td>
+      <td>R$ 79,04</td>
+      <td><b>17,7%</b></td>
+      <td><b>177</b></td>
+      <td><b>74,0%</b></td>
+      <td><b>131</b></td>
+      <td><b>17,6%</b></td>
+      <td><b>23</b></td>
+      <td>R$ 3.430</td>
+      <td><b>R$ 255.000</b></td>
+      <td><b>3,23x</b></td>
+  </tr>
 </tbody>
 </table>
 <div class="nota">
@@ -399,12 +518,14 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   os que gastaram R$ 400 ou mais <b>ou</b> que geraram reunião ou venda, por pouco que tenham gastado. Os outros
   oito somam R$ 818 (1,0% da verba) e não geraram reunião nenhuma, então entram agrupados: não vale ocupar
   oito linhas da tabela com gasto residual e resultado zero.<br>
-  Investimento, leads e CPL pela API da Meta (R$ 78.877,19, contra R$ 78.805,59 da planilha de mídia: 0,09% de
+  Investimento pela API da Meta (R$ 78.877,19, contra R$ 78.805,59 da planilha de mídia: 0,09% de
   diferença). MQL pelas planilhas por campanha, atribuído por utm_term. <b>A coluna de MQL não soma o total:</b> por
   anúncio dá 1.468 e o total oficial é 998, porque as planilhas por campanha e a planilha de mídia aplicam a
   régua de faturamento em momentos diferentes do cadastro. A coluna serve para comparar anúncios entre si; o
   número do mês é o da última linha (R-015). <b>RM, RR, vendas e faturamento pelo Pipedrive</b>, por entrada na etapa dentro
   de novembro, nunca pela etapa atual.<br>
+  <b>n/a é taxa sem denominador</b>, não dado faltando: o 1274 não teve reunião realizada, então não existe base
+  para calcular RR › Venda, e os agrupados não tiveram reunião marcada.<br>
   As campanhas 119, 121 e 126 (orgânico, perfil e quiz) <b>não entram</b>: somam R$ 9.861 de gasto no mês e ficam
   fora do recorte de captação paga.
 </div>
@@ -659,11 +780,11 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   <div class="alerta" id="alerta"></div>
 </div>
 
-<div class="tablewrap card tbl-larga">
+<div class="tablewrap card tbl-larga tbl-calc">
 <table>
 <thead><tr>
-  <th>Verba do mês</th><th>Até 18/12</th><th>19 a 31/12</th><th>Leads</th><th>CPL</th>
-  <th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo/RM</th><th>RR</th><th>Custo/RR</th>
+  <th>Verba do mês</th><th>Até 18/12</th><th>19 a 31/12</th>
+  <th>MQL</th><th>CPMQL</th><th>RM</th><th>RR</th>
   <th>Vendas</th><th>Custo/venda</th><th>Faturamento</th><th>ROAS</th><th>% da meta</th>
 </tr></thead>
 <tbody id="corpo"></tbody>
@@ -673,8 +794,8 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   na hora. A página abre na projeção conservadora: CPMQL de R$ 100 com as taxas do comercial em novembro. Os
   atalhos trocam tudo de uma vez.<br>
   <b>O MQL é a base da conta:</b> a verba dividida pelo CPMQL dá o número de MQLs, e o restante do funil sai
-  das taxas. Leads e CPL aparecem como derivados (MQL dividido por Lead › MQL), para conferência, não como
-  premissa.<br>
+  das taxas. O campo Lead › MQL serve para converter MQL em leads quando você quiser comparar com o CPL
+  histórico, mas a régua da projeção é o CPMQL.<br>
   <b>Com taxas fixas, o ROAS é igual nas quatro faixas:</b> só o volume muda, a eficiência não. Dobrar a verba
   dobra o faturamento e mantém o retorno, então escolher a verba é decisão de caixa e de capacidade de
   atendimento. <b>Quem muda o retorno é a taxa</b>, e é isso que os atalhos mostram.<br>
@@ -732,10 +853,8 @@ function calc() {
     html += '<tr' + (i === FX.length - 1 ? ' class="tot"' : '') + '>'
       + '<td><b>R$ ' + br(v/1000) + ' mil</b></td>'
       + '<td>R$ ' + br(r1) + '/dia</td><td>R$ ' + br(r2) + '/dia</td>'
-      + '<td>' + br(leads) + '</td><td>R$ ' + br(leads > 0 ? v/leads : NaN, 2) + '</td>'
       + '<td><b>' + br(mql) + '</b></td><td>R$ ' + br(cpmql,2) + '</td>'
-      + '<td>' + br(rm) + '</td><td>R$ ' + br(rm > 0 ? v/rm : NaN) + '</td>'
-      + '<td>' + br(rr) + '</td><td>R$ ' + br(rr > 0 ? v/rr : NaN) + '</td>'
+      + '<td>' + br(rm) + '</td><td>' + br(rr) + '</td>'
       + '<td><b>' + br(vd,1) + '</b></td><td>R$ ' + br(vd > 0 ? v/vd : NaN) + '</td>'
       + '<td><b>R$ ' + br(fat) + '</b></td>'
       + '<td class="' + rcls + '">' + br(roas,2).replace('.', ',') + 'x</td>'
