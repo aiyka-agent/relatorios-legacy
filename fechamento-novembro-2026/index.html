@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Fechamento de Novembro 2026 · Alinhamento de Growth · Legacy</title>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#010816;--card:#0B1527;--card2:#0E1B30;--line:#1B2740;--txt:#E8EDF5;--txt2:#A9B6CC;
+      --txt3:#6B7890;--azul:#4185F4;--ok:#2BBF7E;--warn:#E8A33D;--bad:#E25757;
+      --ft:'Urbanist',sans-serif;--fb:'Red Hat Display',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--txt);font-family:var(--fb);padding:40px 20px 70px;
+     -webkit-font-smoothing:antialiased;line-height:1.5}
+.wrap{max-width:1200px;margin:0 auto}
+.voltar{display:inline-block;color:var(--txt3);text-decoration:none;font-size:12.5px;margin-bottom:22px}
+.voltar:hover{color:var(--azul)}
+.capa{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:8px}
+.marca{font-family:var(--ft);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+       color:var(--azul);font-weight:700;margin-bottom:11px}
+h1{font-family:var(--ft);font-size:34px;font-weight:800;letter-spacing:-.015em;line-height:1.12}
+.capa .sub{color:var(--txt2);font-size:14.5px;margin-top:10px;max-width:760px}
+.faixa{font-family:var(--ft);font-size:11px;letter-spacing:.17em;text-transform:uppercase;
+       font-weight:700;color:#fff;background:linear-gradient(90deg,#1D4F9E,#4185F4);
+       padding:9px 16px;border-radius:7px;margin:40px 0 15px}
+.sep{opacity:.5;margin:0 5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px 22px;margin-bottom:12px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--txt3);font-weight:700}
+.v{font-family:var(--ft);font-size:25px;font-weight:700;color:#fff;margin-top:5px;letter-spacing:-.01em}
+.v.sm{font-size:20px}
+.nt{color:var(--txt2);font-size:12px;margin-top:4px;line-height:1.45}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{font-family:var(--ft);font-size:9.3px;letter-spacing:.07em;text-transform:uppercase;color:var(--txt3);
+   font-weight:700;text-align:right;padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{text-align:right;padding:9px 7px;border-bottom:1px solid rgba(27,39,64,.55);color:var(--txt);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+tbody tr:hover{background:rgba(255,255,255,.022)}
+tr.tot td{font-weight:700;color:#fff;background:rgba(65,133,244,.055)}
+tr.div td{border-bottom:1px solid var(--line)}
+.cc{display:inline-block;font-size:8.6px;font-weight:700;letter-spacing:.06em;padding:1.5px 5px;
+    border-radius:20px;background:rgba(65,133,244,.16);color:#7FB0FF;margin-left:7px;vertical-align:1px}
+.up{color:var(--ok);font-weight:600}.dn{color:var(--bad);font-weight:600}.nd{color:var(--txt3)}
+.chip{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+      padding:3px 8px;border-radius:30px;white-space:nowrap}
+.c-ok{background:rgba(43,191,126,.15);color:#4FD6A0}
+.c-warn{background:rgba(232,163,61,.15);color:#F0BC6E}
+.c-bad{background:rgba(226,87,87,.15);color:#F08585}
+.c-neu{background:rgba(107,120,144,.15);color:#9AA8BF}
+.ev{display:flex;gap:11px;margin-bottom:13px;align-items:flex-start}
+.ev .dia{font-family:var(--ft);font-size:10px;font-weight:700;color:var(--azul);letter-spacing:.06em;
+         background:rgba(65,133,244,.12);padding:3px 8px;border-radius:5px;flex:none;margin-top:2px;min-width:52px;text-align:center}
+.ev b{font-size:13.5px;color:#fff;font-weight:700}
+.ev .d{color:var(--txt2);font-size:12.6px;margin-top:3px;line-height:1.5}
+.lead{font-family:var(--ft);font-size:16.5px;font-weight:700;color:#fff;margin-bottom:7px;line-height:1.3}
+.p{color:var(--txt2);font-size:13.2px;line-height:1.62}
+.p + .lead{margin-top:19px}
+.nota{color:var(--txt3);font-size:11.3px;line-height:1.6;margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}
+.barra{height:7px;background:#16233C;border-radius:4px;overflow:hidden;margin-top:9px}
+.barra i{display:block;height:100%;border-radius:4px;background:var(--azul)}
+.barra i.ok{background:var(--ok)}.barra i.warn{background:var(--warn)}
+.interno{display:flex;align-items:center;gap:9px;background:rgba(226,87,87,.07);
+  border:1px solid rgba(226,87,87,.26);border-radius:9px;padding:11px 15px;margin-top:40px;
+  color:#F0A0A0;font-size:12.2px;line-height:1.5}
+.interno b{color:#F08585;font-weight:700}
+.rod{margin-top:18px;padding-top:22px;border-top:1px solid var(--line);color:var(--txt3);
+     font-size:11.3px;line-height:1.75;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.alvo{display:flex;gap:11px;align-items:flex-start;margin-bottom:14px}
+.num{font-family:var(--ft);font-size:12px;font-weight:800;color:#fff;background:var(--azul);
+     width:23px;height:23px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.num.w{background:var(--warn)}.num.b{background:var(--bad)}
+.pauta{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(27,39,64,.55)}
+.pauta:last-child{border-bottom:0}
+.pauta .mi{font-family:var(--ft);font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--azul);
+   background:rgba(65,133,244,.12);padding:4px 9px;border-radius:5px;flex:none;min-width:74px;text-align:center;margin-top:2px}
+.pauta .co b{font-size:13.8px;color:#fff;font-weight:700;display:block;margin-bottom:4px}
+.pauta .co{color:var(--txt2);font-size:12.9px;line-height:1.6}
+.dest{background:var(--card2);border-left:3px solid var(--azul);border-radius:0 9px 9px 0;
+      padding:14px 17px;margin:14px 0;color:var(--txt2);font-size:12.9px;line-height:1.62}
+.dest b{color:#fff}
+a.lk{color:#7FB0FF;text-decoration:none;border-bottom:1px solid rgba(127,176,255,.3)}
+a.lk:hover{border-bottom-color:#7FB0FF}
+@media(max-width:860px){.g4,.g3,.g2{grid-template-columns:1fr 1fr}h1{font-size:26px}
+  body{padding:28px 14px 50px}.v{font-size:21px}.pauta{flex-direction:column;gap:7px}}
+@media(max-width:560px){.g4,.g3,.g2{grid-template-columns:1fr}table{font-size:11.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="voltar" href="../">← Todos os relatórios</a>
+
+<div class="capa">
+  <div class="marca">Legacy Executoria</div>
+  <h1>Fechamento de Novembro 2026</h1>
+  <div class="sub">
+    Material de apoio para a reunião de alinhamento do time de Growth. Consolidado do mês fechado
+    (01 a 30/11) nos dois cortes, safra e total, mais o que está em andamento em dezembro.
+  </div>
+</div>
+
+<div class="faixa">1 · Novembro em números <span class="sep">·</span> campanhas 105 e 125</div>
+
+<div class="grid g4">
+  <div class="card">
+    <div class="k">Investimento</div>
+    <div class="v">R$ 78.806</div>
+    <div class="nt">30 dias · R$ 2.627/dia</div>
+  </div>
+  <div class="card">
+    <div class="k">Leads</div>
+    <div class="v">2.048</div>
+    <div class="nt">CPL de R$ 38,48</div>
+  </div>
+  <div class="card">
+    <div class="k">MQLs</div>
+    <div class="v">998</div>
+    <div class="nt">CPMQL de R$ 78,96 · 48,7% dos leads</div>
+  </div>
+  <div class="card">
+    <div class="k">Faturamento (total)</div>
+    <div class="v">R$ 255.000</div>
+    <div class="nt">23 vendas · ROAS 3,24x</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">Os dois cortes do mês, e por que eles não batem</div>
+  <div class="p">
+    <b>Total</b> é tudo que aconteceu dentro de novembro: toda reunião marcada, realizada e venda fechada
+    no mês, não importa quando o lead entrou. É o número que mede a operação do mês.
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>Safra</b> olha só os leads que entraram em novembro e o que eles viraram até o fechamento de 30/11.
+    É o número que mede a qualidade do lead que a mídia trouxe, e ele é sempre menor, porque lead de fim
+    de mês ainda não teve tempo de amadurecer.
+  </div>
+  <div class="dest">
+    A diferença entre os dois é a <b>maturação</b>: 3 das 23 vendas de novembro vieram de leads de meses
+    anteriores, e boa parte da safra de novembro ainda vai converter em dezembro. <b>1.085 dos 1.640
+    negócios da safra seguem abertos.</b>
+  </div>
+</div>
+
+<div class="tablewrap card">
+<table>
+<thead><tr>
+  <th>Métrica</th><th>105 Legado</th><th>125 Black</th><th>Total 105+125</th><th>Safra 105+125</th><th>Diferença</th>
+</tr></thead>
+<tbody>
+  <tr><td>Investimento</td><td>R$ 52.502</td><td>R$ 26.304</td><td>R$ 78.806</td><td>R$ 78.806</td><td class="nd">mesmo</td></tr>
+  <tr><td>Leads</td><td>728</td><td>1.320</td><td>2.048</td><td>1.011</td><td class="nd">corte diferente</td></tr>
+  <tr><td>CPL</td><td>R$ 72,12</td><td>R$ 19,93</td><td>R$ 38,48</td><td>R$ 77,95</td><td class="nd">corte diferente</td></tr>
+  <tr class="div"><td>MQLs</td><td>483</td><td>515</td><td>998</td><td>998</td><td class="nd">mesmo</td></tr>
+  <tr><td>CPMQL</td><td>R$ 108,70</td><td>R$ 51,08</td><td>R$ 78,96</td><td>R$ 78,96</td><td class="nd">mesmo</td></tr>
+  <tr><td>Reuniões marcadas</td><td>138</td><td>39</td><td>177</td><td>161</td><td class="dn">-16</td></tr>
+  <tr><td>Custo por RM</td><td>R$ 380</td><td>R$ 674</td><td>R$ 445</td><td>R$ 489</td><td class="dn">+R$ 44</td></tr>
+  <tr><td>Reuniões realizadas</td><td>103</td><td>28</td><td>131</td><td>112</td><td class="dn">-19</td></tr>
+  <tr><td>Custo por RR</td><td>R$ 510</td><td>R$ 939</td><td>R$ 602</td><td>R$ 704</td><td class="dn">+R$ 102</td></tr>
+  <tr class="div"><td>Vendas</td><td>16</td><td>7</td><td>23</td><td>20</td><td class="dn">-3</td></tr>
+  <tr><td>Faturamento</td><td>R$ 159.800</td><td>R$ 95.200</td><td>R$ 255.000</td><td>R$ 164.000</td><td class="dn">-R$ 91.000</td></tr>
+  <tr><td>Ticket médio</td><td>R$ 9.988</td><td>R$ 13.600</td><td>R$ 11.087</td><td>R$ 8.200</td><td class="dn">-R$ 2.887</td></tr>
+  <tr class="tot"><td>ROAS</td><td>3,04x</td><td>3,62x</td><td>3,24x</td><td>2,08x</td><td class="dn">-1,16x</td></tr>
+</tbody>
+</table>
+<div class="nota">
+  Investimento, leads e MQL pela planilha de mídia (abas Meta LEGADO [WEB] e Black Legacy Academy [WEB]),
+  conciliado com a API da Meta: diferença de 0,09%. Fundo de funil pelo Pipedrive (FUNIL LEGADO),
+  por entrada na etapa, nunca pela etapa atual. Régua de MQL: 105 a partir de R$ 71 mil, 125 a partir de R$ 51 mil.
+</div>
+</div>
+
+<div class="faixa">2 · O que o funil mostra</div>
+
+<div class="grid g2">
+  <div class="card">
+    <div class="lead"><span class="chip c-ok">Forte</span> &nbsp;Topo de funil entregou</div>
+    <div class="p">
+      998 MQLs com CPMQL de R$ 78,96. O volume de lead dobrou em relação a outubro e o CPL caiu 45%.
+      A mídia não é o gargalo do mês.
+    </div>
+  </div>
+  <div class="card">
+    <div class="lead"><span class="chip c-bad">Gargalo</span> &nbsp;A passagem de MQL para reunião</div>
+    <div class="p">
+      Só <b>17,7% dos MQLs</b> viraram reunião marcada. Em setembro essa taxa era de 43,3%.
+      Entraram mais que o dobro de MQLs e a capacidade de contato não acompanhou.
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">A diferença entre as duas campanhas é o ponto da conversa</div>
+  <div class="tablewrap">
+  <table>
+  <thead><tr><th>Campanha</th><th>CPMQL</th><th>MQL › RM</th><th>Custo por RR</th><th>Ticket</th><th>ROAS</th><th>Leitura</th></tr></thead>
+  <tbody>
+    <tr><td>105 Legado</td><td>R$ 108,70</td><td>28,6%</td><td>R$ 510</td><td>R$ 9.988</td><td>3,04x</td><td><span class="chip c-ok">saudável</span></td></tr>
+    <tr><td>125 Black</td><td>R$ 51,08</td><td>7,6%</td><td>R$ 939</td><td>R$ 13.600</td><td>3,62x</td><td><span class="chip c-warn">lead barato, reunião cara</span></td></tr>
+  </tbody>
+  </table>
+  </div>
+  <div class="dest">
+    A <b>125 tem o MQL mais barato da conta e a pior conversão em reunião</b>: R$ 51 por MQL contra
+    R$ 109 da 105, mas só 7,6% deles viram reunião, contra 28,6%. O lead é barato no topo e caro no meio.
+    Duas hipóteses para discutir: a régua de MQL da 125 está frouxa, ou a fila de atendimento dela precisa
+    ser separada. <b>Não é conclusão, é a pergunta que eu levaria para a reunião.</b>
+  </div>
+</div>
+
+<div class="faixa">3 · Criativos <span class="sep">·</span> onde a verba foi e o que ela trouxe</div>
+
+<div class="tablewrap card">
+<table>
+<thead><tr><th>Anúncio</th><th>Campanha</th><th>Investimento</th><th>% da verba</th><th>Leads</th><th>CPL</th></tr></thead>
+<tbody>
+  <tr><td>1294 NEW LEGADO</td><td>105</td><td>R$ 37.767</td><td>47,9%</td><td>769</td><td>R$ 49,11</td></tr>
+  <tr><td>1275 BLACKFRIDAY</td><td>125</td><td>R$ 25.429</td><td>32,2%</td><td>—</td><td class="nd">conversa, não lead</td></tr>
+  <tr><td>1264 CRESCIMENTO DESORGANIZADO</td><td>105</td><td>R$ 6.817</td><td>8,6%</td><td>90</td><td>R$ 75,75</td></tr>
+  <tr><td>1261 SEM LUCRO</td><td>105</td><td>R$ 4.651</td><td>5,9%</td><td>70</td><td>R$ 66,44</td></tr>
+  <tr><td>1202 EXECUTORIA</td><td>105</td><td>R$ 2.924</td><td>3,7%</td><td>32</td><td>R$ 91,38</td></tr>
+  <tr class="tot"><td>Outros 11 anúncios</td><td>—</td><td>R$ 1.289</td><td>1,6%</td><td>2</td><td class="nd">—</td></tr>
+</tbody>
+</table>
+<div class="nota">
+  16 anúncios gastaram no mês, mas <b>80% da verba ficou em dois</b>. A 125 otimiza para conversa no
+  Direct, por isso não tem lead de formulário atribuído no nível do anúncio.
+</div>
+</div>
+
+<div class="card">
+  <div class="lead">Concentração é o risco estrutural de dezembro</div>
+  <div class="p">
+    O 1294 levou quase metade da verba do mês. Quando um criativo sozinho carrega a campanha, a queda dele
+    é a queda da campanha inteira, e foi o que começou a acontecer no fim de novembro: o CPMQL dele saiu de
+    R$ 102 para R$ 145 em uma semana.
+  </div>
+  <div class="p" style="margin-top:9px">
+    No outro extremo, o <b>1261 teve o melhor retorno do mês com 9% da verba</b>. A recomendação registrada
+    no dossiê é subir variações do gancho dele como anúncios novos, ao lado do 1294, sem pausar o que ainda
+    gera MQL.
+  </div>
+</div>
+
+<div class="faixa">4 · Em andamento <span class="sep">·</span> lançamento Clailton</div>
+
+<div class="grid g4">
+  <div class="card">
+    <div class="k">Inscrições</div>
+    <div class="v">152</div>
+    <div class="nt">em 2 dias de campanha</div>
+  </div>
+  <div class="card">
+    <div class="k">Custo por inscrição</div>
+    <div class="v">R$ 4,93</div>
+    <div class="nt">R$ 749,56 investidos</div>
+  </div>
+  <div class="card">
+    <div class="k">Dias para o evento</div>
+    <div class="v">14</div>
+    <div class="nt">16/12 às 19h · ao vivo, sem gravação</div>
+  </div>
+  <div class="card">
+    <div class="k">Frequência</div>
+    <div class="v">1,11</div>
+    <div class="nt">sem sinal de saturação</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">Um gancho está carregando o lançamento</div>
+  <div class="tablewrap">
+  <table>
+  <thead><tr><th>Criativo</th><th>Investimento</th><th>% da verba</th><th>Inscrições</th><th>% das inscrições</th><th>Custo</th></tr></thead>
+  <tbody>
+    <tr><td>1314 NÃO SEI POR ONDE COMEÇAR [curto, 44s]</td><td>R$ 510,32</td><td>68,1%</td><td>123</td><td>84,8%</td><td><span class="chip c-ok">R$ 4,15</span></td></tr>
+    <tr><td>1312 NÃO SEI POR ONDE COMEÇAR [longo]</td><td>R$ 17,79</td><td>2,4%</td><td>5</td><td>3,4%</td><td><span class="chip c-ok">R$ 3,56</span></td></tr>
+    <tr><td>1311 PROJETO QUE NÃO SAIU DO PAPEL</td><td>R$ 190,56</td><td>25,4%</td><td>15</td><td>10,3%</td><td><span class="chip c-bad">R$ 12,70</span></td></tr>
+    <tr><td>1313 TODO ANO A MESMA COISA</td><td>R$ 30,89</td><td>4,1%</td><td>2</td><td>1,4%</td><td><span class="chip c-bad">R$ 15,45</span></td></tr>
+  </tbody>
+  </table>
+  </div>
+  <div class="dest">
+    Os dois melhores custos são <b>o mesmo roteiro em durações diferentes</b>: o 1314 é a versão curta do 1312.
+    Isso indica <b>gancho vencedor, não peça vencedora</b>, e é uma informação mais útil para o designer:
+    o que replicar é o ângulo "não sei nem por onde começar", não o formato do vídeo.
+    Três peças novas já estão escritas nesse gancho, variando abertura e prova.
+  </div>
+  <div class="nota">
+    Inscrições pela planilha do lançamento (aba Leads FB, só tráfego pago); investimento pela API da Meta.
+    Conferência cruzada com o pixel: 148 conversões Lead_calc contra 145 inscrições com UTM na planilha,
+    diferença de 2%, dentro do aceitável. 7 das 152 linhas chegaram sem UTM e não podem ser atribuídas a criativo.
+    Orgânico fica fora: tem aba e time próprios.
+  </div>
+</div>
+
+<div class="faixa">5 · Pauta sugerida para a reunião</div>
+
+<div class="card">
+  <div class="pauta">
+    <div class="mi">5 min</div>
+    <div class="co">
+      <b>Fechamento de novembro</b>
+      R$ 78,8 mil investidos, 998 MQLs, 23 vendas e R$ 255 mil. ROAS de 3,24x no total e 2,08x na safra.
+      Explicar a diferença entre os dois cortes já resolve metade das perguntas.
+    </div>
+  </div>
+  <div class="pauta">
+    <div class="mi">10 min</div>
+    <div class="co">
+      <b>O gargalo não é aquisição, é a passagem para reunião</b>
+      17,7% de MQL para RM contra 43,3% em setembro. Dobrou o volume de MQL e a conversão caiu.
+      Essa conversa é de capacidade e velocidade de primeiro contato, e envolve o comercial, não só mídia.
+    </div>
+  </div>
+  <div class="pauta">
+    <div class="mi">10 min</div>
+    <div class="co">
+      <b>A 125 precisa de uma decisão</b>
+      MQL a R$ 51 e só 7,6% virando reunião. Ou a régua sobe, ou a fila dela se separa.
+      Decidir isso em dezembro muda o custo por reunião do trimestre.
+    </div>
+  </div>
+  <div class="pauta">
+    <div class="mi">10 min</div>
+    <div class="co">
+      <b>Concentração de criativo e o plano do designer</b>
+      Dois anúncios levaram 80% da verba. O melhor retorno do mês veio de um que levou 9%.
+      A fila de produção de dezembro sai dessa leitura: variações de gancho vencedor, não peças novas do zero.
+    </div>
+  </div>
+  <div class="pauta">
+    <div class="mi">5 min</div>
+    <div class="co">
+      <b>Lançamento Clailton</b>
+      152 inscrições em 2 dias a R$ 4,93 por inscrição, com um único gancho respondendo por 85% delas.
+      A taxa de entrada no grupo está em 84%, número que vem do time do lançamento e não da mídia.
+      Três peças novas escritas e aguardando gravação. O evento é 16/12.
+    </div>
+  </div>
+  <div class="pauta">
+    <div class="mi">5 min</div>
+    <div class="co">
+      <b>GPT Ads entra esta semana</b>
+      Ficou para dezembro por causa da correria da semana anterior. Vale combinar o que se espera dele
+      e quem acompanha, para não repetir o adiamento.
+    </div>
+  </div>
+  <div class="pauta">
+    <div class="mi">5 min</div>
+    <div class="co">
+      <b>A Aiyka está viva e em treinamento</b>
+      Agente de IA de mídia paga operando desde 30/11, com rotina automatizada e relatórios publicados.
+      O time pode consultar as análises direto no repositório.
+    </div>
+  </div>
+</div>
+
+<div class="faixa">6 · Aiyka <span class="sep">·</span> o que já está rodando</div>
+
+<div class="card">
+  <div class="lead">Um agente de IA de mídia paga, em treinamento com o Paim</div>
+  <div class="p">
+    A Aiyka opera a cadeia de mídia paga da Legacy: puxa dados da Meta, do Pipedrive e das planilhas,
+    monta as análises, publica as páginas e mantém o conhecimento do departamento registrado.
+    Ela <b>não chega com régua pronta</b>: usa a meta da BP, o histórico da Legacy e as regras que o Paim
+    valida no dia a dia. O que ele ensina fica registrado e passa a valer.
+  </div>
+  <div class="p" style="margin-top:10px">
+    <b>Ela não age sozinha onde dá para errar caro.</b> Consultar, analisar e rascunhar são livres;
+    criar campanha, mexer em verba, enviar mensagem ou publicar fora exigem autorização explícita.
+    Toda campanha nasce pausada, e ativar é uma segunda decisão de quem responde pela conta.
+  </div>
+</div>
+
+<div class="grid g3">
+  <div class="card">
+    <div class="k">Rotinas automatizadas</div>
+    <div class="v">6</div>
+    <div class="nt">
+      Análise diária, diária de segunda cobrindo o fim de semana, semanal de criativos na sexta,
+      análise de meio de mês, dossiê no dia 1 e acompanhamento diário do lançamento.
+      Todas às 7h de Brasília.
+    </div>
+  </div>
+  <div class="card">
+    <div class="k">Primeira campanha montada</div>
+    <div class="v">29 min</div>
+    <div class="nt">
+      Campanha 127 do lançamento: da criação ao último dos 8 anúncios, em 01/12 das 16h11 às 16h40.
+      Dois conjuntos, públicos, evento de conversão, UTMs e 8 anúncios com vídeo.
+    </div>
+  </div>
+  <div class="card">
+    <div class="k">Relatórios publicados</div>
+    <div class="v">5</div>
+    <div class="nt">
+      Análise do mês, dossiê de novembro, diárias e o acompanhamento do lançamento.
+      Tudo em um repositório com índice, aberto para o time.
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">A campanha 127, e o que ela ensinou</div>
+  <div class="p">
+    Os <b>29 minutos</b> são o tempo de execução: campanha criada às 16h11, último anúncio às 16h40,
+    com dois conjuntos em ABO (R$ 420 para seguidores e R$ 280 para público aberto), evento Lead_calc
+    no pixel, parâmetros de URL completos e 4 vídeos em cada conjunto.
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>O tempo total até ela estar no ar foi maior</b>, e isso é honesto dizer: a montagem exigiu
+    acertar nomenclatura de conjunto, descobrir que o campo de parâmetros de URL é imutável depois de
+    criado, e que o evento de conversão precisa ser selecionado dentro do pixel. Cada uma dessas coisas
+    virou regra registrada, então a próxima campanha não repete o caminho.
+  </div>
+  <div class="dest">
+    O ganho não é só velocidade: é que <b>a análise dessa campanha já nasce automatizada</b>.
+    Todo dia às 7h sai uma página com inscrições por criativo, custo, frequência e dias restantes,
+    sem ninguém precisar pedir.
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">Para o designer</div>
+  <div class="p">
+    O que muda no dia a dia de criativo: a Aiyka lê desempenho <b>por gancho, não só por peça</b>,
+    e mantém a nomenclatura da planilha de ads sincronizada com o que está no ar. Quando um ângulo
+    ganha, ela escreve as variações com roteiro marcado por tempo, texto, título e botão, e deixa
+    na planilha com a situação certa. A gravação e a edição seguem com o time.
+  </div>
+  <div class="p" style="margin-top:9px">
+    O caso do lançamento é o exemplo: o gancho "não sei nem por onde começar" respondeu por 84% das
+    inscrições, e as três peças novas já saíram variando abertura e prova do mesmo ângulo,
+    em vez de inventar quatro conceitos novos.
+  </div>
+</div>
+
+<div class="faixa">7 · O que eu levaria e não estava na lista</div>
+
+<div class="card">
+  <div class="alvo">
+    <div class="num">1</div>
+    <div>
+      <b style="color:#fff">A conversão de MQL para reunião caiu pela metade em três meses.</b>
+      <div class="p">
+        43,3% em setembro, 24,8% em outubro, 17,7% em novembro. É a queda mais consistente do funil
+        e nenhuma ação de mídia resolve sozinha. Se o time de growth não endereçar isso em dezembro,
+        o volume de MQL vai continuar subindo e o faturamento não acompanha.
+      </div>
+    </div>
+  </div>
+  <div class="alvo">
+    <div class="num">2</div>
+    <div>
+      <b style="color:#fff">Dezembro não tem meta na BP.</b>
+      <div class="p">
+        Todas as análises estão rodando sem comparação com meta, porque a BP de dezembro ainda não tem
+        os números. Sem isso, não existe semáforo: só tendência contra o próprio histórico.
+        É uma decisão de 10 minutos que destrava a leitura do mês inteiro.
+      </div>
+    </div>
+  </div>
+  <div class="alvo">
+    <div class="num w">3</div>
+    <div>
+      <b style="color:#fff">O ticket médio caiu 43% em dois meses.</b>
+      <div class="p">
+        R$ 19.626 em outubro para R$ 11.087 em novembro. Com mais lead e lead mais barato, está entrando
+        um perfil que compra menos. Não é problema de mídia nem de comercial isolados: é uma conversa
+        de oferta e de ICP que precisa dos dois.
+      </div>
+    </div>
+  </div>
+  <div class="alvo">
+    <div class="num w">4</div>
+    <div>
+      <b style="color:#fff">Nenhuma peça nova entrou na 105 desde o fim de novembro.</b>
+      <div class="p">
+        O 1294 está em fadiga e segue carregando a campanha porque não há substituto pronto no conjunto.
+        A regra da casa é não pausar anúncio que ainda gera MQL sem ter 2 ou 3 substitutos ao lado.
+        Isso é fila de produção, e vale combinar prazo na reunião.
+      </div>
+    </div>
+  </div>
+  <div class="alvo">
+    <div class="num b">5</div>
+    <div>
+      <b style="color:#fff">A Aiyka não tem acesso ao Drive de criativos.</b>
+      <div class="p">
+        A conta dela vê 5 planilhas e nenhuma pasta de vídeo. No lançamento, o contorno foi o Paim subir
+        os 4 vídeos direto na Meta. Para a fila de dezembro funcionar sem depender disso, ela precisa de
+        leitura na pasta de finalizados. É um pedido de acesso, não um problema técnico.
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="interno">
+  <span>🔒</span>
+  <div><b>Documento interno da Legacy.</b> Contém investimento, faturamento, vendas e desempenho por criativo.
+  O link abre sem login: não encaminhe para fora da empresa.</div>
+</div>
+
+<div class="rod">
+  <div>
+    Período: 01 a 30/11/2026, mês fechado · publicado em 02/12/2026<br>
+    Fontes: planilha de mídia (abas Meta LEGADO [WEB] e Black Legacy Academy [WEB]), Meta Ads API
+    (Graph v21.0, conta act_746137414111847), Pipedrive (FUNIL LEGADO, por entrada na etapa) e
+    planilha do lançamento (aba Leads FB).<br>
+    Recorte: só mídia paga das campanhas 105 e 125. Orgânico, indicação e Quiz ficam fora.
+    Dezembro sem meta na BP, então sem comparação com planejado.
+  </div>
+  <div>Produzido pela Aiyka<br>Marketing · Tráfego Pago</div>
+</div>
+
+</div>
+</body>
+</html>
