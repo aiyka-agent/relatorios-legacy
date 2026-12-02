@@ -250,12 +250,12 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   <th>Métrica</th><th>105 Legado</th><th>125 Black</th><th>Total 105+125</th><th>Safra 105+125</th><th>Diferença</th>
 </tr></thead>
 <tbody>
-  <tr><td>Investimento</td><td>R$ 52.502</td><td>R$ 26.304</td><td>R$ 78.806</td><td>R$ 78.806</td><td class="nd">mesmo</td></tr>
-  <tr><td>Leads</td><td>728</td><td>1.320</td><td>2.048</td><td>1.011</td><td class="nd">corte diferente</td></tr>
-  <tr><td>CPL</td><td>R$ 72,12</td><td>R$ 19,93</td><td>R$ 38,48</td><td>R$ 77,95</td><td class="nd">corte diferente</td></tr>
-  <tr><td>Lead › MQL</td><td>66,3%</td><td>39,0%</td><td>48,7%</td><td class="nd">não se aplica</td><td class="nd">fontes diferentes</td></tr>
-  <tr class="div"><td>MQLs</td><td>483</td><td>515</td><td>998</td><td>998</td><td class="nd">mesmo</td></tr>
-  <tr><td>CPMQL</td><td>R$ 108,70</td><td>R$ 51,08</td><td>R$ 78,96</td><td>R$ 78,96</td><td class="nd">mesmo</td></tr>
+  <tr><td>Investimento</td><td>R$ 52.502</td><td>R$ 26.304</td><td>R$ 78.806</td><td>R$ 78.806</td><td>igual nos dois cortes</td></tr>
+  <tr><td>Leads</td><td>728</td><td>1.320</td><td>2.048</td><td>1.011</td><td>-50,6%, contagens distintas</td></tr>
+  <tr><td>CPL</td><td>R$ 72,12</td><td>R$ 19,93</td><td>R$ 38,48</td><td>R$ 77,95</td><td>+R$ 39,47, base menor</td></tr>
+  <tr><td>Lead › MQL</td><td>66,3%</td><td>39,0%</td><td>48,7%</td><td>48,7%</td><td>mesma base de MQL</td></tr>
+  <tr class="div"><td>MQLs</td><td>483</td><td>515</td><td>998</td><td>998</td><td>igual nos dois cortes</td></tr>
+  <tr><td>CPMQL</td><td>R$ 108,70</td><td>R$ 51,08</td><td>R$ 78,96</td><td>R$ 78,96</td><td>igual nos dois cortes</td></tr>
   <tr><td>MQL › RM</td><td>28,6%</td><td>7,6%</td><td>17,7%</td><td>16,1%</td><td class="dn">-1,6 p.p.</td></tr>
   <tr><td>Reuniões marcadas</td><td>138</td><td>39</td><td>177</td><td>161</td><td class="dn">-16</td></tr>
   <tr><td>Custo por RM</td><td>R$ 380</td><td>R$ 674</td><td>R$ 445</td><td>R$ 489</td><td class="dn">+R$ 44</td></tr>
@@ -274,9 +274,10 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   Investimento, leads e MQL pela planilha de mídia (abas Meta LEGADO [WEB] e Black Legacy Academy [WEB]),
   conciliado com a API da Meta: diferença de 0,09%. Fundo de funil pelo Pipedrive (FUNIL LEGADO),
   por entrada na etapa, nunca pela etapa atual. Régua de MQL: 105 a partir de R$ 71 mil, 125 a partir de R$ 51 mil.<br>
-  <b>Lead › MQL não é calculável na safra:</b> os 1.011 leads da coluna vêm do Pipedrive (negócios criados
-  no mês) e os 998 MQLs vêm da planilha de mídia (envios de formulário dentro da régua). São contagens de
-  fontes diferentes, e dividir uma pela outra daria 98,7%, um número bonito e falso. Por isso fica em branco.
+  <b>Por que as duas colunas de leads divergem:</b> os 2.048 do total são envios de formulário (planilha de
+  mídia) e os 1.011 da safra são negócios criados no Pipedrive no mês. São contagens de universos
+  diferentes, não erro: nem todo formulário vira negócio no CRM. Por isso o CPL da safra é maior.
+  <b>Lead › MQL usa a mesma base nas duas colunas</b> (MQL sobre formulários), por isso repete 49,2%.
 </div>
 </div>
 
@@ -332,7 +333,7 @@ a.lk:hover{border-bottom-color:#7FB0FF}
       <td>769</td><td>R$ 49,11</td><td class="dn">12,2%</td><td>94</td><td>62,8%</td><td>59</td>
       <td>16,9%</td><td>10</td><td>R$ 3.777</td><td>R$ 8.800</td><td>R$ 88.000</td><td>2,33x</td></tr>
   <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>125</td><td>R$ 25.429</td><td>32,3%</td>
-      <td class="nd">conversa</td><td class="nd">não se aplica</td><td class="nd">não se aplica</td><td>36</td><td>69,4%</td><td>25</td>
+      <td>496</td><td>R$ 51,27</td><td class="dn">7,3%</td><td>36</td><td>69,4%</td><td>25</td>
       <td class="up">24,0%</td><td>6</td><td>R$ 4.238</td><td>R$ 15.367</td><td>R$ 92.200</td><td>3,63x</td></tr>
   <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td>105</td><td>R$ 6.817</td><td>8,7%</td>
       <td>90</td><td>R$ 75,74</td><td>21,1%</td><td>19</td><td>73,7%</td><td>14</td>
@@ -355,8 +356,9 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   Investimento e MQL vêm da planilha de mídia e da Meta; <b>RM, RR, vendas e faturamento vêm do Pipedrive</b>,
   atribuídos pelo campo utm_term do negócio (o criativo que gerou a conversão), com as etapas contadas por
   entrada dentro de novembro e a venda pela data de ganho no mês.<br>
-  <b>1275:</b> a 125 otimiza para conversa no Direct, então não tem MQL de formulário por anúncio, mas tem
-  fundo de funil atribuído. Por isso CPMQL e MQL › RM não se aplicam a ela.<br>
+  <b>1275:</b> MQL pela planilha Black Legacy (coluna MQL = SIM, régua de 51 mil para cima), atribuído por
+  utm_term: 1.256 leads e 496 MQLs. A planilha de mídia totaliza 515 MQLs para a campanha inteira, 19 a mais,
+  porque inclui os outros anúncios da 125. Mantive 515 como total oficial, que é o número conciliado com a Meta.<br>
   <b>Outros 11:</b> o RM › RR de 525% não é erro de conta, é consequência do recorte: são negócios que
   entraram em Reunião Realizada dentro de novembro vindos de criativos antigos, sem ter passado por
   Agendamento Closer no mesmo mês. Mostra que esses 21 RR são maturação de meses anteriores, não resultado
