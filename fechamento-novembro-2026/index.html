@@ -92,6 +92,24 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 @media(max-width:860px){.g4,.g3,.g2{grid-template-columns:1fr 1fr}h1{font-size:26px}
   body{padding:28px 14px 50px}.v{font-size:21px}.pauta{flex-direction:column;gap:7px}}
 @media(max-width:560px){.g4,.g3,.g2{grid-template-columns:1fr}table{font-size:11.5px}}
+/* calculadora de cenarios */
+.calc{background:#111823;border:1px solid #243041;border-radius:10px;padding:17px 18px;margin:15px 0}
+.calcg{display:grid;grid-template-columns:repeat(5,1fr);gap:11px;margin-bottom:5px}
+.cf label{display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#7f8da3;margin-bottom:5px;font-weight:700}
+.cf input{width:100%;background:#0b1118;border:1px solid #2b3747;border-radius:6px;color:#e8edf4;
+  font-family:var(--ft);font-size:15px;font-weight:700;padding:8px 9px;text-align:center}
+.cf input:focus{outline:none;border-color:#3d87f5;background:#0d1520}
+.cf .hint{font-size:10px;color:#5d6b7e;margin-top:4px;text-align:center}
+.cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px;align-items:center}
+.cbtn{background:#1a2432;border:1px solid #2b3747;color:#b8c4d4;border-radius:6px;padding:6px 11px;
+  font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.cbtn:hover{background:#223044;color:#e8edf4;border-color:#3d87f5}
+.cbtn.on{background:#1d3c6e;border-color:#3d87f5;color:#fff}
+.clab{font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#5d6b7e;font-weight:700;margin-right:3px}
+.alerta{background:#1d1410;border-left:3px solid #d98326;border-radius:0 7px 7px 0;padding:10px 13px;
+  margin-top:12px;font-size:12.5px;color:#e8d5bd;display:none}
+.alerta.on{display:block}
+@media(max-width:860px){.calcg{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -591,70 +609,132 @@ a.lk:hover{border-bottom-color:#7FB0FF}
     R$ 3.421 já investidos em 01 e 02/12 estão somados em todas as linhas.
   </div>
   <div class="dest">
-    <b>Premissa de custo: CPMQL de R$ 100, não os R$ 78,96 de novembro.</b> É 27% mais caro, e é a premissa
-    conservadora pedida para esta projeção: dezembro tem leilão mais disputado, o 1294 já vinha subindo de
-    R$ 102 para R$ 145 e a 105 não tem criativo novo. <b>O CPL implícito é R$ 48,70</b>, derivado da taxa
-    Lead › MQL de 48,7%. As outras taxas são as do comercial em novembro: MQL › RM 17,7%, RM › RR 74,0%,
-    RR › Venda 17,6% e ticket de R$ 11.087.
+    <b>A projeção abre em CPMQL de R$ 100, não nos R$ 78,96 de novembro.</b> É 27% mais caro, e é a premissa
+    conservadora: dezembro tem leilão mais disputado, o 1294 já vinha subindo de R$ 102 para R$ 145 e a 105
+    não tem criativo novo. <b>O CPL implícito é R$ 48,70</b>, derivado da taxa Lead › MQL de 48,7%. As outras
+    taxas são as do comercial em novembro: MQL › RM 17,7%, RM › RR 74,0%, RR › Venda 17,6% e ticket de
+    R$ 11.087.<br><br>
+    <b>Mas nada disso está travado:</b> os campos abaixo são editáveis. Mude o CPL, qualquer uma das quatro
+    taxas, o ticket ou a meta, e as faixas de R$ 45 mil a R$ 75 mil recalculam na hora. É para você testar
+    cenário de melhoria de custo e de comercial sem depender de mim.
   </div>
+</div>
+
+<div class="calc">
+  <div class="clab" style="margin-bottom:11px">Premissas · mexa nos campos e a tabela recalcula</div>
+  <div class="calcg">
+    <div class="cf"><label>CPL</label><input id="i_cpl" type="number" step="0.01" value="48.70">
+      <div class="hint">nov: R$ 38,48</div></div>
+    <div class="cf"><label>Lead › MQL</label><input id="i_lm" type="number" step="0.1" value="48.7">
+      <div class="hint">nov: 48,7%</div></div>
+    <div class="cf"><label>MQL › RM</label><input id="i_mrm" type="number" step="0.1" value="17.7">
+      <div class="hint">nov: 17,7% · out: 24,8%</div></div>
+    <div class="cf"><label>RM › RR</label><input id="i_rmrr" type="number" step="0.1" value="74.0">
+      <div class="hint">nov: 74,0%</div></div>
+    <div class="cf"><label>RR › Venda</label><input id="i_rrv" type="number" step="0.1" value="17.6">
+      <div class="hint">nov: 17,6% · out: 27,7%</div></div>
+  </div>
+  <div class="calcg" style="grid-template-columns:repeat(2,1fr);max-width:420px;margin-top:11px">
+    <div class="cf"><label>Ticket médio</label><input id="i_tk" type="number" step="1" value="11087">
+      <div class="hint">nov: R$ 11.087 · out: R$ 20.515</div></div>
+    <div class="cf"><label>Meta do mês</label><input id="i_meta" type="number" step="1000" value="513000">
+      <div class="hint">hub: R$ 513.000</div></div>
+  </div>
+  <div class="cbtns">
+    <span class="clab">Atalhos</span>
+    <button class="cbtn" onclick="preset('nov')">Novembro realizado</button>
+    <button class="cbtn" onclick="preset('cpmql100')">CPMQL R$ 100</button>
+    <button class="cbtn" onclick="preset('comercial')">Comercial de outubro</button>
+    <button class="cbtn" onclick="preset('ambos')">CPMQL R$ 100 + comercial de outubro</button>
+  </div>
+  <div class="alerta" id="alerta"></div>
 </div>
 
 <div class="tablewrap card">
 <table>
 <thead><tr>
   <th>Verba do mês</th><th>Até 18/12</th><th>19 a 31/12</th><th>Leads</th><th>CPL</th>
-  <th>MQL</th><th>CPMQL</th><th>MQL›RM</th><th>RM</th><th>Custo/RM</th><th>RR</th><th>Custo/RR</th>
+  <th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo/RM</th><th>RR</th><th>Custo/RR</th>
   <th>Vendas</th><th>Custo/venda</th><th>Faturamento</th><th>ROAS</th><th>% da meta</th>
 </tr></thead>
-<tbody>
-  <tr><td><b>R$ 40 mil</b><br><span class="nd">piso, perto do ritmo atual</span></td>
-      <td>R$ 1.725/dia</td><td>R$ 690/dia</td>
-      <td>821</td><td>R$ 48,70</td><td>400</td><td>R$ 100</td><td>17,7%</td>
-      <td>71</td><td>R$ 565</td><td>52</td><td>R$ 763</td>
-      <td>9,2</td><td>R$ 4.338</td><td>R$ 102.233</td><td class="dn">2,56x</td><td class="dn">19,9%</td></tr>
-  <tr><td><b>R$ 45 mil</b></td>
-      <td>R$ 1.961/dia</td><td>R$ 785/dia</td>
-      <td>924</td><td>R$ 48,70</td><td>450</td><td>R$ 100</td><td>17,7%</td>
-      <td>80</td><td>R$ 565</td><td>59</td><td>R$ 763</td>
-      <td>10,4</td><td>R$ 4.338</td><td>R$ 115.012</td><td class="dn">2,56x</td><td class="dn">22,4%</td></tr>
-  <tr><td><b>R$ 60 mil</b><br><span class="nd">perto do ritmo de novembro</span></td>
-      <td>R$ 2.669/dia</td><td>R$ 1.068/dia</td>
-      <td>1.232</td><td>R$ 48,70</td><td>600</td><td>R$ 100</td><td>17,7%</td>
-      <td>106</td><td>R$ 565</td><td>79</td><td>R$ 763</td>
-      <td>13,8</td><td>R$ 4.338</td><td>R$ 153.350</td><td class="dn">2,56x</td><td class="dn">29,9%</td></tr>
-  <tr><td><b>R$ 75 mil</b><br><span class="nd">teto, novembro +30% na 1ª janela</span></td>
-      <td>R$ 3.376/dia</td><td>R$ 1.351/dia</td>
-      <td>1.540</td><td>R$ 48,70</td><td>750</td><td>R$ 100</td><td>17,7%</td>
-      <td>133</td><td>R$ 565</td><td>98</td><td>R$ 763</td>
-      <td>17,3</td><td>R$ 4.338</td><td>R$ 191.687</td><td class="dn">2,56x</td><td class="dn">37,4%</td></tr>
-  <tr class="div"><td><b>R$ 60 mil + consertar MQL › RM</b><br><span class="nd">mesma verba, taxa de outubro</span></td>
-      <td>R$ 2.669/dia</td><td>R$ 1.068/dia</td>
-      <td>1.232</td><td>R$ 48,70</td><td>600</td><td>R$ 100</td><td class="up">24,8%</td>
-      <td class="up">149</td><td class="up">R$ 403</td><td class="up">110</td><td class="up">R$ 545</td>
-      <td class="up">19,4</td><td class="up">R$ 3.096</td><td class="up">R$ 214.863</td>
-      <td class="up">3,58x</td><td class="up">41,9%</td></tr>
-  <tr class="tot"><td><b>R$ 75 mil + consertar MQL › RM</b><br><span class="nd">mesma verba, taxa de outubro</span></td>
-      <td>R$ 3.376/dia</td><td>R$ 1.351/dia</td>
-      <td>1.540</td><td>R$ 48,70</td><td>750</td><td>R$ 100</td><td class="up">24,8%</td>
-      <td class="up">186</td><td class="up">R$ 403</td><td class="up">138</td><td class="up">R$ 545</td>
-      <td class="up">24,2</td><td class="up">R$ 3.096</td><td class="up">R$ 268.579</td>
-      <td class="up">3,58x</td><td class="up">52,4%</td></tr>
-</tbody>
+<tbody id="corpo"></tbody>
 </table>
 <div class="nota">
-  <b>Com CPMQL de R$ 100, o ROAS é 2,56x em qualquer verba.</b> CPL, CPMQL, custo por RM, custo por RR, custo
-  por venda e ROAS não mudam de linha para linha: <b>só o volume muda, a eficiência não</b>. Dobrar a verba
-  dobra o faturamento e mantém o retorno, então a escolha da verba é uma decisão de caixa e de capacidade de
-  atendimento, não de eficiência.<br>
-  <b>As duas últimas linhas são as que mudam o retorno de verdade:</b> consertar MQL › RM leva o ROAS de
-  2,56x para 3,58x e o custo por venda de R$ 4.338 para R$ 3.096, sem um real a mais de mídia. R$ 60 mil com
-  a taxa de outubro entrega mais que R$ 75 mil com a taxa de novembro (R$ 214.863 contra R$ 191.687).<br>
-  <b>Para a meta de R$ 513 mil só com mídia</b> seriam necessários cerca de <b>R$ 200 mil</b> na taxa atual,
-  ou <b>R$ 143 mil</b> com a taxa de outubro. Nenhum dos dois está em discussão, e é por isso que a meta
-  depende do <b>forecast de R$ 460.097 já no CRM</b> (seção 6): mídia nova em dezembro entrega entre 20% e
-  37% dela, e o resto vem de fechar o que já está aberto.
+  <b>Os campos acima são editáveis:</b> mude o CPL ou qualquer taxa e as quatro faixas de verba recalculam na
+  hora. Os valores que abrem a página são a projeção conservadora (CPMQL de R$ 100, que equivale a CPL de
+  R$ 48,70, com as taxas do comercial em novembro). Os atalhos trocam tudo de uma vez.<br>
+  <b>Com taxas fixas, o ROAS é igual nas quatro faixas:</b> só o volume muda, a eficiência não. Dobrar a verba
+  dobra o faturamento e mantém o retorno, então escolher a verba é decisão de caixa e de capacidade de
+  atendimento. <b>Quem muda o retorno é a taxa</b>, e é isso que os atalhos mostram.<br>
+  A coluna "Até 18/12" é o ritmo diário na janela presencial (16 dias) e a "19 a 31/12" é a janela remota
+  (13 dias) a 40% do ritmo. Os R$ 3.421 já investidos em 01 e 02/12 estão somados em todas as faixas.
 </div>
 </div>
+
+<script>
+var FX = [45000, 50000, 60000, 75000];
+var JA = 3421, D1 = 16, D2 = 13, RED = 0.4;
+var PRESETS = {
+  nov:       {cpl:38.48, lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
+  cpmql100:  {cpl:48.70, lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
+  comercial: {cpl:38.48, lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087},
+  ambos:     {cpl:48.70, lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087}
+};
+function br(n, d) {
+  if (!isFinite(n)) return 'n/a';
+  return n.toLocaleString('pt-BR', {minimumFractionDigits:d||0, maximumFractionDigits:d||0});
+}
+function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+function preset(k) {
+  var p = PRESETS[k];
+  document.getElementById('i_cpl').value  = p.cpl;
+  document.getElementById('i_lm').value   = p.lm;
+  document.getElementById('i_mrm').value  = p.mrm;
+  document.getElementById('i_rmrr').value = p.rmrr;
+  document.getElementById('i_rrv').value  = p.rrv;
+  document.getElementById('i_tk').value   = p.tk;
+  calc();
+}
+function calc() {
+  var cpl = num('i_cpl'), lm = num('i_lm')/100, mrm = num('i_mrm')/100,
+      rmrr = num('i_rmrr')/100, rrv = num('i_rrv')/100, tk = num('i_tk'), meta = num('i_meta');
+  var av = [];
+  if (cpl <= 0) av.push('CPL tem de ser maior que zero.');
+  [['Lead \u203a MQL', lm], ['MQL \u203a RM', mrm], ['RM \u203a RR', rmrr], ['RR \u203a Venda', rrv]].forEach(function(x){
+    if (x[1] > 1) av.push(x[0] + ' acima de 100%.');
+  });
+  if (mrm > 0.45) av.push('MQL \u203a RM de ' + br(mrm*100,1) + '% \u00e9 bem acima do melhor m\u00eas (43,3% em setembro): confira se \u00e9 cen\u00e1rio ou otimismo.');
+  if (cpl < 25) av.push('CPL de R$ ' + br(cpl,2) + ' nunca aconteceu nas campanhas 105 e 125: o melhor foi R$ 31,76 em novembro somando org\u00e2nico.');
+  var al = document.getElementById('alerta');
+  al.innerHTML = av.length ? '<b>Aten\u00e7\u00e3o:</b> ' + av.join(' ') : '';
+  al.className = av.length ? 'alerta on' : 'alerta';
+
+  var html = '';
+  FX.forEach(function(v, i) {
+    var r1 = (v - JA) / (D1 + RED * D2), r2 = r1 * RED;
+    var leads = v / cpl, mql = leads * lm, rm = mql * mrm, rr = rm * rmrr, vd = rr * rrv;
+    var fat = vd * tk, roas = fat / v, pm = meta > 0 ? 100 * fat / meta : 0;
+    var cls = pm >= 50 ? 'up' : (pm < 25 ? 'dn' : '');
+    var rcls = roas >= 4 ? 'up' : (roas < 2 ? 'dn' : '');
+    html += '<tr' + (i === FX.length - 1 ? ' class="tot"' : '') + '>'
+      + '<td><b>R$ ' + br(v/1000) + ' mil</b></td>'
+      + '<td>R$ ' + br(r1) + '/dia</td><td>R$ ' + br(r2) + '/dia</td>'
+      + '<td>' + br(leads) + '</td><td>R$ ' + br(cpl,2) + '</td>'
+      + '<td>' + br(mql) + '</td><td>R$ ' + br(mql > 0 ? v/mql : NaN, 2) + '</td>'
+      + '<td>' + br(rm) + '</td><td>R$ ' + br(rm > 0 ? v/rm : NaN) + '</td>'
+      + '<td>' + br(rr) + '</td><td>R$ ' + br(rr > 0 ? v/rr : NaN) + '</td>'
+      + '<td><b>' + br(vd,1) + '</b></td><td>R$ ' + br(vd > 0 ? v/vd : NaN) + '</td>'
+      + '<td><b>R$ ' + br(fat) + '</b></td>'
+      + '<td class="' + rcls + '">' + br(roas,2).replace('.', ',') + 'x</td>'
+      + '<td class="' + cls + '">' + br(pm,1) + '%</td></tr>';
+  });
+  document.getElementById('corpo').innerHTML = html;
+}
+['i_cpl','i_lm','i_mrm','i_rmrr','i_rrv','i_tk','i_meta'].forEach(function(id){
+  document.getElementById(id).addEventListener('input', calc);
+});
+calc();
+</script>
 
 <div class="card">
   <div class="lead">Minha recomendação: R$ 60 mil, com a linha de eficiência como alvo</div>
@@ -667,7 +747,8 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   <div class="dest">
     <b>Se for para escolher uma coisa só, escolha a taxa, não a verba.</b> R$ 60 mil com MQL › RM de outubro
     entrega R$ 214.863; R$ 75 mil com a taxa de novembro entrega R$ 191.687. <b>São R$ 15 mil menos de mídia
-    e R$ 23 mil mais de faturamento.</b>
+    e R$ 23 mil mais de faturamento.</b> Dá para conferir na calculadora: deixe o CPL em 48,70, troque
+    MQL › RM para 24,8 e compare a linha de R$ 60 mil com a de R$ 75 mil no valor original.
   </div>
   <div class="p" style="margin-top:9px">
     <b>Como eu tocaria a redução:</b> ritmo cheio até 18/12, cerca de 60% entre 19 e 24/12 e cerca de 30%
@@ -851,7 +932,7 @@ a.lk:hover{border-bottom-color:#7FB0FF}
     <div>
       <b style="color:#fff">Decisão · verba de dezembro: cenário B ou C?</b>
       <div class="p">
-        As faixas estão na seção 7, de R$ 40 mil a R$ 75 mil, todas com CPMQL de R$ 100 e redução depois do
+        As faixas estão na seção 7, de R$ 45 mil a R$ 75 mil, todas com CPMQL de R$ 100 e redução depois do
         dia 18. <b>Recomendo R$ 60 mil</b>, que mantém o ritmo de novembro na janela presencial e entrega 600
         MQLs no mês. O R$ 75 mil só se justifica se o fundo de funil for endereçado nesta semana, porque gera
         750 MQLs e <b>a resposta sobre absorver esse volume é do comercial remoto</b>, não minha. A BP não tem
