@@ -743,10 +743,11 @@ a.lk:hover{border-bottom-color:#7FB0FF}
     não tem criativo novo. <b>O CPL implícito é R$ 48,70</b>, derivado da taxa Lead › MQL de 48,7%. As outras
     taxas são as do comercial em novembro: MQL › RM 17,7%, RM › RR 74,0%, RR › Venda 17,6% e ticket de
     R$ 11.087.<br><br>
-    <b>Mas nada disso está travado:</b> os campos abaixo são editáveis. Mude o CPMQL, qualquer uma das quatro
-    taxas, o ticket ou a meta, e as faixas de R$ 45 mil a R$ 75 mil recalculam na hora. É para você testar
-    cenário de melhoria de custo e de comercial sem depender de mim. <b>A régua é o CPMQL, não o CPL:</b> o
-    custo por lead aparece na tabela como número derivado, porque é consequência, não premissa.
+    <b>Mas nada disso está travado:</b> os campos abaixo são editáveis. Mude o CPMQL, as três taxas do comercial
+    ou o ticket, e as faixas de R$ 45 mil a R$ 75 mil recalculam na hora. É para você testar cenário de melhoria
+    de custo e de comercial sem depender de mim. <b>A régua é o CPMQL, não o CPL:</b> a conta começa no MQL
+    porque é assim que vocês olham. A meta de R$ 513.000 é a do hub e está fixa, para a coluna "% da meta"
+    continuar comparável entre cenários.
   </div>
 </div>
 
@@ -755,8 +756,6 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   <div class="calcg">
     <div class="cf"><label>CPMQL</label><input id="i_cpmql" type="number" step="1" value="100">
       <div class="hint">nov: R$ 78,96 · out: R$ 147,78</div></div>
-    <div class="cf"><label>Lead › MQL</label><input id="i_lm" type="number" step="0.1" value="48.7">
-      <div class="hint">nov: 48,7%</div></div>
     <div class="cf"><label>MQL › RM</label><input id="i_mrm" type="number" step="0.1" value="17.7">
       <div class="hint">nov: 17,7% · out: 24,8%</div></div>
     <div class="cf"><label>RM › RR</label><input id="i_rmrr" type="number" step="0.1" value="74.0">
@@ -764,11 +763,9 @@ a.lk:hover{border-bottom-color:#7FB0FF}
     <div class="cf"><label>RR › Venda</label><input id="i_rrv" type="number" step="0.1" value="17.6">
       <div class="hint">nov: 17,6% · out: 27,7%</div></div>
   </div>
-  <div class="calcg" style="grid-template-columns:repeat(2,1fr);max-width:420px;margin-top:11px">
+  <div class="calcg" style="grid-template-columns:1fr;max-width:205px;margin-top:11px">
     <div class="cf"><label>Ticket médio</label><input id="i_tk" type="number" step="1" value="11087">
       <div class="hint">nov: R$ 11.087 · out: R$ 20.515</div></div>
-    <div class="cf"><label>Meta do mês</label><input id="i_meta" type="number" step="1000" value="513000">
-      <div class="hint">hub: R$ 513.000</div></div>
   </div>
   <div class="cbtns">
     <span class="clab">Atalhos</span>
@@ -793,9 +790,8 @@ a.lk:hover{border-bottom-color:#7FB0FF}
   <b>Os campos acima são editáveis:</b> mude o CPMQL ou qualquer taxa e as quatro faixas de verba recalculam
   na hora. A página abre na projeção conservadora: CPMQL de R$ 100 com as taxas do comercial em novembro. Os
   atalhos trocam tudo de uma vez.<br>
-  <b>O MQL é a base da conta:</b> a verba dividida pelo CPMQL dá o número de MQLs, e o restante do funil sai
-  das taxas. O campo Lead › MQL serve para converter MQL em leads quando você quiser comparar com o CPL
-  histórico, mas a régua da projeção é o CPMQL.<br>
+  <b>O MQL é a base da conta:</b> a verba dividida pelo CPMQL dá o número de MQLs, e as três taxas levam até a
+  venda. A coluna "% da meta" usa os R$ 513.000 de dezembro, lidos do hub.<br>
   <b>Com taxas fixas, o ROAS é igual nas quatro faixas:</b> só o volume muda, a eficiência não. Dobrar a verba
   dobra o faturamento e mantém o retorno, então escolher a verba é decisão de caixa e de capacidade de
   atendimento. <b>Quem muda o retorno é a taxa</b>, e é isso que os atalhos mostram.<br>
@@ -806,12 +802,13 @@ a.lk:hover{border-bottom-color:#7FB0FF}
 
 <script>
 var FX = [45000, 50000, 60000, 75000];
+var META = 513000;  // meta de dezembro, hub Sales Ops
 var JA = 3421, D1 = 16, D2 = 13, RED = 0.4;
 var PRESETS = {
-  nov:       {cpmql:78.96, lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
-  cpmql100:  {cpmql:100,   lm:48.7, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
-  comercial: {cpmql:78.96, lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087},
-  ambos:     {cpmql:100,   lm:48.7, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087}
+  nov:       {cpmql:78.96, mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
+  cpmql100:  {cpmql:100,   mrm:17.7, rmrr:74.0, rrv:17.6, tk:11087},
+  comercial: {cpmql:78.96, mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087},
+  ambos:     {cpmql:100,   mrm:24.8, rmrr:74.0, rrv:27.7, tk:11087}
 };
 function br(n, d) {
   if (!isFinite(n)) return 'n/a';
@@ -821,7 +818,6 @@ function num(id) { var v = parseFloat(document.getElementById(id).value); return
 function preset(k) {
   var p = PRESETS[k];
   document.getElementById('i_cpmql').value = p.cpmql;
-  document.getElementById('i_lm').value   = p.lm;
   document.getElementById('i_mrm').value  = p.mrm;
   document.getElementById('i_rmrr').value = p.rmrr;
   document.getElementById('i_rrv').value  = p.rrv;
@@ -829,12 +825,11 @@ function preset(k) {
   calc();
 }
 function calc() {
-  var cpmql = num('i_cpmql'), lm = num('i_lm')/100, mrm = num('i_mrm')/100,
-      rmrr = num('i_rmrr')/100, rrv = num('i_rrv')/100, tk = num('i_tk'), meta = num('i_meta');
-  var cpl = cpmql * lm;
+  var cpmql = num('i_cpmql'), mrm = num('i_mrm')/100,
+      rmrr = num('i_rmrr')/100, rrv = num('i_rrv')/100, tk = num('i_tk');
   var av = [];
   if (cpmql <= 0) av.push('CPMQL tem de ser maior que zero.');
-  [['Lead \u203a MQL', lm], ['MQL \u203a RM', mrm], ['RM \u203a RR', rmrr], ['RR \u203a Venda', rrv]].forEach(function(x){
+  [['MQL \u203a RM', mrm], ['RM \u203a RR', rmrr], ['RR \u203a Venda', rrv]].forEach(function(x){
     if (x[1] > 1) av.push(x[0] + ' acima de 100%.');
   });
   if (mrm > 0.45) av.push('MQL \u203a RM de ' + br(mrm*100,1) + '% \u00e9 bem acima do melhor m\u00eas (43,3% em setembro): confira se \u00e9 cen\u00e1rio ou otimismo.');
@@ -846,8 +841,8 @@ function calc() {
   var html = '';
   FX.forEach(function(v, i) {
     var r1 = (v - JA) / (D1 + RED * D2), r2 = r1 * RED;
-      var mql = v / cpmql, leads = lm > 0 ? mql / lm : 0, rm = mql * mrm, rr = rm * rmrr, vd = rr * rrv;
-    var fat = vd * tk, roas = fat / v, pm = meta > 0 ? 100 * fat / meta : 0;
+      var mql = v / cpmql, rm = mql * mrm, rr = rm * rmrr, vd = rr * rrv;
+    var fat = vd * tk, roas = fat / v, pm = 100 * fat / META;
     var cls = pm >= 50 ? 'up' : (pm < 25 ? 'dn' : '');
     var rcls = roas >= 4 ? 'up' : (roas < 2 ? 'dn' : '');
     html += '<tr' + (i === FX.length - 1 ? ' class="tot"' : '') + '>'
@@ -862,7 +857,7 @@ function calc() {
   });
   document.getElementById('corpo').innerHTML = html;
 }
-['i_cpmql','i_lm','i_mrm','i_rmrr','i_rrv','i_tk','i_meta'].forEach(function(id){
+['i_cpmql','i_mrm','i_rmrr','i_rrv','i_tk'].forEach(function(id){
   document.getElementById(id).addEventListener('input', calc);
 });
 calc();
