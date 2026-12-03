@@ -34,6 +34,19 @@ a.item:hover::after{color:var(--azul);transform:translateX(2px)}
 .tag{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;flex:none;
      padding:3px 8px;border-radius:30px;background:rgba(65,133,244,.14);color:#7FB0FF}
 .tag.ok{background:rgba(43,191,126,.14);color:#4FD6A0}
+.busca{position:relative;margin:26px 0 4px}
+.busca input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;
+     color:var(--txt);font-family:var(--fb);font-size:14px;padding:12px 40px 12px 40px;outline:none;transition:.16s}
+.busca input::placeholder{color:var(--txt3)}
+.busca input:focus{border-color:var(--azul);background:#0E1B30}
+.busca .lupa{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--txt3);
+     font-size:19px;font-weight:700;pointer-events:none;line-height:1}
+.busca .limpa{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;
+     color:var(--txt3);font-size:17px;cursor:pointer;padding:4px 7px;line-height:1;display:none}
+.busca .limpa:hover{color:var(--txt)}
+.conta{color:var(--txt3);font-size:11.8px;margin:9px 0 2px;min-height:16px}
+.vazio{display:none;background:var(--card);border:1px dashed var(--line);border-radius:10px;
+     padding:20px 18px;color:var(--txt2);font-size:13.2px;line-height:1.6;margin-top:10px}
 .rodape{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
         color:var(--txt3);font-size:11.8px;line-height:1.7}
 .aviso{background:rgba(226,87,87,.07);border:1px solid rgba(226,87,87,.26);border-radius:11px;
@@ -54,6 +67,15 @@ a.item:hover::after{color:var(--azul);transform:translateX(2px)}
       e permanece disponível para consulta depois de publicado.
     </div>
   </div>
+
+  <div class="busca">
+    <span class="lupa">⌕</span>
+    <input id="q" type="search" autocomplete="off" placeholder="Buscar por campanha, per&iacute;odo ou assunto (ex: lan&ccedil;amento, novembro, 1294)">
+    <button class="limpa" id="limpa" type="button" title="Limpar busca">&times;</button>
+  </div>
+  <div class="conta" id="conta"></div>
+  <div class="vazio" id="vazio">Nenhum relat&oacute;rio corresponde a essa busca. A busca procura no
+  t&iacute;tulo, na descri&ccedil;&atilde;o e no endere&ccedil;o de cada relat&oacute;rio.</div>
 
   <div class="secao">Dezembro de 2026</div>
 
@@ -133,5 +155,49 @@ a.item:hover::after{color:var(--azul);transform:translateX(2px)}
   </div>
 
 </div>
+
+<script>
+(function(){
+  var q=document.getElementById('q'), conta=document.getElementById('conta'),
+      vazio=document.getElementById('vazio'), limpa=document.getElementById('limpa');
+  var itens=[].slice.call(document.querySelectorAll('a.item'));
+  var secoes=[].slice.call(document.querySelectorAll('.secao'));
+  // texto de busca de cada item: titulo + descricao + href
+  itens.forEach(function(el){
+    el.dataset.busca=norm(el.textContent+' '+el.getAttribute('href'));
+  });
+  function norm(s){
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
+  }
+  var total=itens.length;
+  function filtra(){
+    var termos=norm(q.value).split(' ').filter(Boolean);
+    var vis=0;
+    itens.forEach(function(el){
+      var ok=termos.every(function(t){return el.dataset.busca.indexOf(t)>-1;});
+      el.style.display=ok?'':'none';
+      if(ok)vis++;
+    });
+    // esconde cabecalho de mes que ficou sem item visivel
+    secoes.forEach(function(s){
+      var n=0, el=s.nextElementSibling;
+      while(el&&!el.classList.contains('secao')){
+        if(el.classList.contains('item')&&el.style.display!=='none')n++;
+        el=el.nextElementSibling;
+      }
+      s.style.display=n?'':'none';
+    });
+    limpa.style.display=q.value?'block':'none';
+    vazio.style.display=vis?'none':'block';
+    conta.textContent=termos.length
+      ? (vis+' de '+total+' relat'+String.fromCharCode(243)+'rios')
+      : (total+' relat'+String.fromCharCode(243)+'rios publicados');
+  }
+  q.addEventListener('input',filtra);
+  limpa.addEventListener('click',function(){q.value='';filtra();q.focus();});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';filtra();}});
+  filtra();
+})();
+</script>
 </body>
 </html>
