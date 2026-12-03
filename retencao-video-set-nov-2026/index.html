@@ -196,183 +196,162 @@ viewBox="0 0 10330.57 2236.74"
     <div class="title-row">
     <div>
       <div class="label">Criativos · campanhas 105 Legado e 125 Black · mídia paga</div>
-      <h1>Retenção de vídeo por anúncio</h1>
-      <div class="sub">Hook e hold de todas as peças, 01/09 a 30/11/2026</div>
+      <h1>Retenção de vídeo e venda por anúncio</h1>
+      <div class="sub">Hook, hold e o que cada peça faturou, 01/09 a 30/11/2026</div>
     </div>
-    <span class="pill">Meta Ads · Graph v21.0</span>
+    <span class="pill">Meta Ads · Pipedrive</span>
   </div>
   <div class="cta-strip">
     <div><span class="cta-k">Período</span><span class="cta-v">3 meses, 01/09 a 30/11/2026</span></div>
-    <div><span class="cta-k">Anúncios</span><span class="cta-v">20 peças, 2 campanhas</span></div>
     <div><span class="cta-k">Investimento</span><span class="cta-v">R$ 199.251</span></div>
-    <div><span class="cta-k">Resultado</span><span class="cta-v">3.370 leads · 519 MQL</span></div>
+    <div><span class="cta-k">Faturamento</span><span class="cta-v">R$ 1.000.900 · 60 vendas</span></div>
+    <div><span class="cta-k">ROAS do período</span><span class="cta-v">5,02x</span></div>
   </div>
 </header>
 
-<div class="band">Antes de ler · como hook e hold estão calculados</div>
+<div class="band">Leia isto primeiro · hook e hold não decidem nada sozinhos</div>
 
 <section>
   <div class="sec-head">
-    <h2>A régua é a do mercado, com uma adaptação forçada pela API</h2>
-    <p>Vale ler antes da tabela, porque o denominador muda a ordem das peças.</p>
+    <h2>A métrica de atenção é diagnóstico, não veredicto</h2>
+    <p>Esta página existia antes só com hook, hold e CPMQL, e levava a uma recomendação errada.</p>
+  </div>
+  <div class="callout">
+    <span>🔴</span>
+    <div><b>O que estava errado na primeira versão desta análise</b>
+    <p>Em 03/12/2026 publiquei que o <b>1261</b> era a pior peça do trimestre em hook (3,5%) e hold
+    (0,86%) e recomendei reduzir a participação dele na verba. <b>Faltava a venda na conta.</b></p>
+    <p>Com venda: o 1261 é o <b>maior gerador de faturamento do período, R$ 368.800 em 20 vendas,
+    ROAS de 5,50x</b> e a melhor conversão de MQL em venda entre as peças grandes, 24,4%. Se a
+    recomendação tivesse sido seguida, a peça que mais fatura teria sido cortada por uma métrica de meio
+    de funil.</p>
+    <p><b>Regra registrada na casa em 03/12/2026 (R-019), definida por Anderson Paim:</b> antes de
+    recomendar pausar, cortar verba ou reduzir participação de uma peça, trazer o que ela já vendeu.
+    Quando a atenção está ruim mas a peça vende, o caminho é <b>subir o mesmo anúncio com gancho
+    diferente</b>, mantendo o que está no ar.</p></div>
   </div>
   <div class="tablewrap">
     <table class="tb">
-      <thead><tr><th>Métrica</th><th>Como está calculada</th><th>O que ela responde</th></tr></thead>
+      <thead><tr><th>Métrica</th><th>Como está calculada</th><th>Para que serve</th></tr></thead>
       <tbody>
-        <tr><td><b>Hook</b></td><td>assistiu 25% ÷ impressões</td><td>De cada 100 pessoas que viram o anúncio, quantas ficaram até um quarto do vídeo</td></tr>
-        <tr><td><b>Hold</b></td><td>assistiu 100% ÷ impressões</td><td>De cada 100 pessoas que viram o anúncio, quantas assistiram até o fim</td></tr>
-        <tr class="soma"><td><b>Tempo médio</b></td><td>campo de tempo médio assistido da API</td><td>Quantos segundos a peça segura, em média</td></tr>
+        <tr><td><b>Hook</b></td><td>assistiu 25% ÷ impressões</td><td>Diagnóstico da porta de entrada: se o gancho está segurando ou não</td></tr>
+        <tr><td><b>Hold</b></td><td>assistiu 100% ÷ impressões</td><td>Diagnóstico do corpo: quanto da audiência chega ao fim</td></tr>
+        <tr><td><b>ROAS</b></td><td>faturamento ganho ÷ investimento</td><td>Resultado. É o número que decide o que fica e o que sai</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="callout">
-    <span>⚠️</span>
-    <div><b>O hook não é o de 3 segundos, porque esse campo não existe mais</b>
-    <p>O campo <span class="mono">video_3_sec_watched_actions</span> saiu na versão 21 da API. O que
-    sobrou, <span class="mono">video_play_actions</span>, veio igual às impressões em 17 dos 20 anúncios:
-    conta início de reprodução por autoplay e não separa peça boa de ruim. O campo de 2 segundos
-    contínuos retornou zerado em todas as peças.</p>
-    <p>Então o hook aqui usa o primeiro quartil, que é a medida de atenção mais próxima que a API ainda
-    entrega. <b>É mais exigente que o hook de 3 segundos do painel:</b> em um vídeo de 40 segundos,
-    chegar a 25% são 10 segundos de atenção. Não compare este número com o do painel da Meta.</p>
-    <p>O <b>hold segue o padrão de mercado</b>, com impressões no denominador, por decisão sua em
-    03/12/2026. Os dois têm a mesma base, então são diretamente comparáveis entre si.</p></div>
-  </div>
+  <div class="note">O campo de 3 segundos não existe mais na API v21.0 e o <span class="mono">video_play_actions</span>
+  que sobrou conta autoplay (vinha 92% para toda peça). Por isso o hook usa o primeiro quartil, régua
+  mais exigente que a do painel da Meta. Hold usa impressões no denominador, padrão de mercado, definido
+  por você em 03/12/2026.</div>
 </section>
 
-<div class="band">As 9 peças que levaram verba de verdade · 98,7% do investimento</div>
+<div class="band">As 9 peças com verba · da que mais faturou para a que menos faturou</div>
 
 <section>
   <div class="sec-head">
-    <h2>Hook e hold das peças com mais de R$ 1.000</h2>
-    <p>Ordenado por hook. Em negrito, valores acima da mediana do grupo: hook de 5,8% e hold de
-    1,38%. Nome da peça conforme a aba Nomenclatura.</p>
+    <h2>Atenção, funil e venda na mesma tabela</h2>
+    <p>Ordenado por faturamento, porque é o que decide. Em negrito, hook e hold acima da mediana do
+    grupo (5,8% e 1,38%) e o ROAS de cada peça.</p>
   </div>
   <div class="tablewrap">
     <table class="tb tb-larga">
-      <thead><tr><th>Anúncio</th><th>Produto</th><th>Investimento</th><th>Impressões</th><th>Hook</th><th>Hold</th><th>Tempo médio</th><th>CTR</th><th>Leads</th><th>CPL</th><th>MQL</th><th>Lead › MQL</th><th>CPMQL</th></tr></thead>
+      <thead><tr><th>Anúncio</th><th>Produto</th><th>Investimento</th><th>Hook</th><th>Hold</th><th>Leads</th><th>MQL</th><th>CPMQL</th><th>MQL › venda</th><th>Vendas</th><th>Faturamento</th><th>ROAS</th></tr></thead>
       <tbody>
-        <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td>Legado 105</td><td class="num">R$ 37.767</td><td class="num">531.746</td><td class="num"><b>20,0%</b></td><td class="num"><b>2,51%</b></td><td class="num">7s</td><td class="num">1,91%</td><td class="num">586</td><td class="num">R$ 64,45</td><td class="num">90</td><td class="num">15,4%</td><td class="num">R$ 420</td></tr>
-        <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>Black 125</td><td class="num">R$ 37.786</td><td class="num">413.396</td><td class="num"><b>8,8%</b></td><td class="num"><b>2,65%</b></td><td class="num">5s</td><td class="num">2,55%</td><td class="num">1885</td><td class="num">R$ 20,05</td><td class="num">259</td><td class="num">13,7%</td><td class="num">R$ 146</td></tr>
-        <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO</td><td>Black 125</td><td class="num">R$ 2.636</td><td class="num">27.215</td><td class="num"><b>8,5%</b></td><td class="num"><b>1,95%</b></td><td class="num">4s</td><td class="num">2,49%</td><td class="num">40</td><td class="num">R$ 65,91</td><td class="num">5</td><td class="num">12,5%</td><td class="num">R$ 527</td></tr>
-        <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td>Legado 105</td><td class="num">R$ 31.577</td><td class="num">552.939</td><td class="num"><b>7,4%</b></td><td class="num">0,97%</td><td class="num">4s</td><td class="num">0,93%</td><td class="num">212</td><td class="num">R$ 148,95</td><td class="num">43</td><td class="num">20,3%</td><td class="num">R$ 734</td></tr>
-        <tr><td>1235 - A VERDADE DOI MAS LIBERTA</td><td>Legado 105</td><td class="num">R$ 1.587</td><td class="num">13.436</td><td class="num"><b>5,8%</b></td><td class="num"><b>1,48%</b></td><td class="num">3s</td><td class="num">1,26%</td><td class="num">8</td><td class="num">R$ 198,38</td><td class="num">0</td><td class="num">0,0%</td><td class="num">sem MQL</td></tr>
-        <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td>Legado 105</td><td class="num">R$ 13.953</td><td class="num">114.723</td><td class="num">5,4%</td><td class="num"><b>1,38%</b></td><td class="num">4s</td><td class="num">1,41%</td><td class="num">113</td><td class="num">R$ 123,48</td><td class="num">25</td><td class="num">22,1%</td><td class="num">R$ 558</td></tr>
-        <tr><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL</td><td>Legado 105</td><td class="num">R$ 2.853</td><td class="num">30.354</td><td class="num">5,2%</td><td class="num">1,16%</td><td class="num">4s</td><td class="num">1,35%</td><td class="num">19</td><td class="num">R$ 150,18</td><td class="num">3</td><td class="num">15,8%</td><td class="num">R$ 951</td></tr>
-        <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO</td><td>Legado 105</td><td class="num">R$ 1.530</td><td class="num">8.861</td><td class="num">3,6%</td><td class="num">1,00%</td><td class="num">3s</td><td class="num">1,64%</td><td class="num">14</td><td class="num">R$ 109,27</td><td class="num">3</td><td class="num">21,4%</td><td class="num">R$ 510</td></tr>
-        <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td>Legado 105</td><td class="num">R$ 67.062</td><td class="num">886.810</td><td class="num">3,5%</td><td class="num">0,85%</td><td class="num">3s</td><td class="num">0,89%</td><td class="num">471</td><td class="num">R$ 142,38</td><td class="num">82</td><td class="num">17,4%</td><td class="num">R$ 818</td></tr>
+        <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td>Legado 105</td><td class="num">R$ 67.062</td><td class="num">3,5%</td><td class="num">0,85%</td><td class="num">471</td><td class="num">82</td><td class="num">R$ 818</td><td class="num">24,4%</td><td class="num">20</td><td class="num">R$ 368.800</td><td class="num"><b>5,50x</b></td></tr>
+        <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td>Legado 105</td><td class="num">R$ 31.577</td><td class="num"><b>7,4%</b></td><td class="num">0,97%</td><td class="num">212</td><td class="num">43</td><td class="num">R$ 734</td><td class="num">27,9%</td><td class="num">12</td><td class="num">R$ 230.000</td><td class="num"><b>7,28x</b></td></tr>
+        <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>Black 125</td><td class="num">R$ 37.786</td><td class="num"><b>8,8%</b></td><td class="num"><b>2,65%</b></td><td class="num">1885</td><td class="num">259</td><td class="num">R$ 146</td><td class="num">3,5%</td><td class="num">9</td><td class="num">R$ 155.200</td><td class="num"><b>4,11x</b></td></tr>
+        <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td>Legado 105</td><td class="num">R$ 37.767</td><td class="num"><b>20,0%</b></td><td class="num"><b>2,51%</b></td><td class="num">586</td><td class="num">90</td><td class="num">R$ 420</td><td class="num">11,1%</td><td class="num">10</td><td class="num">R$ 88.000</td><td class="num"><b>2,33x</b></td></tr>
+        <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td>Legado 105</td><td class="num">R$ 13.953</td><td class="num">5,4%</td><td class="num"><b>1,38%</b></td><td class="num">113</td><td class="num">25</td><td class="num">R$ 558</td><td class="num">20,0%</td><td class="num">5</td><td class="num">R$ 85.500</td><td class="num"><b>6,13x</b></td></tr>
+        <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO</td><td>Black 125</td><td class="num">R$ 2.636</td><td class="num"><b>8,5%</b></td><td class="num"><b>1,95%</b></td><td class="num">40</td><td class="num">5</td><td class="num">R$ 527</td><td class="num">40,0%</td><td class="num">2</td><td class="num">R$ 34.400</td><td class="num"><b>13,05x</b></td></tr>
+        <tr><td>1235 - A VERDADE DOI MAS LIBERTA</td><td>Legado 105</td><td class="num">R$ 1.587</td><td class="num"><b>5,8%</b></td><td class="num"><b>1,48%</b></td><td class="num">8</td><td class="num">0</td><td class="num">sem MQL</td><td class="num">sem venda</td><td class="num">1</td><td class="num">R$ 20.000</td><td class="num"><b>12,60x</b></td></tr>
+        <tr><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL</td><td>Legado 105</td><td class="num">R$ 2.853</td><td class="num">5,2%</td><td class="num">1,16%</td><td class="num">19</td><td class="num">3</td><td class="num">R$ 951</td><td class="num">33,3%</td><td class="num">1</td><td class="num">R$ 19.000</td><td class="num"><b>6,66x</b></td></tr>
+        <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO</td><td>Legado 105</td><td class="num">R$ 1.530</td><td class="num">3,6%</td><td class="num">1,00%</td><td class="num">14</td><td class="num">3</td><td class="num">R$ 510</td><td class="num">sem venda</td><td class="num">0</td><td class="num">R$ 0</td><td class="num"><b>nenhuma venda</b></td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note">Essas 9 peças somam R$ 196.752 dos R$ 199.251
-  do trimestre. O 1235 aparece sem MQL porque seus 8 leads não atingiram a faixa de faturamento da
-  régua, não por falta de dado.</div>
+  <div class="note">O 1263 recebeu R$ 1.530, trouxe 14 leads e 3 MQLs e não gerou venda no período, por
+  isso aparece sem ROAS. O 1235 não tem CPMQL porque seus 8 leads não atingiram a faixa de faturamento
+  da régua, mas gerou 1 venda de R$ 20.000.</div>
 </section>
 
 <section>
   <div class="sec-head">
     <h2>O que a tabela está dizendo</h2>
-    <p>Com hook e hold na mesma base, as duas métricas apontam para o mesmo lado.</p>
-  </div>
-  <div class="callout">
-    <span>🔴</span>
-    <div><b>A maior verba do trimestre foi para a pior peça nas duas métricas</b>
-    <p>O <b>1261 - FATURA BEM MAS O CAIXA NAO FECHA</b> levou R$ 67.062, um terço de tudo, e é
-    <b>último em hook (3,5%) e último em hold (0,86%)</b>. De cada 100 pessoas que viram o anúncio,
-    menos de uma assistiu até o fim. CPMQL de R$ 818, o segundo pior.</p>
-    <p>Ele entregou 471 leads e 82 MQLs, então não é descarte. Mas é a peça mais fraca em atenção
-    levando a maior fatia do dinheiro, e isso é uma decisão de verba, não um problema de criativo.</p></div>
+    <p>Com venda na conta, a leitura muda de lado.</p>
   </div>
   <div class="callout ok">
-    <span>✅</span>
-    <div><b>O 1294 e o 1275 são as duas peças que realmente seguram atenção</b>
-    <p><b>1294 - POR QUE TOMAM O MOUNJARO</b>: melhor hook do trimestre (20,0%), 7 segundos de tempo
-    médio, o maior da tabela, e hold de 2,51%. <b>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE
-    AJUDAR</b>: hook de 8,8% e <b>o melhor hold, 2,60%</b>, com o melhor CPMQL de todos, R$ 146.</p>
-    <p>Ressalva: o 1275 é do Black, cuja régua de MQL é mais aberta (de 51 mil para cima, contra 71 mil
-    do Legado) e o ticket é menor. CPMQL entre produtos diferentes não é comparação justa.</p></div>
-  </div>
-  <div class="callout">
-    <span>📌</span>
-    <div><b>Por que hook e hold quase não se contradizem aqui</b>
-    <p>Com impressões no denominador das duas, elas medem a mesma população e andam junto: a correlação
-    entre hook e hold nas peças do Legado é de +0,95. Na prática, <b>peça que não prende no começo não
-    chega ao fim</b>, e a tabela mostra isso em todas as 9 linhas.</p>
-    <p>Isso significa que hold acrescenta pouca informação nova em relação ao hook. O que diferencia
-    uma peça da outra é <b>quanto cai do primeiro quarto até o fim</b>, e é esse recorte que está na
-    próxima seção.</p></div>
-  </div>
-</section>
-
-<div class="band">Quem prende e quem desiste no meio</div>
-
-<section>
-  <div class="sec-head">
-    <h2>Dos que passaram do primeiro quarto, quantos chegaram ao fim</h2>
-    <p>Hook e hold respondem sobre o total de quem viu. Esta coluna responde outra coisa: a qualidade do
-    corpo do vídeo, isolando o efeito do gancho.</p>
-  </div>
-  <div class="tablewrap">
-    <table class="tb">
-      <thead><tr><th>Anúncio</th><th>Hook</th><th>Hold</th><th>Chegou ao fim entre os que passaram de 25%</th><th>CPMQL</th></tr></thead>
-      <tbody>
-        <tr><td>1275 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td class="num">8,8%</td><td class="num">2,65%</td><td class="num">30,2%</td><td class="num">R$ 146</td></tr>
-        <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO</td><td class="num">3,6%</td><td class="num">1,00%</td><td class="num">27,6%</td><td class="num">R$ 510</td></tr>
-        <tr><td>1235 - A VERDADE DOI MAS LIBERTA</td><td class="num">5,8%</td><td class="num">1,48%</td><td class="num">25,5%</td><td class="num">sem MQL</td></tr>
-        <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td class="num">5,4%</td><td class="num">1,38%</td><td class="num">25,5%</td><td class="num">R$ 558</td></tr>
-        <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td class="num">3,5%</td><td class="num">0,85%</td><td class="num">24,2%</td><td class="num">R$ 818</td></tr>
-        <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO</td><td class="num">8,5%</td><td class="num">1,95%</td><td class="num">22,8%</td><td class="num">R$ 527</td></tr>
-        <tr><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL</td><td class="num">5,2%</td><td class="num">1,16%</td><td class="num">22,5%</td><td class="num">R$ 951</td></tr>
-        <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td class="num">7,4%</td><td class="num">0,97%</td><td class="num">13,1%</td><td class="num">R$ 734</td></tr>
-        <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td class="num">20,0%</td><td class="num">2,51%</td><td class="num">12,5%</td><td class="num">R$ 420</td></tr>
-      </tbody>
-    </table>
+    <span>💰</span>
+    <div><b>O 1261 é a peça mais valiosa do trimestre, apesar da pior atenção</b>
+    <p>Pior hook (3,5%) e pior hold (0,85%) das 9, e ao mesmo tempo <b>R$ 368.800 faturados, 20 vendas,
+    ROAS 5,50x</b>, com ticket médio de R$ 18.440. Converte 24,4% dos MQLs em venda.</p>
+    <p>Ele traz pouca gente e caro: CPMQL de R$ 818, o segundo pior. Mas a gente que ele traz compra.
+    <b>Decisão: mantém como está</b>, e o teste é subir o mesmo anúncio com gancho novo para atacar só
+    a porta de entrada, sem tocar no que já converte.</p></div>
   </div>
   <div class="callout">
     <span>⚠️</span>
-    <div><b>O 1294 tem o melhor gancho e o corpo mais fraco</b>
-    <p>Ele lidera o hook com 20,0%, mas <b>só 12,5% de quem passou do primeiro quarto chegou ao fim</b>,
-    o pior resultado da tabela. O 1275, em comparação, mantém 30,2%.</p>
-    <p>Leitura prática: o gancho do Mounjaro funciona e o que vem depois não sustenta. É problema de
-    edição, não de ângulo, e vale reeditar o corpo mantendo os primeiros segundos intactos.</p></div>
+    <div><b>O 1294 tem a melhor atenção e o pior ROAS</b>
+    <p>Melhor hook do trimestre (20,0%), CPMQL de R$ 420, o segundo mais barato do Legado, e
+    <b>ROAS de 2,33x, o pior das 9 peças</b>. Converte só 11,1% dos MQLs em venda, contra 24,4% do 1261.</p>
+    <p>O detalhe que explica: <b>ticket médio de R$ 8.800, menos da metade dos R$ 18.440 do 1261</b>.
+    O gancho do Mounjaro atrai volume e atrai barato, mas atrai empresa menor. Não é peça para cortar,
+    é peça que precisa de outro público ou de qualificação mais dura antes da reunião.</p></div>
   </div>
-  <div class="note">Esta coluna não é "hold": é um recorte de queda interna, útil para diagnosticar
-  edição. Em vídeo curto com gancho forte ela cai naturalmente, então leia junto com o tempo médio.</div>
+  <div class="callout ok">
+    <span>🔥</span>
+    <div><b>O 1202 é o melhor equilíbrio entre volume e retorno</b>
+    <p>Hook de 7,4%, acima da mediana, <b>ROAS de 7,28x</b> e a segunda melhor conversão de MQL em
+    venda, 27,9%, com 12 vendas e R$ 230.000. Recebeu R$ 31.577, menos da metade da verba do 1261.</p>
+    <p>É a peça com a melhor relação entre o que entrega e o que custa. Se existe candidata natural a
+    receber mais verba, é esta, e não a de melhor hook.</p></div>
+  </div>
 </section>
 
-<div class="band">A pergunta de fundo · isso prevê resultado?</div>
+<div class="band">A pergunta de fundo · atenção prevê resultado?</div>
 
 <section>
   <div class="sec-head">
-    <h2>Dentro do Legado, prender atenção tem relação com custo</h2>
-    <p>Comparação só entre as 6 peças do Legado, onde a régua de MQL e o ticket são os mesmos. Misturar
-    com o Black distorce.</p>
+    <h2>Dentro do Legado, atenção e retorno andam em sentidos opostos</h2>
+    <p>As 5 peças do Legado com venda e CPMQL, onde a régua de MQL e o ticket são comparáveis.
+    Correlação vai de -1 a +1: negativo significa que quando um sobe o outro desce.</p>
   </div>
   <div class="tablewrap">
     <table class="tb">
-      <thead><tr><th>Relação testada</th><th>Correlação com CPMQL</th><th>Leitura</th></tr></thead>
+      <thead><tr><th>Métrica de atenção</th><th>Correlação com CPMQL</th><th>Correlação com ROAS</th><th>Leitura</th></tr></thead>
       <tbody>
-        <tr><td>Hold maior › CPMQL menor</td><td class="num"><b>-0,63</b></td><td>A relação mais forte das três, na direção esperada</td></tr>
-        <tr><td>Hook maior › CPMQL menor</td><td class="num">-0,55</td><td>Relação moderada, mesma direção</td></tr>
-        <tr class="soma"><td>Tempo médio maior › CPMQL menor</td><td class="num">-0,49</td><td>Mesma direção, força parecida</td></tr>
+        <tr><td>Hook</td><td class="num">-0,76</td><td class="num">-0,86</td><td>Hook maior traz MQL mais barato e, ao mesmo tempo, menos retorno por real</td></tr>
+        <tr><td>Hold</td><td class="num">-0,80</td><td class="num">-0,89</td><td>Mesmo padrão, um pouco mais forte nas duas pontas</td></tr>
+        <tr class="soma"><td>CPMQL contra ROAS</td><td class="num">·</td><td class="num">0,71</td><td>MQL mais caro vem junto com ROAS maior: positivo, ao contrário do esperado</td></tr>
       </tbody>
     </table>
   </div>
   <div class="callout">
     <span>📌</span>
-    <div><b>O que eu concluo, e o que eu não concluo</b>
-    <p><b>Concluo:</b> no Legado, as três métricas de atenção andam na direção certa contra o custo por
-    MQL. Peça que não segura o espectador tende a custar mais caro. Serve como sinal de alerta ao
-    decidir onde colocar verba.</p>
-    <p><b>Não concluo que isso é régua de corte.</b> São 6 peças. Com essa amostra, correlação de
-    -0,63 é indício para investigar, não número para pausar anúncio. O caminho para ter régua de
-    verdade é acompanhar hook e hold das peças novas por dois meses e ver se o padrão se repete.</p>
-    <p><b>Mudança em relação à primeira versão desta página:</b> com o hold calculado sobre impressões,
-    ele passou a ser a métrica mais correlacionada com custo. Na régua anterior, que usava os 25% como
-    base, ele aparecia sem relação nenhuma. A conta mudou a conclusão, e por isso a régua está declarada
-    no topo.</p></div>
+    <div><b>O achado central: barato e caro trocam de lado no fim do funil</b>
+    <p>No Legado, <b>a peça que prende mais atenção gera lead mais barato e vende menos por real
+    investido</b>. O 1294 lidera hook e CPMQL e fica em último no ROAS. O 1261 é último em hook e
+    segundo em faturamento.</p>
+    <p>A explicação está no ticket: <b>R$ 8.800 no 1294 contra R$ 18.440 no 1261</b>. Gancho largo
+    atrai mais gente, mais barato, e empresa menor. Gancho específico atrai menos gente, mais caro, e
+    empresa com mais dinheiro.</p>
+    <p><b>Consequência prática:</b> otimizar criativo por CPMQL empurra a conta para cliente menor sem
+    que isso apareça no relatório de mídia. Era exatamente o que a primeira versão desta página estava
+    recomendando.</p></div>
   </div>
+  <div class="callout">
+    <span>⚠️</span>
+    <div><b>O que eu não concluo</b>
+    <p>São 5 peças. Correlação de -0,86 com essa amostra é <b>indício forte para investigar, não
+    lei</b>: não dá para dizer que hook alto causa ticket baixo, e não vou usar isso como régua de corte
+    nem para pausar nada.</p>
+    <p>Também não dá para ler o ranking de ROAS como ranking de qualidade: o 1274 aparece com 13,05x e
+    o 1235 com 12,60x, mas vieram de 2 e 1 venda, com verba abaixo de R$ 3.000. Uma venda a mais ou a
+    menos muda tudo nessas duas.</p></div>
+  </div>
+  <div class="note"><b>Atribuição:</b> 23 dos 84 negócios ganhos no período não têm
+  utm_term preenchido no Pipedrive, 27% dos ganhos. O ROAS por peça desta
+  página é o atribuível, e pode mudar se o comercial preencher a origem desses negócios.</div>
 </section>
 
 <div class="band">Peças de verba baixa · onde pode ter sinal escondido</div>
@@ -380,76 +359,72 @@ viewBox="0 0 10330.57 2236.74"
 <section>
   <div class="sec-head">
     <h2>As 9 peças com menos de R$ 1.000</h2>
-    <p>Juntas receberam R$ 2.250,09, 1,1% do trimestre. Amostra pequena,
-    mas três têm hook bem acima da mediana de 5,8%.</p>
+    <p>Juntas receberam R$ 2.250,09, 1,1% do trimestre.</p>
   </div>
   <div class="tablewrap">
     <table class="tb">
-      <thead><tr><th>Anúncio</th><th>Produto</th><th>Investimento</th><th>Hook</th><th>Hold</th><th>Tempo médio</th><th>CTR</th><th>Leads</th><th>MQL</th><th>CPMQL</th></tr></thead>
+      <thead><tr><th>Anúncio</th><th>Produto</th><th>Investimento</th><th>Hook</th><th>Hold</th><th>Tempo médio</th><th>Leads</th><th>MQL</th><th>Vendas</th><th>Faturamento</th><th>ROAS</th></tr></thead>
       <tbody>
-        <tr><td>1272 - FATUROU O ANO TODO CADE O DINHEIRO</td><td>Black 125</td><td class="num">R$ 576,84</td><td class="num">39,0%</td><td class="num">2,88%</td><td class="num">12s</td><td class="num">13,49%</td><td class="num">8</td><td class="num">4</td><td class="num">R$ 144</td></tr>
-        <tr><td>1269 - PARE DE VIVER COM MEDO</td><td>Black 125</td><td class="num">R$ 12,93</td><td class="num">22,0%</td><td class="num">3,39%</td><td class="num">12s</td><td class="num">13,56%</td><td class="num">0</td><td class="num">0</td><td class="num">sem MQL</td></tr>
-        <tr><td>1282 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>Black 125</td><td class="num">R$ 568,22</td><td class="num">16,4%</td><td class="num">1,67%</td><td class="num">7s</td><td class="num">6,33%</td><td class="num">7</td><td class="num">4</td><td class="num">R$ 142</td></tr>
-        <tr><td>1273 - VOCE JA TENTOU DE TUDO</td><td>Black 125</td><td class="num">R$ 117,14</td><td class="num">10,7%</td><td class="num">2,10%</td><td class="num">6s</td><td class="num">3,84%</td><td class="num">0</td><td class="num">0</td><td class="num">sem MQL</td></tr>
-        <tr><td>1270 - EMPRESAS EM RECUPERACAO JUDICIAL</td><td>Black 125</td><td class="num">R$ 331,35</td><td class="num">10,1%</td><td class="num">1,94%</td><td class="num">6s</td><td class="num">3,22%</td><td class="num">1</td><td class="num">0</td><td class="num">sem MQL</td></tr>
-        <tr><td>1256 - HORA EXTRA PODE QUEBRAR A TUA EMPRESA</td><td>Legado 105</td><td class="num">R$ 303,13</td><td class="num">6,6%</td><td class="num">1,56%</td><td class="num">3s</td><td class="num">1,61%</td><td class="num">1</td><td class="num">0</td><td class="num">sem MQL</td></tr>
-        <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL</td><td>Legado 105</td><td class="num">R$ 156,59</td><td class="num">4,8%</td><td class="num">1,03%</td><td class="num">4s</td><td class="num">1,54%</td><td class="num">0</td><td class="num">0</td><td class="num">sem MQL</td></tr>
-        <tr><td>1260 - VOCE E DONO OU FUNCIONARIO</td><td>Legado 105</td><td class="num">R$ 100,32</td><td class="num">3,7%</td><td class="num">1,16%</td><td class="num">2s</td><td class="num">0,77%</td><td class="num">0</td><td class="num">0</td><td class="num">sem MQL</td></tr>
-        <tr><td>1267 - SUA EMPRESA ESTA CRESCENDO OU SO FICANDO MAIOR</td><td>Legado 105</td><td class="num">R$ 83,57</td><td class="num">2,6%</td><td class="num">0,78%</td><td class="num">2s</td><td class="num">1,46%</td><td class="num">0</td><td class="num">0</td><td class="num">sem MQL</td></tr>
+        <tr><td>1272 - FATUROU O ANO TODO CADE O DINHEIRO</td><td>Black 125</td><td class="num">R$ 576,84</td><td class="num">39,0%</td><td class="num">2,88%</td><td class="num">12s</td><td class="num">8</td><td class="num">4</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1269 - PARE DE VIVER COM MEDO</td><td>Black 125</td><td class="num">R$ 12,93</td><td class="num">22,0%</td><td class="num">3,39%</td><td class="num">12s</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1282 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR</td><td>Black 125</td><td class="num">R$ 568,22</td><td class="num">16,4%</td><td class="num">1,67%</td><td class="num">7s</td><td class="num">7</td><td class="num">4</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1273 - VOCE JA TENTOU DE TUDO</td><td>Black 125</td><td class="num">R$ 117,14</td><td class="num">10,7%</td><td class="num">2,10%</td><td class="num">6s</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1270 - EMPRESAS EM RECUPERACAO JUDICIAL</td><td>Black 125</td><td class="num">R$ 331,35</td><td class="num">10,1%</td><td class="num">1,94%</td><td class="num">6s</td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1256 - HORA EXTRA PODE QUEBRAR A TUA EMPRESA</td><td>Legado 105</td><td class="num">R$ 303,13</td><td class="num">6,6%</td><td class="num">1,56%</td><td class="num">3s</td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL</td><td>Legado 105</td><td class="num">R$ 156,59</td><td class="num">4,8%</td><td class="num">1,03%</td><td class="num">4s</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1260 - VOCE E DONO OU FUNCIONARIO</td><td>Legado 105</td><td class="num">R$ 100,32</td><td class="num">3,7%</td><td class="num">1,16%</td><td class="num">2s</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
+        <tr><td>1267 - SUA EMPRESA ESTA CRESCENDO OU SO FICANDO MAIOR</td><td>Legado 105</td><td class="num">R$ 83,57</td><td class="num">2,6%</td><td class="num">0,78%</td><td class="num">2s</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">R$ 0</td><td class="num">nenhuma venda</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="callout ok">
+  <div class="callout">
     <span>🔥</span>
-    <div><b>O 1272 tem o maior hook da conta inteira e nunca recebeu verba</b>
+    <div><b>O 1272 tem o maior hook da conta e nunca recebeu verba</b>
     <p><b>1272 - FATUROU O ANO TODO CADE O DINHEIRO</b>: hook de <b>39,0%</b>, quase o dobro do 1294,
-    com 12 segundos de tempo médio, o maior de toda a conta, e CTR de 13,49%. Recebeu R$ 576,84 em 3
-    meses, fez 8 leads e 4 MQLs, com CPMQL de R$ 144.</p>
-    <p>Com 8 leads não dá para afirmar que escala. Mas é o melhor indício de gancho que existe na conta,
-    e está parado. O <b>1282</b> (hook 16,4%, CPMQL R$ 142) e o <b>1269</b> (hook 22,0%) estão na mesma
-    situação. As três são do Black.</p></div>
+    com 12 segundos de tempo médio, o maior da conta inteira. Recebeu R$ 576,84 em 3 meses, fez 8 leads
+    e 4 MQLs, sem venda registrada.</p>
+    <p>Pelo que esta página mostra, hook alto não garante retorno, então o teste aqui <b>não é promessa
+    de ROAS</b>: é descobrir se o gancho sustenta volume quando recebe verba. Vale pelo custo baixo do
+    teste, não por expectativa de venda.</p></div>
   </div>
 </section>
 
 <section>
   <div class="sec-head">
     <h2>Duas peças sem métrica de retenção</h2>
-    <p>Não é falha de leitura: são peças estáticas, sem vídeo.</p>
+    <p>São estáticas, sem vídeo, então hook e hold não existem para elas.</p>
   </div>
   <div class="tablewrap">
     <table class="tb">
-      <thead><tr><th>Anúncio</th><th>Produto</th><th>Investimento</th><th>Impressões</th><th>CTR</th><th>Leads</th><th>MQL</th></tr></thead>
+      <thead><tr><th>Anúncio</th><th>Produto</th><th>Investimento</th><th>Impressões</th><th>CTR</th><th>Leads</th><th>MQL</th><th>Vendas</th></tr></thead>
       <tbody>
-        <tr><td>1284 - SUA EMPRESA FATURA MAS CADE O DINHEIRO</td><td>Black 125</td><td class="num">R$ 153,13</td><td class="num">1.889</td><td class="num">2,65%</td><td class="num">4</td><td class="num">1</td></tr>
-        <tr><td>1293 - IMPOSTO DIRETO DO SEU CAIXA</td><td>Legado 105</td><td class="num">R$ 95,99</td><td class="num">568</td><td class="num">1,06%</td><td class="num">1</td><td class="num">0</td></tr>
+        <tr><td>1284 - SUA EMPRESA FATURA MAS CADE O DINHEIRO</td><td>Black 125</td><td class="num">R$ 153,13</td><td class="num">1.889</td><td class="num">2,65%</td><td class="num">4</td><td class="num">1</td><td class="num">0</td></tr>
+        <tr><td>1293 - IMPOSTO DIRETO DO SEU CAIXA</td><td>Legado 105</td><td class="num">R$ 95,99</td><td class="num">568</td><td class="num">1,06%</td><td class="num">1</td><td class="num">0</td><td class="num">0</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note">Hook e hold não existem para peça estática, então elas ficam fora de qualquer
-  comparação de retenção desta página.</div>
 </section>
 
-<div class="band">Referência interna · o que usar como régua a partir de hoje</div>
+<div class="band">Referência interna · régua para as peças novas</div>
 
 <section>
   <div class="sec-head">
     <h2>Mediana das peças com verba, por produto</h2>
-    <p>A casa não tem régua de mercado registrada para hook e hold, então a referência é o próprio
-    histórico da Legacy. Estes números passam a ser o ponto de comparação das peças novas.</p>
+    <p>A casa não tem régua de mercado registrada para hook e hold, então a referência é o histórico da
+    Legacy. Serve para comparar peça nova, não para decidir pausa.</p>
   </div>
   <div class="tablewrap">
     <table class="tb">
-      <thead><tr><th>Grupo</th><th>Peças</th><th>Hook mediano</th><th>Hold mediano</th><th>Melhor hook</th><th>Melhor hold</th></tr></thead>
+      <thead><tr><th>Grupo</th><th>Peças</th><th>Hook mediano</th><th>Hold mediano</th><th>Faturamento</th><th>ROAS do grupo</th></tr></thead>
       <tbody>
-        <tr><td>Legado 105</td><td class="num">7</td><td class="num">5,4%</td><td class="num">1,16%</td><td class="num">20,0% (1294)</td><td class="num">2,51% (1294)</td></tr>
-        <tr><td>Black 125</td><td class="num">2</td><td class="num">8,7%</td><td class="num">2,30%</td><td class="num">8,8% (1275)</td><td class="num">2,60% (1275)</td></tr>
-        <tr class="soma"><td>As 9 com verba</td><td class="num">9</td><td class="num">5,8%</td><td class="num">1,38%</td><td class="num">20,0%</td><td class="num">2,60%</td></tr>
+        <tr><td>Legado 105</td><td class="num">7</td><td class="num">5,4%</td><td class="num">1,16%</td><td class="num">R$ 811.300</td><td class="num">5,19x</td></tr>
+        <tr><td>Black 125</td><td class="num">2</td><td class="num">8,7%</td><td class="num">2,30%</td><td class="num">R$ 189.600</td><td class="num">4,69x</td></tr>
+        <tr class="soma"><td>Conta inteira, 20 peças</td><td class="num">20</td><td class="num">5,8%</td><td class="num">1,38%</td><td class="num">R$ 1.000.900</td><td class="num">5,02x</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note">Mediana, não média: com 9 peças e uma levando um terço da verba, a média seria
-  puxada por um caso só. Se você tiver uma régua de mercado de referência, me passe e eu comparo com a
-  nossa em vez de inventar um corte.</div>
+  <div class="note">Mediana, não média: com uma peça levando um terço da verba, a média seria puxada por
+  um caso só. Se você tiver uma régua de mercado de referência, me passe e eu comparo com a nossa.</div>
 </section>
 
 <section>
@@ -459,36 +434,36 @@ viewBox="0 0 10330.57 2236.74"
   </div>
   <div class="actions">
     <div class="card act"><div class="n r">1</div><div><div class="when">Esta semana</div>
-      <h3>Dar verba de teste ao 1272, que tem o melhor gancho da conta</h3>
-      <p>Hook de 39,0% e 12 segundos de tempo médio, com R$ 576,84 em 3 meses. CPMQL de R$ 144 com
-      amostra de 8 leads, que é indício e não prova. Teste com verba mínima no Black resolve a dúvida
-      em poucos dias e o risco é baixo.</p></div></div>
+      <h3>Subir o 1261 com gancho novo, mantendo o atual no ar</h3>
+      <p>O corpo converte: 20 vendas, R$ 368.800, ROAS 5,50x e 24,4% de MQL em venda. O problema é só a
+      porta de entrada, com hook de 3,5%. Peça nova com gancho diferente e mesma oferta, rodando ao lado
+      da atual, testa a abertura sem arriscar o que já fatura. Nada de pausar nem mexer na verba dele.</p></div></div>
     <div class="card act"><div class="n r">2</div><div><div class="when">Esta semana</div>
-      <h3>Reeditar o corpo do 1294 mantendo os primeiros segundos</h3>
-      <p>Melhor hook do trimestre (20,0%) e a maior queda interna: só 12,5% de quem passou do primeiro
-      quarto chegou ao fim. O gancho funciona, o corpo não sustenta. É a peça com maior ganho possível
-      sem precisar de ângulo novo.</p></div></div>
+      <h3>Avaliar mais verba para o 1202, o melhor equilíbrio</h3>
+      <p>ROAS de 7,28x, 12 vendas, R$ 230.000 e 27,9% de MQL em venda, com R$ 31.577, menos da metade da
+      verba do 1261. É a peça com melhor relação entre custo e retorno, e tem hook acima da mediana.</p></div></div>
     <div class="card act"><div class="n a">3</div><div><div class="when">Decisão</div>
-      <h3>Decidir o que fazer com o 1261, que leva um terço da verba</h3>
-      <p>Último em hook (3,5%) e em hold (0,86%), com CPMQL de R$ 818, mas entregou 471 leads e 82 MQLs.
-      Duas saídas: reeditar a abertura ou reduzir a participação dele na verba em favor do 1294
-      reeditado. Não recomendo pausar, porque ele entrega volume.</p></div></div>
+      <h3>Investigar o ticket baixo do 1294 antes de dar mais verba</h3>
+      <p>Melhor hook (20,0%) e CPMQL de R$ 420, mas ROAS de 2,33x e ticket de R$ 8.800, menos da metade
+      da média das outras peças. O gancho atrai volume barato e empresa menor. Vale olhar o público e a
+      qualificação antes de escalar, senão a conta fica cheia de lead que não compra.</p></div></div>
     <div class="card act"><div class="n a">4</div><div><div class="when">Decisão</div>
-      <h3>Definir se hook e hold entram como critério de verba</h3>
-      <p>No Legado, hold contra CPMQL deu -0,63 e hook -0,55, ambos na direção esperada, mas com 6
-      peças. Posso passar a reportar as duas em toda análise de criativo e, depois de dois meses de
-      peças novas, a gente decide junto se vira régua de corte. Hoje não é.</p></div></div>
-    <div class="card act"><div class="n b">5</div><div><div class="when">Quando você quiser</div>
-      <h3>Me passar a régua de mercado de hook e hold</h3>
-      <p>A casa não tem nenhuma registrada, então hoje a referência é só o nosso histórico. Com a régua
-      externa eu comparo as duas e aponto onde estamos acima ou abaixo do que o mercado considera bom.</p></div></div>
+      <h3>Pedir ao comercial o preenchimento de utm_term nos ganhos</h3>
+      <p>23 dos 84 negócios ganhos no trimestre estão sem origem, 27% dos ganhos. Enquanto isso não for
+      preenchido, todo ROAS por criativo que eu publicar é parcial, e a comparação entre peças fica
+      sujeita a mudança.</p></div></div>
+    <div class="card act"><div class="n b">5</div><div><div class="when">Teste barato</div>
+      <h3>Dar verba mínima ao 1272 para testar o gancho</h3>
+      <p>Hook de 39,0%, o maior da conta, com R$ 576,84 em 3 meses e nenhuma venda. Esta página mostra
+      que hook alto não garante retorno, então o teste é para saber se o gancho sustenta volume, sem
+      expectativa de ROAS. Vale pelo custo baixo.</p></div></div>
   </div>
 </section>
 
 <div class="interno">
   <span>🔒</span>
-  <div><b>Documento interno da Legacy.</b> Contém investimento, leads, MQL e desempenho por criativo.
-  O link abre sem login: não encaminhe para fora da empresa.</div>
+  <div><b>Documento interno da Legacy.</b> Contém investimento, leads, MQL, faturamento e ROAS por
+  criativo. O link abre sem login: não encaminhe para fora da empresa.</div>
 </div>
 
 <footer>
@@ -496,27 +471,29 @@ viewBox="0 0 10330.57 2236.74"
   não entra: o mês está em curso e misturaria período parcial com fechado.</div>
   <div><b>Escopo:</b> as 20 peças com entrega nas campanhas 105 - [Legado] - [CAD] - [CBO] e
   125 - [ACADEMY] - [CAD] - [CBO] - Black Legacy. As campanhas 119 e 121, de tráfego no perfil, e a 126
-  do Quiz ficam fora: têm outro objetivo e outra régua. Orgânico não entra.</div>
-  <div><b>Cálculo de hook e hold:</b> hook = <span class="mono">video_p25_watched_actions</span> ÷
+  do Quiz ficam fora: outro objetivo, outra régua. Orgânico não entra (R-008).</div>
+  <div><b>Cálculo:</b> hook = <span class="mono">video_p25_watched_actions</span> ÷
   <span class="mono">impressions</span>. Hold = <span class="mono">video_p100_watched_actions</span> ÷
-  <span class="mono">impressions</span>, padrão de mercado, definido por Anderson Paim em 03/12/2026. A
-  coluna de queda interna é <span class="mono">video_p100</span> ÷ <span class="mono">video_p25</span>.</div>
-  <div><b>Limitação da API:</b> o campo de 3 segundos assistidos não existe mais na v21.0 e o de 2
-  segundos contínuos retornou zerado em todas as peças. Por isso o hook usa o primeiro quartil, régua
-  mais exigente que a do painel da Meta.</div>
-  <div><b>Publicado em:</b> 03/12/2026 pela Aiyka, agente de Marketing e Tráfego Pago da Legacy.
-  Primeira versão desta página usava hold sobre os 25% assistidos e foi corrigida no mesmo dia.</div>
-  <div><b>Fontes:</b> investimento, impressões, CTR, CPM e métricas de vídeo vêm da API da Meta, Graph
-  v21.0, conta act_746137414111847, endpoint de insights no nível de anúncio, somente chamadas GET.
-  Leads e MQL vêm das planilhas "Base de Dados Form" (Legado) e "Black Legacy" (Black), atribuídos por
-  utm_term. Nome das peças conforme a aba Nomenclatura da planilha de controle de ads.</div>
+  <span class="mono">impressions</span>, padrão de mercado, definido por Anderson Paim em 03/12/2026.
+  ROAS = faturamento dos negócios ganhos ÷ investimento da peça.</div>
+  <div><b>Fontes:</b> investimento, impressões, CTR, CPM e quartis de vídeo vêm da API da Meta, Graph
+  v21.0, conta act_746137414111847, insights no nível de anúncio, somente chamadas GET. Leads e MQL vêm
+  das planilhas "Base de Dados Form" (Legado) e "Black Legacy" (Black), por utm_term. Vendas e
+  faturamento vêm do Pipedrive, negócios com status ganho e data de ganho no período, atribuídos pelo
+  campo utm_term (Criativo), somente chamadas GET. Nome das peças conforme a aba Nomenclatura (R-014).</div>
+  <div><b>Limitação de atribuição:</b> 23 dos 84 negócios ganhos no período (27%) não têm utm_term
+  preenchido, somando R$ 316.100 sem origem de criativo. O faturamento atribuído nesta página é
+  R$ 1.000.900; o total ganho no período é maior.</div>
   <div><b>Régua de MQL:</b> Legado conta faixa "De 71 mil à 100 mil" para cima; Black conta "De 51 mil à
-  70 mil" para cima. Por isso CPMQL do Black e do Legado não são comparáveis entre si.</div>
-  <div><b>Dado pessoal:</b> as colunas de nome, e-mail e telefone das planilhas não foram lidas,
-  copiadas nem gravadas. A leitura usou apenas data, UTMs e faixa de faturamento, sempre em número
-  agregado. LGPD.</div>
-  <div><b>Nenhuma alteração foi feita</b> na conta de anúncios: campanhas, verbas e anúncios seguem como
-  estavam. Todas as recomendações desta página dependem do seu "pode fazer".</div>
+  70 mil" para cima. CPMQL do Black e do Legado não são comparáveis entre si (R-015).</div>
+  <div><b>Histórico desta página:</b> a primeira versão, de 03/12/2026, trazia só hook, hold e CPMQL e
+  recomendava reduzir a verba do 1261, a peça que mais faturou no trimestre. Corrigida no mesmo dia com
+  vendas, faturamento e ROAS por peça, após correção de Anderson Paim, e a regra foi registrada na casa
+  como R-019.</div>
+  <div><b>Dado pessoal:</b> nome, e-mail e telefone não foram lidos nem gravados. A leitura usou data,
+  UTMs, faixa de faturamento e valor de negócio, sempre em número agregado. LGPD.</div>
+  <div><b>Nenhuma alteração foi feita</b> na conta de anúncios nem no CRM: campanhas, verbas, anúncios e
+  negócios seguem como estavam. Todas as recomendações dependem do seu "pode fazer".</div>
 </footer>
 
 </div>
