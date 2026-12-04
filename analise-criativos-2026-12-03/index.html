@@ -169,9 +169,13 @@ footer{color:var(--text3);font-size:13px;display:flex;flex-direction:column;gap:
 .rk p{margin:8px 0 0;color:var(--text2);font-size:14px}
 .esc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .esc .card{display:flex;flex-direction:column;gap:8px}
-.esc .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.esc .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 10px}
+.esc .nm,.esc .chip{min-width:0;overflow-wrap:anywhere;white-space:normal}
 .esc .nm{font-weight:700;font-family:var(--display);font-size:15.5px}
 .esc p{margin:0;color:var(--text2);font-size:13.5px}
+.card,.rk,.esc .card,.camps .card,.conc .card,.tablewrap{min-width:0}
+.camps,.conc,.esc,.pace,.kpi,.actions,.rank{min-width:0}
+.camp-note,.esc p,.rk p,.note{overflow-wrap:anywhere}
 @media screen and (max-width:760px){.conc,.esc{grid-template-columns:1fr}}
 </style></head>
 <body>
