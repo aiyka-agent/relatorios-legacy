@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Lançamento Clailton · 03/12/2026 · Legacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;
+--bg:#010816;--bg2:#0A1A2E;--surface:#050F24;--head:#10223D;--line:rgba(255,255,255,0.10);
+--text:#FFFFFF;--text2:#A9B4C8;--text3:#8C98AF;--faint:#6B7890;
+--brand:#4185F4;--brand-deep:#135ECB;--brand-light:#609CF6;
+--green:#22C55E;--amber:#F59E0B;--red:#F04545;
+--display:'Urbanist','Segoe UI',system-ui,sans-serif;--body:'Red Hat Display','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:linear-gradient(135deg,#010816 0%,#011126 55%,#0A1A2E 100%);background-attachment:fixed;
+ color:var(--text);font-family:var(--body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.beams{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+ linear-gradient(118deg,transparent 0 38%,rgba(65,133,244,.05) 38% 44%,transparent 44% 100%),
+ radial-gradient(ellipse at 85% 0%,rgba(65,133,244,.12),transparent 55%)}
+.page{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 16px 64px;
+ display:flex;flex-direction:column;gap:42px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.num{font-variant-numeric:tabular-nums}
+.label{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-light)}
+.muted{color:var(--text3)}
+.back{display:inline-block;color:var(--text3);font-size:13px;text-decoration:none;margin-bottom:4px}
+.back:hover{color:var(--brand-light)}
+header{display:flex;flex-direction:column;gap:20px}
+.logo svg{height:36px;width:auto;display:block;max-width:100%}
+.title-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+h1{font-size:clamp(28px,5vw,44px);font-weight:800;line-height:1.05}
+.sub{color:var(--text2);font-size:15px;margin-top:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:12px;
+ font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--brand);color:#fff}
+.verdict{border:1px solid rgba(65,133,244,.5);border-radius:16px;
+ background:linear-gradient(135deg,rgba(19,94,203,.22),rgba(5,15,36,.9));box-shadow:0 0 24px rgba(65,133,244,.22);
+ padding:22px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.verdict .v{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;margin-top:6px}
+.dot.g{background:var(--green);box-shadow:0 0 10px rgba(34,197,94,.6)}
+.dot.a{background:var(--amber);box-shadow:0 0 10px rgba(245,158,11,.6)}
+.dot.r{background:var(--red);box-shadow:0 0 10px rgba(240,69,69,.6)}
+.verdict b{font-family:var(--display);font-size:18px;display:block;line-height:1.2}
+.verdict span{color:var(--text2);font-size:14px}
+section{display:flex;flex-direction:column;gap:18px}
+.sec-head{display:flex;flex-direction:column;gap:6px}
+h2{font-size:25px;font-weight:700}
+.sec-head p{margin:0;color:var(--text2);max-width:70ch}
+.card{background:rgba(5,15,36,.85);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pace-legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--text3)}
+.pace-legend i{display:inline-block;vertical-align:middle;margin-right:6px}
+.lg-fill{width:18px;height:8px;border-radius:4px;background:var(--brand)}
+.lg-tick{width:2px;height:14px;background:#fff}
+.pace{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.pace .card{display:flex;flex-direction:column;gap:12px}
+.pace-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pace-name{font-weight:600;color:var(--text2);font-size:14px}
+.chip{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.g{color:var(--green);background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3)}
+.chip.a{color:var(--amber);background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3)}
+.chip.r{color:var(--red);background:rgba(240,69,69,.1);border:1px solid rgba(240,69,69,.3)}
+.chip.n{color:var(--text2);background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.big{font-family:var(--display);font-weight:800;font-size:34px;line-height:1}
+.big small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--text3);margin-left:6px}
+.track{position:relative;height:12px;border-radius:6px;background:rgba(255,255,255,.07)}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--brand-deep),var(--brand))}
+.fill.over{background:linear-gradient(90deg,var(--brand),var(--brand-light))}
+.tick{position:absolute;top:-5px;bottom:-5px;width:2px;background:#fff;border-radius:1px}
+.pace-foot{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--text3);flex-wrap:wrap}
+.pace-foot b{color:var(--text);font-weight:600}
+.cmp{display:flex;flex-direction:column;gap:10px}
+.cmp-row{display:grid;grid-template-columns:104px minmax(0,1fr) 84px;align-items:center;gap:12px;font-size:14px}
+.cmp-row .bar{height:22px;border-radius:6px}
+.cmp-row .val{text-align:right;font-weight:700}
+.funnel{display:flex;flex-direction:column}
+.f-step{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;align-items:center}
+.f-name{font-weight:600;color:var(--text2)}
+.f-bar-wrap{min-width:0}
+.f-bar{height:44px;border-radius:10px;display:flex;align-items:center;padding:0 16px;
+ background:linear-gradient(90deg,var(--brand-deep),var(--brand));font-family:var(--display);font-weight:800;font-size:21px;min-width:62px}
+.f-bar.zero{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);color:var(--text3)}
+.f-conv{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:8px 0}
+.f-conv .arrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13.5px;color:var(--text3);
+ padding-left:14px;border-left:2px solid rgba(65,133,244,.35);margin-left:14px}
+.f-conv .rate{font-weight:700;color:var(--text);font-size:15px}
+.callout{display:flex;gap:14px;align-items:flex-start;border-radius:12px;padding:16px 18px;
+ background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.3)}
+.callout.ok{background:rgba(34,197,94,.07);border-color:rgba(34,197,94,.3)}
+.callout b{font-family:var(--display);font-size:16px;display:block;margin-bottom:2px}
+.callout p{margin:0;color:var(--text2);font-size:14px}
+.camps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.camp h3{font-size:19px;font-weight:700}
+.camp .tag{color:var(--text3);font-size:13px;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px;margin-top:16px}
+.stat .k{font-size:12px;color:var(--text3)}
+.stat .v{font-family:var(--display);font-weight:700;font-size:21px}
+.camp-note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--text2)}
+.tablewrap{overflow-x:auto;max-width:100%}
+table.tb{width:100%;border-collapse:separate;border-spacing:0;min-width:620px;font-size:14px}
+table.tb th{text-align:right;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);
+ background:var(--head);padding:10px 12px;font-weight:700;white-space:nowrap}
+table.tb th:first-child{text-align:left;border-radius:10px 0 0 10px}
+table.tb th:last-child{border-radius:0 10px 10px 0}
+table.tb td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.tb td:first-child{text-align:left;color:var(--text2);font-weight:600;white-space:normal}
+table.tb tr.soma td{background:rgba(65,133,244,.08);font-weight:700;color:var(--text)}
+table.tb tr.soma td:first-child{color:var(--text)}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.act{display:flex;gap:16px;align-items:flex-start}
+.act .n{font-family:var(--display);font-weight:800;font-size:29px;line-height:1;flex:none;width:34px}
+.act .n.r{color:var(--red)}.act .n.a{color:var(--amber)}.act .n.b{color:var(--brand-light)}
+.act .when{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.act h3{font-size:16.5px;font-weight:700;margin:3px 0 6px}
+.act p{margin:0;color:var(--text2);font-size:14px}
+.band{border-radius:10px;padding:11px 16px;text-align:center;
+ background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+ font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.anom{display:flex;flex-direction:column;gap:10px}
+.anom .row{display:flex;gap:13px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}
+.anom .row:last-child{border-bottom:0}
+.anom .row b{font-family:var(--display);font-size:15.5px;display:block}
+.anom .row p{margin:2px 0 0;color:var(--text2);font-size:14px}
+.note{font-size:12.5px;color:var(--text3);line-height:1.6}
+.interno{display:flex;gap:13px;align-items:flex-start;border-radius:12px;padding:15px 18px;
+ background:rgba(240,69,69,.07);border:1px solid rgba(240,69,69,.26);color:#F0A0A0;font-size:13px;line-height:1.6}
+.interno b{color:#F08585}
+footer{color:var(--text3);font-size:13px;display:flex;flex-direction:column;gap:6px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;color:var(--text2)}
+.sm{font-size:11.5px}
+.gtxt{color:var(--green)}
+.atxt{color:var(--amber)}
+.callout.amb{background:rgba(245,158,11,.07);border-color:rgba(245,158,11,.3)}
+.callout span{font-size:19px;line-height:1.1;flex:none}
+.callout p+p{margin-top:8px}
+.cta-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;
+ border:1px solid rgba(65,133,244,.45);border-radius:14px;padding:16px 18px;
+ background:linear-gradient(135deg,rgba(19,94,203,.18),rgba(5,15,36,.9))}
+.cta-strip>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.cta-k{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-light)}
+.cta-v{font-family:var(--display);font-weight:700;font-size:15.5px;overflow-wrap:anywhere}
+table.tb td b{font-weight:700}
+h3.subt{font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--brand-light);margin:22px 0 10px}
+@media screen and (max-width:760px){
+ .verdict,.camps,.actions{grid-template-columns:1fr}
+ .f-step,.f-conv{grid-template-columns:62px minmax(0,1fr);gap:10px}
+ .f-bar{font-size:17px;height:38px}
+ .cmp-row{grid-template-columns:78px minmax(0,1fr) 72px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .page{padding:22px 14px 48px;gap:34px}
+ h2{font-size:21px}
+ .cta-strip{grid-template-columns:1fr;gap:10px}
+}
+</style>
+</head>
+<body>
+<div class="beams" aria-hidden="true"></div>
+<div class="page">
+
+<header>
+  <a class="back" href="../">&larr; Todos os relatórios</a>
+<div class="logo"><svg role="img" aria-label="Legacy Executoria" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 10330.57 2236.74"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil2 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:url(#id0);fill-rule:nonzero}
+    .fil0 {fill:url(#id1);fill-rule:nonzero}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="-0" y1="2209.34" x2="2343.59" y2="2335.91">
+   <stop offset="0" style="stop-opacity:1; stop-color:#4273BD"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#609CF6"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="0" y1="2209.34" x2="2343.59" y2="2335.91">
+  </linearGradient>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_828973680">
+   <polygon class="fil0" points="2874.75,2236.73 1319.62,2236.73 1458.89,1995.12 2442.01,1995.12 2008.7,1244.44 1950.43,1144.02 1862.79,992.02 1845.87,962.33 1436.69,253.84 1583.44,0 2097.19,889.91 2156.02,992.02 2735.52,1995.12 "/>
+   <polygon class="fil1" points="713.21,1506.88 431.36,1995.12 1249.42,1995.12 1109.92,2236.73 -0,2236.73 1290.78,1.11 1436.69,253.84 864.67,1244.44 1682.74,1244.44 1531.27,1506.88 "/>
+  </g>
+  <path class="fil2" d="M3149.62 1135.01l0 -774.16 77.41 0 0 696.75 355.56 0 0 77.41 -432.97 0zm554.63 0l0 -774.16 471.13 0 0 77.42 -393.72 0 0 243.31 325.7 0 0 77.41 -325.7 0 0 298.61 393.72 0 0 77.41 -471.13 0zm940.6 14.38c-53.08,0 -102.67,-10.51 -148.93,-31.34 -46.26,-20.83 -86.82,-49.77 -121.47,-86.82 -34.65,-37.05 -61.75,-79.81 -81.29,-128.29 -19.54,-48.48 -29.31,-100.27 -29.31,-155.57 0,-56.41 10.14,-108.94 30.41,-157.6 20.27,-48.66 48.11,-91.24 83.5,-127.55 35.39,-36.31 76.12,-64.51 122.02,-84.79 45.89,-20.28 94.56,-30.41 146.17,-30.41 59.35,0 115.57,13.82 168.47,41.47 52.9,27.65 97.69,66.91 134.55,117.78l-69.12 37.6c-29.5,-38.7 -64.88,-68.38 -106.36,-89.03 -41.47,-20.64 -84.23,-30.97 -128.11,-30.97 -41.66,0 -80.73,8.3 -117.41,25.07 -36.68,16.78 -69.12,40.18 -97.14,70.04 -28.02,29.86 -49.95,64.33 -65.8,103.41 -15.85,39.07 -23.78,81.1 -23.78,126.08 0,44.6 7.93,86.45 23.78,125.52 15.85,39.08 37.79,73.36 65.62,103.04 27.83,29.68 60.09,52.9 96.95,69.68 36.87,16.77 76.31,25.25 118.34,25.25 34.65,0 67.65,-6.08 98.8,-18.06 31.15,-11.98 59.54,-28.75 85.34,-50.51 25.8,-21.75 47.74,-47.18 65.62,-76.31 17.88,-29.12 30.78,-60.83 38.89,-95.11l-209.02 0 0 -70.23 299.16 0c-1.11,53.45 -11.8,103.59 -32.07,150.41 -20.28,46.82 -47.74,87.92 -82.58,123.5 -34.84,35.58 -74.84,63.41 -120,83.5 -45.16,20.09 -93.64,30.23 -145.25,30.23zm705.59 -788.53l96.22 0 282.01 774.16 -82.39 0 -60.27 -165.89 -374.36 0 -60.27 165.89 -82.39 0 281.46 -774.16zm-110.59 530.85l317.4 0 -158.7 -435.74 -158.7 435.74zm913.5 257.68c-52.35,0 -101.56,-10.51 -147.64,-31.34 -46.08,-20.83 -86.45,-49.58 -121.28,-86.26 -34.84,-36.68 -62.12,-79.26 -81.84,-127.92 -19.73,-48.66 -29.68,-100.64 -29.68,-155.94 0,-55.3 9.95,-107.28 29.68,-155.94 19.72,-48.66 47,-91.42 81.84,-128.11 34.84,-36.68 75.2,-65.44 121.28,-86.26 46.08,-20.83 95.3,-31.15 147.64,-31.15 62.67,0 120.36,14.56 173.08,43.68 52.72,29.12 96.4,67.83 131.05,116.12l-68.57 37.05c-27.28,-36.5 -61.75,-65.62 -103.59,-87.18 -41.84,-21.56 -85.89,-32.26 -131.98,-32.26 -42.39,0 -81.84,8.48 -118.52,25.62 -36.68,17.14 -68.94,40.74 -96.59,70.6 -27.65,29.86 -49.21,64.33 -64.7,103.41 -15.48,39.07 -23.22,80.55 -23.22,124.42 0,44.6 7.93,86.45 23.59,125.52 15.67,39.07 37.42,73.54 65.25,103.4 27.83,29.86 60.09,53.08 96.77,69.86 36.68,16.77 75.76,25.25 117.41,25.25 47.93,0 92.53,-11.06 133.64,-32.99 41.1,-21.93 75.02,-50.5 101.93,-85.89l68.57 37.05c-34.65,48.29 -78.34,86.82 -131.05,115.75 -52.72,28.93 -110.41,43.5 -173.08,43.5zm889.18 -788.53l91.24 0 -261 423.57 0 350.58 -77.42 0 0 -350.58 -260.45 -423.57 91.24 0 207.92 338.97 208.47 -338.97z"/>
+  <path class="fil2" d="M3117.62 2221.57l0 -816.6 520.29 0 0 174.99 -345.3 0 0 116.66 265.98 0 0 174.99 -265.98 0 0 174.99 345.3 0 0 174.99 -520.29 0zm613.62 0l298.64 -410.64 -295.15 -405.97 215.82 0 187.82 257.81 187.82 -257.81 215.81 0 -295.14 405.97 298.64 410.64 -216.99 0 -190.15 -261.32 -190.15 261.32 -216.98 0zm919.27 0l0 -816.6 520.3 0 0 174.99 -345.31 0 0 116.66 265.98 0 0 174.99 -265.98 0 0 174.99 345.31 0 0 174.99 -520.3 0zm1026.58 15.17c-55.22,0 -107.13,-11.08 -155.73,-33.05 -48.61,-21.97 -91.19,-52.3 -127.93,-91.19 -36.75,-38.89 -65.53,-83.99 -86.33,-135.13 -20.8,-51.13 -31.3,-105.77 -31.3,-164.1 0,-58.72 10.5,-113.74 31.3,-164.88 20.8,-51.13 49.58,-96.05 86.33,-134.74 36.75,-38.69 79.33,-69.02 127.93,-90.99 48.6,-21.97 100.51,-32.86 155.73,-32.86 66.11,0 126.96,15.17 182.57,45.69 55.61,30.53 101.69,71.35 138.24,122.3l-156.32 83.99c-20.22,-23.33 -44.52,-41.99 -72.91,-55.99 -28.39,-14 -58.91,-21 -91.58,-21 -31.11,0 -60.27,6.42 -87.69,19.25 -27.41,12.83 -51.52,30.53 -72.32,53.28 -20.81,22.75 -37.14,49.19 -48.8,79.13 -11.67,29.94 -17.5,62.22 -17.5,96.83 0,34.22 5.83,66.3 17.5,96.24 11.67,29.94 28,56.19 48.8,78.94 20.8,22.75 44.91,40.64 72.32,53.66 27.41,13.03 56.58,19.64 87.69,19.64 32.67,0 63.19,-7.19 91.58,-21.39 28.39,-14.19 52.69,-33.05 72.91,-56.77l156.32 85.16c-36.55,50.55 -82.63,91.19 -138.24,121.91 -55.61,30.72 -116.46,46.08 -182.57,46.08zm781.61 0c-65.33,0 -122.88,-15.94 -172.85,-47.83 -49.97,-31.89 -89.05,-74.86 -117.24,-128.72 -28.19,-53.85 -42.38,-113.55 -42.38,-179.26l0 -475.96 174.99 0 0 475.96c0,33.06 6.22,63.19 18.66,90.6 12.45,27.41 30.52,49.38 54.05,65.72 23.53,16.33 51.72,24.5 84.77,24.5 33.44,0 61.83,-8.16 85.16,-24.31 23.33,-16.14 41.02,-37.91 53.08,-65.32 12.06,-27.41 18.08,-57.75 18.08,-91.19l0 -475.96 174.99 0 0 475.96c0,49.38 -7.97,95.47 -23.92,138.44 -15.94,42.97 -38.69,80.88 -68.25,113.55 -29.55,32.66 -64.55,58.14 -104.99,76.41 -40.44,18.28 -85.16,27.41 -134.16,27.41zm1089.59 -831.77l0 174.99 -233.31 0 0 641.62 -174.99 0 0 -641.62 -233.31 0 0 -174.99 641.62 0zm449.13 831.77c-55.22,0 -107.13,-11.08 -155.74,-33.05 -48.61,-21.97 -91.38,-52.3 -128.32,-91.19 -36.94,-38.89 -65.91,-83.99 -86.91,-135.13 -21,-51.13 -31.49,-105.77 -31.49,-164.1 0,-58.33 10.5,-113.16 31.49,-164.3 21,-51.13 49.97,-96.05 86.91,-134.93 36.94,-38.89 79.71,-69.41 128.32,-91.38 48.61,-21.97 100.52,-32.86 155.74,-32.86 55.61,0 107.71,10.89 156.32,32.86 48.61,21.97 91.38,52.49 128.32,91.38 36.94,38.89 65.91,83.8 86.71,134.93 20.81,51.14 31.11,105.97 31.11,164.3 0,58.33 -10.3,112.96 -31.11,164.1 -20.8,51.13 -49.77,96.24 -86.71,135.13 -36.94,38.89 -79.72,69.22 -128.32,91.19 -48.61,21.97 -100.72,33.05 -156.32,33.05zm0 -174.99c31.11,0 60.47,-6.61 87.88,-19.64 27.41,-13.02 51.52,-30.91 72.52,-53.66 21,-22.75 37.53,-49 49.38,-78.94 11.86,-29.94 17.69,-62.02 17.69,-96.24 0,-34.22 -5.83,-66.3 -17.69,-96.24 -11.86,-29.94 -28.39,-56.39 -49.38,-79.13 -21,-22.75 -45.11,-40.63 -72.52,-53.66 -27.41,-13.03 -56.77,-19.44 -87.88,-19.44 -31.11,0 -60.27,6.42 -87.69,19.44 -27.41,13.03 -51.72,30.91 -72.72,53.66 -21,22.75 -37.33,49.19 -49.19,79.13 -11.86,29.94 -17.89,62.02 -17.89,96.24 0,34.22 6.03,66.3 17.89,96.24 11.86,29.94 28.19,56.19 49.19,78.94 21,22.75 45.3,40.64 72.72,53.66 27.41,13.03 56.58,19.64 87.69,19.64zm501.63 159.82l0 -816.6 332.47 0c44.72,0 85.16,11.28 121.33,33.83 36.16,22.55 64.94,52.69 86.13,90.6 21.19,37.91 31.69,79.72 31.69,125.21 0,35 -5.83,67.47 -17.5,97.6 -11.67,30.14 -28.19,56.78 -49.77,79.91 -21.58,23.13 -47.05,41.8 -76.22,55.8l193.65 333.64 -201.82 0 -184.32 -317.31 -60.66 0 0 317.31 -174.99 0zm174.99 -492.3l136.49 0c15.55,0 29.75,-4.08 42.58,-12.06 12.83,-7.97 23.14,-18.47 30.92,-31.69 7.78,-13.22 11.66,-27.8 11.66,-43.75 0,-15.94 -3.89,-30.52 -11.66,-43.74 -7.78,-13.22 -18.08,-23.92 -30.92,-31.89 -12.83,-7.97 -27.03,-11.86 -42.58,-11.86l-136.49 0 0 174.99zm557.62 492.3l0 -816.6 174.99 0 0 816.6 -174.99 0zm605.46 -816.6l197.15 0 296.31 816.6 -185.49 0 -46.66 -128.32 -325.47 0 -46.66 128.32 -185.48 0 296.31 -816.6zm0 513.29l197.15 0 -99.15 -270.65 -98 270.65z"/>
+ </g>
+</svg>
+</div>
+  <div class="title-row">
+    <div>
+      <div class="label">Lançamento Clailton · campanha 127 · mídia paga</div>
+      <h1>Lançamento Clailton · 03/12/2026</h1>
+      <div class="sub">Acompanhamento diário até o evento de 16/12</div>
+    </div>
+    <span class="pill">Meta Ads · Graph v21.0</span>
+  </div>
+  <div class="cta-strip">
+    <div><span class="cta-k">Evento ao vivo</span><span class="cta-v">16/12/2026, 19h, sem gravação</span></div>
+    <div><span class="cta-k">Faltam</span><span class="cta-v">12 dias</span></div>
+    <div><span class="cta-k">Verba diária</span><span class="cta-v">R$ 350 + R$ 350 em ABO</span></div>
+    <div><span class="cta-k">Destino</span><span class="cta-v">clailton.legacyexecutoria.com.br/fb</span></div>
+  </div>
+</header>
+
+<div class="callout amb">
+  <span>⚠️</span>
+  <div><b>Existe meta de leads, não existe meta de custo</b>
+  <p>Paim, você fixou em 03/12/2026 a meta de <b>2.000 leads de mídia</b> até o evento, e ela está usada
+  no bloco de ritmo. O que ainda <b>não existe é meta de custo por cadastro</b>: por isso nenhuma tabela
+  desta página traz coluna de planejado ou semáforo de atingimento de custo.</p>
+  <p>A referência de custo usada aqui é a <b>média dos dias anteriores da própria campanha 127</b>. As
+  campanhas 105 e 125 não entram como régua, porque são produto, oferta e jornada diferentes.</p></div>
+</div>
+
+<div class="verdict">
+  <div class="v"><span class="dot g"></span><div><b>225 cadastros, o melhor dia da campanha</b>
+  <span>A R$ 3,73 cada, com R$ 839,91 investidos. O custo por cadastro caiu todos os dias: R$ 5,93 na
+  parcial de 01/12, R$ 3,80 em 02/12 e R$ 3,73 em 03/12.</span></div></div>
+  <div class="v"><span class="dot g"></span><div><b>O 50/50 desempatou os dois conjuntos</b>
+  <span>Com a verba igualada, o aberto fez R$ 3,88 e o de seguidores R$ 4,16 por cadastro. A diferença
+  caiu de 28% para 7%: boa parte da vantagem do aberto era orçamento, não público.</span></div></div>
+  <div class="v"><span class="dot a"></span><div><b>O 1311 derrubou a recomendação que eu fiz ontem</b>
+  <span>Eu sugeri tirar o 1311 do conjunto aberto. Em 03/12 ele fez 17 cadastros a R$ 2,66 ali, o melhor
+  custo do dia. A leitura de ontem vinha de R$ 15,58 gastos e 1 cadastro: amostra que não decidia nada.</span></div></div>
+</div>
+
+<div class="band">Resultado do dia 03/12/2026 · uma métrica por bloco</div>
+
+<section>
+  <div class="sec-head">
+    <h2>Campanha 127 somada</h2>
+    <p>Os dois conjuntos somados. Valor grande é o dia 03/12. O rodapé de cada bloco traz o acumulado
+    desde 01/12/2026, primeiro dia da campanha.</p>
+  </div>
+  <div class="pace">
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Investimento</span><span class="chip n">Dia</span></div>
+      <div class="big num">R$ 839,91</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">R$ 2.034,38</b></span><span>Verba diária: <b class="num">R$ 700</b></span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Cadastros</span><span class="chip n">Dia</span></div>
+      <div class="big num">225</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">496</b></span><span>Fonte: planilha do lançamento</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Custo por cadastro</span><span class="chip n">Dia</span></div>
+      <div class="big num">R$ 3,73</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">R$ 4,10</b></span><span>02/12: <b class="num">R$ 3,80</b></span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">CPM</span><span class="chip n">Dia</span></div>
+      <div class="big num">R$ 38,14</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">R$ 37,96</b></span><span>02/12: <b class="num">R$ 37,05</b></span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">CTR</span><span class="chip n">Dia</span></div>
+      <div class="big num">4,67%</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">4,54%</b></span><span>Contra 02/12: <b class="num">+0,12 p.p.</b></span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Frequência</span><span class="chip g">Longe da saturação</span></div>
+      <div class="big num">1,29</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">1,57</b></span><span>Corte de alerta: 2,5</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Alcance</span><span class="chip n">Dia</span></div>
+      <div class="big num">17.121</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">34.219</b></span><span>Pessoas únicas</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Impressões</span><span class="chip n">Dia</span></div>
+      <div class="big num">22.021</div>
+      <div class="pace-foot"><span>Acumulado desde 01/12: <b class="num">53.599</b></span><span>Hook rate do dia: <b class="num">15,1%</b></span></div>
+    </div>
+  </div>
+  <div class="note">Investimento, CPM, CTR, frequência, alcance e impressões vêm da API da Meta, Graph
+  v21.0, conta act_746137414111847, nível de campanha, leitura de 04/12/2026 às 07h de Brasília.
+  Cadastros vêm da aba "Leads FB" da planilha "Lançamento - Clailton", que é a fonte oficial de
+  contagem e recebe só o tráfego pago. O total de 225 inclui 16 linhas que não podem ser atribuídas a
+  conjunto nem a criativo: 13 chegaram sem UTM e 3 gravaram a macro sem resolver. O gasto do dia ficou
+  <b>20% acima dos R$ 700 nominais</b>, o que é normal em ABO: a Meta pode gastar até 125% do diário de
+  cada conjunto e compensa na semana. Em 02/12 o gasto fechou em R$ 737,59 contra os R$ 736,19 que eu
+  publiquei ontem, porque a API consolida números de ontem ao longo do dia seguinte.</div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>Funil de entrega até o cadastro</h2>
+    <p>Etapas do dia 03/12, da impressão até o cadastro. Serve para ver onde a jornada perde gente.</p>
+  </div>
+  <div class="card funnel">
+    <div class="f-step"><div class="f-name">Impressões</div><div class="f-bar-wrap"><div class="f-bar num" style="width:100%">22.021</div></div></div>
+    <div class="f-conv"><div></div><div class="arrow">Hook rate (25% do vídeo assistido sobre impressões): <span class="rate num">15,1%</span> · 3.315 pessoas passaram do primeiro quarto</div></div>
+    <div class="f-step"><div class="f-name">Assistiu 25% do vídeo</div><div class="f-bar-wrap"><div class="f-bar num" style="width:15.1%">3.315</div></div></div>
+    <div class="f-conv"><div></div><div class="arrow">Cliques no link sobre impressões: <span class="rate num">2,78%</span> · CTR de todos os cliques: <span class="rate num">4,67%</span></div></div>
+    <div class="f-step"><div class="f-name">Cliques no link</div><div class="f-bar-wrap"><div class="f-bar num" style="width:12%">613</div></div></div>
+    <div class="f-conv"><div></div><div class="arrow">Clique › visualização da página: <span class="rate num">80,9%</span> · 117 cliques não carregaram a página</div></div>
+    <div class="f-step"><div class="f-name">Vis. da página</div><div class="f-bar-wrap"><div class="f-bar num" style="width:10%">496</div></div></div>
+    <div class="f-conv"><div></div><div class="arrow">Visualização da página › cadastro: <span class="rate num">45,4%</span> · numerador da planilha, denominador da Meta</div></div>
+    <div class="f-step"><div class="f-name">Cadastros</div><div class="f-bar-wrap"><div class="f-bar num" style="width:6%">225</div></div></div>
+  </div>
+  <div class="callout ok">
+    <span>✅</span>
+    <div><b>A página melhorou e o clique continua sendo o gargalo</b>
+    <p>A conversão de visualização da página em cadastro subiu de 41,5% em 02/12 para <b>45,4%</b> em
+    03/12, ganho de 3,9 p.p. sem nenhuma mudança na landing page: é efeito de público, o tráfego do dia
+    chegou mais qualificado.</p>
+    <p>O estrangulamento segue no clique: de cada 100 pessoas que passam do primeiro quarto do vídeo,
+    18,5 clicam no link. É aí que o criativo e o gancho têm alavanca, não na página.</p></div>
+  </div>
+</section>
+
+<div class="band">Conjuntos lado a lado · primeiro dia com verba 50/50</div>
+
+<section>
+  <div class="sec-head">
+    <h2>Conjunto de seguidores contra conjunto aberto</h2>
+    <p>Números do dia 03/12, na ordem do funil: do que foi investido e entregue, passando pelo
+    engajamento e pelo clique, até o cadastro e o custo dele. Primeiro dia com R$ 350 em cada conjunto,
+    então a comparação é limpa: mesma verba nos dois lados.</p>
+  </div>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead>
+        <tr><th>Métrica</th><th>ENG seguidores</th><th>ADV aberto</th><th>Soma</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Público</td><td class="num">[IG] - [CLAILTON] - [SEGUIDORES]</td><td class="num">sem público personalizado</td><td class="num">ABO</td></tr>
+        <tr><td>Advantage+</td><td class="num">desligado</td><td class="num">ligado</td><td class="num">misto</td></tr>
+        <tr><td>Verba por dia</td><td class="num">R$ 350,00</td><td class="num">R$ 350,00</td><td class="num">R$ 700,00</td></tr>
+        <tr><td>Investimento</td><td class="num">R$ 428,75</td><td class="num">R$ 411,16</td><td class="num">R$ 839,91</td></tr>
+        <tr><td>Impressões</td><td class="num">9.849</td><td class="num">12.172</td><td class="num">22.021</td></tr>
+        <tr><td>Alcance</td><td class="num">8.529</td><td class="num">10.063</td><td class="num">17.121</td></tr>
+        <tr><td>Frequência</td><td class="num">1,15</td><td class="num">1,21</td><td class="num">1,29</td></tr>
+        <tr><td>CPM</td><td class="num">R$ 43,53</td><td class="num"><b>R$ 33,78</b></td><td class="num">R$ 38,14</td></tr>
+        <tr><td>Hook rate</td><td class="num"><b>15,5%</b></td><td class="num">14,7%</td><td class="num">15,1%</td></tr>
+        <tr><td>CTR</td><td class="num"><b>5,17%</b></td><td class="num">4,26%</td><td class="num">4,67%</td></tr>
+        <tr><td>Visualizações de página</td><td class="num">244</td><td class="num">252</td><td class="num">496</td></tr>
+        <tr><td>Página › cadastro</td><td class="num">42,2%</td><td class="num">42,1%</td><td class="num">42,1%</td></tr>
+        <tr><td>Cadastros</td><td class="num">103</td><td class="num"><b>106</b></td><td class="num">225</td></tr>
+        <tr class="soma"><td>Custo por cadastro</td><td class="num">R$ 4,16</td><td class="num"><b>R$ 3,88</b></td><td class="num">R$ 3,73</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout ok">
+    <span>✅</span>
+    <div><b>Com verba igual, os dois conjuntos praticamente empataram</b>
+    <p>Em 02/12 o aberto fazia R$ 3,45 contra R$ 4,41 do quente, diferença de 28%. Em 03/12, com os dois
+    em R$ 350, a diferença caiu para <b>7%</b>: R$ 3,88 contra R$ 4,16. A conversão de página em cadastro
+    ficou idêntica, 42,1% contra 42,2%.</p>
+    <p>Na prática, isso significa que boa parte da vantagem que eu atribuí ao público frio era orçamento,
+    não qualidade de público. O que sobra de diferença real é o leilão: o CPM do público de seguidores é
+    R$ 43,53 contra R$ 33,78 do aberto, 29% mais caro para alcançar a mesma pessoa.</p>
+    <p>O quente compensa parte disso na atenção e no clique: hook rate de 15,5% contra 14,7% e CTR de
+    5,17% contra 4,26%. Quem já segue o Clailton assiste mais e clica mais, só custa mais caro de
+    alcançar.</p></div>
+  </div>
+  <div class="note">A soma de cadastros por conjunto (103 + 106 = 209 no dia) é menor que o total de 225
+  porque 16 linhas não puderam ser atribuídas: 13 sem UTM e 3 com macro não resolvida. A coluna Soma de
+  "Página › cadastro" usa os 209 atribuídos sobre as 496 visualizações; com os 225 totais a taxa é 45,4%.
+  A frequência da soma (1,29) é maior que a de cada conjunto porque a mesma pessoa pode ser alcançada
+  pelos dois, e a Meta deduplica o alcance na campanha. O acumulado por conjunto está na tabela por
+  anúncio, logo abaixo.</div>
+</section>
+
+<div class="band">Criativos · percentual da verba contra percentual dos cadastros</div>
+
+<section>
+  <div class="sec-head">
+    <h2>Por anúncio dentro de cada conjunto, dia 03/12/2026</h2>
+    <p>Cada peça aparece uma vez por conjunto, porque o mesmo criativo tem desempenho diferente
+    em público quente e em público frio. As duas colunas que decidem se a verba está no lugar
+    certo são % da verba e % dos cadastros, lado a lado. Nome da peça conforme a planilha de
+    controle de ads.</p>
+  </div>
+  <h3 class="subt">Conjunto ENG seguidores</h3>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Anúncio</th><th>Investimento</th><th>% da verba</th><th>Cadastros</th><th>% dos cadastros</th><th>Custo por cadastro</th><th>CTR</th><th>Hook rate</th><th>CPM</th><th>Página › cadastro</th></tr></thead>
+      <tbody>
+        <tr><td>1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]</td><td class="num">R$ 348,38</td><td class="num">41,5%</td><td class="num">85</td><td class="num">40,7%</td><td class="num">R$ 4,10</td><td class="num">5,19%</td><td class="num">15,4%</td><td class="num">R$ 45,31</td><td class="num">41,9%</td></tr>
+        <tr><td>1311 - PROJETO QUE NAO SAIU DO PAPEL</td><td class="num">R$ 63,86</td><td class="num">7,6%</td><td class="num">15</td><td class="num">7,2%</td><td class="num">R$ 4,26</td><td class="num">4,73%</td><td class="num">17,1%</td><td class="num">R$ 38,22</td><td class="num">50,0%</td></tr>
+        <tr><td>1312 - NAO SEI NEM POR ONDE COMECAR</td><td class="num">R$ 16,01</td><td class="num">1,9%</td><td class="num">3</td><td class="num">1,4%</td><td class="num">R$ 5,34</td><td class="num">6,51%</td><td class="num">12,4%</td><td class="num">R$ 33,63</td><td class="num">27,3%</td></tr>
+        <tr><td>1313 - TODO ANO A MESMA COISA</td><td class="num">R$ 0,50</td><td class="num">0,1%</td><td class="num">0</td><td class="num">0,0%</td><td class="num">sem cadastro</td><td class="num">0,00%</td><td class="num">7,1%</td><td class="num">R$ 35,71</td><td class="num">sem visualização de página</td></tr>
+        <tr class="soma"><td>Subtotal ENG seguidores</td><td class="num">R$ 428,75</td><td class="num">51,0%</td><td class="num">103</td><td class="num">49,3%</td><td class="num">R$ 4,16</td><td class="num">5,17%</td><td class="num">15,5%</td><td class="num">R$ 43,53</td><td class="num">42,2%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 class="subt">Conjunto ADV aberto</h3>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Anúncio</th><th>Investimento</th><th>% da verba</th><th>Cadastros</th><th>% dos cadastros</th><th>Custo por cadastro</th><th>CTR</th><th>Hook rate</th><th>CPM</th><th>Página › cadastro</th></tr></thead>
+      <tbody>
+        <tr><td>1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]</td><td class="num">R$ 357,40</td><td class="num">42,6%</td><td class="num">88</td><td class="num">42,1%</td><td class="num">R$ 4,06</td><td class="num">4,20%</td><td class="num">14,5%</td><td class="num">R$ 33,75</td><td class="num">41,1%</td></tr>
+        <tr><td>1311 - PROJETO QUE NAO SAIU DO PAPEL</td><td class="num">R$ 45,26</td><td class="num">5,4%</td><td class="num">17</td><td class="num">8,1%</td><td class="num">R$ 2,66</td><td class="num">4,92%</td><td class="num">16,4%</td><td class="num">R$ 36,47</td><td class="num">51,5%</td></tr>
+        <tr><td>1312 - NAO SEI NEM POR ONDE COMECAR</td><td class="num">R$ 6,81</td><td class="num">0,8%</td><td class="num">1</td><td class="num">0,5%</td><td class="num">R$ 6,81</td><td class="num">2,54%</td><td class="num">12,7%</td><td class="num">R$ 24,67</td><td class="num">25,0%</td></tr>
+        <tr><td>1313 - TODO ANO A MESMA COISA</td><td class="num">R$ 1,69</td><td class="num">0,2%</td><td class="num">0</td><td class="num">0,0%</td><td class="num">sem cadastro</td><td class="num">9,23%</td><td class="num">15,4%</td><td class="num">R$ 26,00</td><td class="num">0,0%</td></tr>
+        <tr class="soma"><td>Subtotal ADV aberto</td><td class="num">R$ 411,16</td><td class="num">49,0%</td><td class="num">106</td><td class="num">50,7%</td><td class="num">R$ 3,88</td><td class="num">4,26%</td><td class="num">14,7%</td><td class="num">R$ 33,78</td><td class="num">42,1%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="sec-head" style="margin-top:26px">
+    <h2>Por anúncio dentro de cada conjunto, acumulado 01 a 03/12</h2>
+    <p>Mesma leitura nos três dias somados. CTR, CPM e hook rate do subtotal são ponderados por
+    impressões, não média simples.</p>
+  </div>
+  <h3 class="subt">Conjunto ENG seguidores, acumulado</h3>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Anúncio</th><th>Investimento</th><th>% da verba</th><th>Cadastros</th><th>% dos cadastros</th><th>Custo por cadastro</th><th>CTR</th><th>Hook rate</th><th>CPM</th><th>Página › cadastro</th></tr></thead>
+      <tbody>
+        <tr><td>1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]</td><td class="num">R$ 862,79</td><td class="num">42,4%</td><td class="num">201</td><td class="num">42,9%</td><td class="num">R$ 4,29</td><td class="num">4,73%</td><td class="num">15,0%</td><td class="num">R$ 43,34</td><td class="num">40,1%</td></tr>
+        <tr><td>1311 - PROJETO QUE NAO SAIU DO PAPEL</td><td class="num">R$ 282,12</td><td class="num">13,9%</td><td class="num">39</td><td class="num">8,3%</td><td class="num">R$ 7,23</td><td class="num">4,10%</td><td class="num">13,4%</td><td class="num">R$ 42,23</td><td class="num">32,2%</td></tr>
+        <tr><td>1312 - NAO SEI NEM POR ONDE COMECAR</td><td class="num">R$ 34,85</td><td class="num">1,7%</td><td class="num">6</td><td class="num">1,3%</td><td class="num">R$ 5,81</td><td class="num">5,99%</td><td class="num">11,0%</td><td class="num">R$ 34,78</td><td class="num">27,3%</td></tr>
+        <tr><td>1313 - TODO ANO A MESMA COISA</td><td class="num">R$ 3,59</td><td class="num">0,2%</td><td class="num">0</td><td class="num">0,0%</td><td class="num">sem cadastro</td><td class="num">0,72%</td><td class="num">5,1%</td><td class="num">R$ 26,01</td><td class="num">0,0%</td></tr>
+        <tr class="soma"><td>Subtotal ENG seguidores</td><td class="num">R$ 1.183,35</td><td class="num">58,2%</td><td class="num">246</td><td class="num">52,6%</td><td class="num">R$ 4,81</td><td class="num">4,60%</td><td class="num">14,4%</td><td class="num">R$ 42,68</td><td class="num">38,1%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 class="subt">Conjunto ADV aberto, acumulado</h3>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Anúncio</th><th>Investimento</th><th>% da verba</th><th>Cadastros</th><th>% dos cadastros</th><th>Custo por cadastro</th><th>CTR</th><th>Hook rate</th><th>CPM</th><th>Página › cadastro</th></tr></thead>
+      <tbody>
+        <tr><td>1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]</td><td class="num">R$ 745,82</td><td class="num">36,7%</td><td class="num">197</td><td class="num">42,1%</td><td class="num">R$ 3,79</td><td class="num">4,38%</td><td class="num">14,6%</td><td class="num">R$ 32,60</td><td class="num">40,8%</td></tr>
+        <tr><td>1311 - PROJETO QUE NAO SAIU DO PAPEL</td><td class="num">R$ 60,85</td><td class="num">3,0%</td><td class="num">18</td><td class="num">3,8%</td><td class="num">R$ 3,38</td><td class="num">5,08%</td><td class="num">16,5%</td><td class="num">R$ 34,71</td><td class="num">41,9%</td></tr>
+        <tr><td>1313 - TODO ANO A MESMA COISA</td><td class="num">R$ 31,37</td><td class="num">1,5%</td><td class="num">3</td><td class="num">0,6%</td><td class="num">R$ 10,46</td><td class="num">5,65%</td><td class="num">8,7%</td><td class="num">R$ 41,22</td><td class="num">15,0%</td></tr>
+        <tr><td>1312 - NAO SEI NEM POR ONDE COMECAR</td><td class="num">R$ 12,99</td><td class="num">0,6%</td><td class="num">4</td><td class="num">0,9%</td><td class="num">R$ 3,25</td><td class="num">4,55%</td><td class="num">11,8%</td><td class="num">R$ 26,89</td><td class="num">36,4%</td></tr>
+        <tr class="soma"><td>Subtotal ADV aberto</td><td class="num">R$ 851,03</td><td class="num">41,8%</td><td class="num">222</td><td class="num">47,4%</td><td class="num">R$ 3,83</td><td class="num">4,46%</td><td class="num">14,5%</td><td class="num">R$ 32,89</td><td class="num">39,9%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout ok">
+    <span>✅</span>
+    <div><b>A verba está no criativo certo: 42,6% e 42,1%, 41,5% e 40,7%</b>
+    <p>O 1314 - NAO SEI NEM POR ONDE COMECAR [CURTO] leva 42,6% da verba no aberto e devolve 42,1% dos
+    cadastros. No conjunto de seguidores leva 41,5% e devolve 40,7%. Quando os dois percentuais andam
+    juntos, a distribuição do algoritmo está correta: nenhum anúncio está sendo sustentado por verba
+    sem entregar resultado.</p>
+    <p>O custo por cadastro dele empatou nos dois públicos no dia: R$ 4,06 no aberto e R$ 4,10 no
+    quente. Ontem a diferença era R$ 3,38 contra R$ 4,38, e era efeito de verba.</p></div>
+  </div>
+  <div class="callout amb">
+    <span>⚠️</span>
+    <div><b>Correção: o 1311 não devia sair do conjunto aberto</b>
+    <p>Paim, a recomendação 2 que eu publiquei ontem está errada e eu corrijo aqui. Eu disse para tirar
+    o 1311 - PROJETO QUE NAO SAIU DO PAPEL do conjunto aberto porque ele tinha gasto R$ 15,58 e trazido
+    1 cadastro. Em 03/12 ele recebeu R$ 45,26 ali e fez <b>17 cadastros a R$ 2,66</b>, o melhor custo do
+    dia em toda a matriz, com conversão de página de 51,5%.</p>
+    <p>O erro foi de amostra: R$ 15,58 é menos de 1% da verba do dia e não decide nada. No acumulado o
+    1311 no aberto está em R$ 3,38 por cadastro, abaixo do 1314, e tem 3,8% dos cadastros com 3,0% da
+    verba. A conclusão de ontem veio de um volume que não sustentava conclusão.</p></div>
+  </div>
+  <div class="callout amb">
+    <span>⚠️</span>
+    <div><b>O 1311 ficou caro só no público de seguidores, e por causa do primeiro dia</b>
+    <p>No acumulado ele está em R$ 7,23 por cadastro no ENG, contra R$ 3,38 no aberto. A diferença vem
+    de 01/12: naquele dia ele consumiu R$ 163,89 no quente, 35,9% da verba, e trouxe 12 cadastros a
+    R$ 13,66. Em 02/12 caiu para R$ 4,53 e em 03/12 para R$ 4,26.</p>
+    <p>Ou seja, ele é hoje a segunda melhor peça da campanha nos dois conjuntos. O número ruim do
+    acumulado é memória do primeiro dia, quando o conjunto distribuía verba às cegas.</p></div>
+  </div>
+  <div class="callout">
+    <span>🔴</span>
+    <div><b>O 1313 continua sem entrega nos dois conjuntos</b>
+    <p>No dia 03/12: R$ 0,50 e 14 impressões no quente, R$ 1,69 e 65 impressões no aberto, zero cadastro
+    nos dois. No acumulado são R$ 34,96 e 3 cadastros, custo de R$ 11,65. O anúncio está ACTIVE, sem
+    reprovação e sem issues_info: foi o algoritmo que o tirou da disputa, e os dois públicos
+    concordaram.</p>
+    <p>Ele não está queimando verba, então não é urgência financeira. O que ele ocupa é espaço de teste:
+    enquanto está ali parado, o conjunto não está testando gancho novo.</p></div>
+  </div>
+  <div class="callout">
+    <span>📌</span>
+    <div><b>O 1312 segue sem verba suficiente para julgamento</b>
+    <p>Mesmo gancho do 1314, em versão longa. No dia recebeu R$ 16,01 no quente e R$ 6,81 no aberto,
+    2,7% da verba somada, e fez 4 cadastros a R$ 5,71. No acumulado está em R$ 47,84 e 10 cadastros,
+    R$ 4,78.</p>
+    <p>Ontem eu apontei ele como melhor custo da matriz a R$ 2,06, com 3 cadastros. Hoje, com 10, ele
+    está em R$ 4,78, acima do 1314 (R$ 4,04). É o mesmo problema de amostra do 1311: com 0,5% da verba,
+    qualquer número oscila demais para decidir.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>Leitura por gancho, não por peça</h2>
+    <p>Dois dos quatro criativos são o mesmo roteiro em durações diferentes. Antes de eleger vencedor,
+    agrupo pelo trecho final do nome, que é o gancho.</p>
+  </div>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Gancho</th><th>Peças</th><th>Investimento acum.</th><th>% da verba</th><th>Cadastros acum.</th><th>% dos cadastros</th><th>Custo por cadastro</th><th>Hook rate</th><th>Página › cadastro</th></tr></thead>
+      <tbody>
+        <tr><td>NAO SEI NEM POR ONDE COMECAR</td><td class="num">1312 e 1314</td><td class="num">R$ 1.656,45</td><td class="num">81,4%</td><td class="num">408</td><td class="num">87,2%</td><td class="num"><b>R$ 4,06</b></td><td class="num">14,7%</td><td class="num">40,1%</td></tr>
+        <tr><td>PROJETO QUE NAO SAIU DO PAPEL</td><td class="num">1311</td><td class="num">R$ 342,97</td><td class="num">16,9%</td><td class="num">57</td><td class="num">12,2%</td><td class="num">R$ 6,02</td><td class="num">14,0%</td><td class="num">34,8%</td></tr>
+        <tr><td>TODO ANO A MESMA COISA</td><td class="num">1313</td><td class="num">R$ 34,96</td><td class="num">1,7%</td><td class="num">3</td><td class="num">0,6%</td><td class="num">R$ 11,65</td><td class="num">8,1%</td><td class="num">14,3%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout ok">
+    <span>🔥</span>
+    <div><b>O gancho vencedor se mantém, e o segundo colocado está encostando</b>
+    <p>O gancho "não sei nem por onde começar" entrega cadastro a R$ 4,06 no acumulado, contra R$ 6,02
+    do "projeto que não saiu do papel" e R$ 11,65 do "todo ano a mesma coisa". Ele continua sendo a
+    aposta certa da campanha.</p>
+    <p>Mas a distância está diminuindo. No dia 03/12, isolado, o "projeto que não saiu do papel" fez
+    <b>R$ 3,41</b> por cadastro contra R$ 4,12 do vencedor, e com conversão de página de 50,8% contra
+    41,0%. Ele perde no acumulado por causa de 01/12. Os dois ganchos funcionam.</p></div>
+  </div>
+  <div class="callout">
+    <span>📌</span>
+    <div><b>Duração continua sem veredito</b>
+    <p>Dentro do gancho vencedor, a versão curta de 44 segundos (1314) está em R$ 4,04 no acumulado e a
+    versão longa (1312) em R$ 4,78. A diferença é de 18%, mas a longa tem apenas <b>10 cadastros e 2,4%
+    da verba do gancho</b>, volume que não sustenta conclusão de duração.</p>
+    <p>Na prática, isso significa que o próximo lote de criativos deve explorar gancho novo, e não mais
+    recortes de tempo do 1314. As três peças já escritas (1316 - COMECAR E O MAIS DIFICIL,
+    1317 - JA TENTEI E NAO FUNCIONOU e 1318 - DEZEMBRO PASSA RAPIDO) atacam dor, objeção e urgência, que
+    são ângulos diferentes do atual.</p></div>
+  </div>
+  <div class="note">Nenhum criativo está declarado vencedor em fundo de funil. A oferta só é apresentada
+  no evento de 16/12, então o que existe hoje é leitura de topo e de cadastro.</div>
+</section>
+
+<div class="band">Públicos e saturação · leitura direta da API</div>
+
+<section>
+  <div class="sec-head">
+    <h2>Acompanhamento do público</h2>
+    <p>Campos approximate_count_lower_bound, approximate_count_upper_bound, operation_status e
+    delivery_status, lidos em 04/12/2026 às 07h de Brasília.</p>
+  </div>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Público</th><th>Tamanho em 04/12</th><th>Leitura de 03/12</th><th>Leitura de 01/12</th><th>Em preenchimento?</th><th>Pronto para uso?</th></tr></thead>
+      <tbody>
+        <tr><td>[IG] - [CLAILTON] - [SEGUIDORES]<br><span class="sm muted">ID 120251457537420261</span></td><td class="num">219.000 a 257.600</td><td class="num">217.400 a 255.800</td><td class="num">5.300, em preenchimento</td><td><b class="gtxt">Não</b>, status 200 Normal</td><td>Sim</td></tr>
+        <tr><td>[IG] - [CLAILTON] - [ENGAJAMENTO] - 365<br><span class="sm muted">ID 120251457592230261</span></td><td class="num">2.900.000 a 3.400.000</td><td class="num">2.800.000 a 3.300.000</td><td class="num">1.000, piso de preenchimento</td><td><b class="atxt">Sim</b>, status 441</td><td>Sim, com ressalva</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout ok">
+    <span>✅</span>
+    <div><b>O público de seguidores cresceu 0,7% e segue estável</b>
+    <p>Piso de 219.000 contra 217.400 na leitura de ontem, variação de +1.600 pessoas em 24 horas. O
+    operation_status é 200 Normal, ou seja, <b>não está mais em preenchimento</b>. O número de 5.300 do
+    dia da criação era o público em construção, não o tamanho real.</p>
+    <p>Com 20.778 pessoas alcançadas no acumulado do conjunto ENG contra um piso de 219.000, a campanha
+    tocou <b>9,5% do público</b> em três dias. No ritmo atual não existe risco de exaustão até 16/12.</p></div>
+  </div>
+  <div class="callout amb">
+    <span>⚠️</span>
+    <div><b>O engajamento 365 continua em preenchimento e grande demais para retargeting</b>
+    <p>Subiu de 2,8 a 3,3 milhões para 2,9 a 3,4 milhões e segue com operation_status 441, ou seja,
+    <b>ainda em preenchimento</b>, quatro dias depois de criado. Público de engajamento de 365 dias nesse
+    tamanho não tem comportamento de lista quente: 3,4 milhões é mais que a soma plausível de quem
+    interagiu com o perfil no ano.</p>
+    <p>Ele é candidato a entrar na campanha, mas vale conferir com que critério foi criado antes de
+    colocar verba, senão ele vira um público frio com nome de quente.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>Alerta de saturação do conjunto de seguidores</h2>
+    <p>Dois gatilhos combinados com você: frequência do conjunto de seguidores acima de 2,5 na janela de
+    7 dias, ou CPM mais de 30% acima da média dos dias anteriores.</p>
+  </div>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Gatilho</th><th>Valor lido</th><th>Corte</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Frequência do ENG, janela de 7 dias (27/11 a 03/12)</td><td class="num">1,33</td><td class="num">2,5</td><td class="num"><b class="gtxt">Sem alerta</b></td></tr>
+        <tr><td>Frequência do ENG no dia 03/12</td><td class="num">1,15</td><td class="num">2,5</td><td class="num"><b class="gtxt">Sem alerta</b></td></tr>
+        <tr><td>CPM do ENG no dia contra a média de 01 e 02/12</td><td class="num">R$ 43,53 contra R$ 42,21, ou +3,1%</td><td class="num">+30%</td><td class="num"><b class="gtxt">Sem alerta</b></td></tr>
+        <tr><td>Penetração no público de seguidores</td><td class="num">9,5% do piso de 219.000</td><td class="num">sem corte definido</td><td class="num">Confortável</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout ok">
+    <span>✅</span>
+    <div><b>Nenhum gatilho de saturação disparou</b>
+    <p>A frequência do conjunto de seguidores caiu de 1,22 em 02/12 para <b>1,15</b> em 03/12, mesmo com
+    a verba reduzida de R$ 420 para R$ 350: ele está alcançando gente nova, não repetindo. O CPM subiu
+    3,1% contra a média dos dois dias anteriores, bem longe do corte de 30%.</p>
+    <p>A janela de 7 dias cobre só 01 a 03/12 porque a campanha tem três dias de vida. A frequência de
+    1,33 é o número dessa janela inteira.</p>
+    <p>As três opções combinadas seguem registradas para quando algum gatilho disparar: reduzir a verba
+    do conjunto de seguidores, trocar para o público de engajamento quando ele estiver pronto, ou criar
+    um lookalike de 1% a partir dos seguidores. Nada disso foi executado, e nada será sem o seu "pode
+    fazer".</p></div>
+  </div>
+</section>
+
+<div class="band">Tracking · conferência obrigatória antes de culpar a mídia</div>
+
+<section>
+  <div class="sec-head">
+    <h2>Conferência cruzada: planilha contra pixel</h2>
+    <p>Planilha é a fonte oficial de contagem. O pixel serve para detectar furo de tracking.</p>
+  </div>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Período</th><th>Planilha, total</th><th>Pixel Lead_calc</th><th>Diferença</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Dia 03/12/2026</td><td class="num">225</td><td class="num">219</td><td class="num">-2,7%</td><td class="num"><b class="gtxt">Aceitável</b></td></tr>
+        <tr><td>Acumulado 01 a 03/12</td><td class="num">496</td><td class="num">486</td><td class="num">-2,0%</td><td class="num"><b class="gtxt">Aceitável</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note">Pixel Legacy Educação, ID 720574246897979, evento Lead_calc, lido no campo
+  <span class="mono">conversions</span> da API com action_type
+  <span class="mono">offsite_conversion.fb_pixel_custom.Lead_calc</span>. Corte de anomalia combinado:
+  10%. O pixel ficando abaixo da planilha é o esperado: ele só credita quem a Meta consegue amarrar a um
+  clique dentro da janela de atribuição, e a planilha grava todo cadastro que chega na página.</div>
+
+  <div class="sec-head" style="margin-top:26px">
+    <h2>UTMs chegando na planilha</h2>
+    <p>Taxa de furo por campo, calculada sobre as linhas da aba "Leads FB" no período.</p>
+  </div>
+  <div class="tablewrap">
+    <table class="tb">
+      <thead><tr><th>Campo</th><th>Furo no dia 03/12</th><th>% do dia</th><th>Furo acumulado</th><th>% acumulado</th></tr></thead>
+      <tbody>
+        <tr><td>utm_source</td><td class="num">13 de 225</td><td class="num">5,78%</td><td class="num">25 de 496</td><td class="num">5,04%</td></tr>
+        <tr><td>utm_medium</td><td class="num">13 de 225</td><td class="num">5,78%</td><td class="num">25 de 496</td><td class="num">5,04%</td></tr>
+        <tr><td>utm_campaign</td><td class="num">13 de 225</td><td class="num">5,78%</td><td class="num">25 de 496</td><td class="num">5,04%</td></tr>
+        <tr><td>utm_content</td><td class="num">13 de 225</td><td class="num">5,78%</td><td class="num">25 de 496</td><td class="num">5,04%</td></tr>
+        <tr><td>utm_term</td><td class="num">13 de 225</td><td class="num">5,78%</td><td class="num">25 de 496</td><td class="num">5,04%</td></tr>
+        <tr class="soma"><td>Macro não resolvida no período</td><td class="num">3 de 225</td><td class="num">1,33%</td><td class="num">3 de 496</td><td class="num">0,60%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout amb">
+    <span>⚠️</span>
+    <div><b>Furo novo: 3 linhas gravaram a macro literal em vez do valor</b>
+    <p>Pela primeira vez na campanha, 3 cadastros de 03/12 chegaram com
+    <span class="mono">{{placement}}</span>, <span class="mono">{{campaign.name}}</span>,
+    <span class="mono">{{adset.name}}</span> e <span class="mono">{{ad.name}}</span> gravados como texto.
+    São 1,33% do dia. A macro não foi resolvida pela Meta na hora de montar a URL.</p>
+    <p>Nessas 3 linhas o utm_source chegou certo (facebook), então o lead é de mídia paga, só não dá
+    para dizer de qual conjunto nem de qual criativo. Eu avisei este furo em 2 linhas na leitura de
+    ontem, quando ele ainda estava fora do período: agora ele entrou nos números e precisa ser olhado
+    antes de crescer.</p></div>
+  </div>
+  <div class="callout">
+    <span>📌</span>
+    <div><b>Linhas que não podem ser atribuídas no período</b>
+    <p>No dia 03/12 foram <b>16 linhas de 225, ou 7,11%</b>: 13 sem nenhum UTM e 3 com macro literal. No
+    acumulado, <b>28 de 496, ou 5,65%</b>.</p>
+    <p>Elas entram no total de cadastros porque são cadastros reais, mas <b>não podem ser atribuídas a
+    conjunto nem a criativo</b>. É por isso que a soma das tabelas por criativo fecha em 209 no dia e
+    468 no acumulado, e não em 225 e 496. Os 13 sem UTM falham nos cinco campos juntos, que é
+    comportamento de acesso direto à página sem parâmetro, não de macro quebrada.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>Anomalias</h2>
+    <p>Varredura de custo por cadastro disparando, queda de CTR, cadastro sem UTM, concentração de
+    verba, anúncio reprovado ou limitado e conjunto sem entrega.</p>
+  </div>
+  <div class="card anom">
+    <div class="row"><span class="dot a"></span><div><b>Macro não resolvida em 3 cadastros</b>
+    <p>Primeira vez dentro do período. 1,33% do dia. Furo de tracking que precisa ser olhado no
+    parâmetro de URL dos anúncios antes de virar volume.</p></div></div>
+    <div class="row"><span class="dot a"></span><div><b>Gasto 20% acima da verba nominal</b>
+    <p>R$ 839,91 contra os R$ 700 configurados nos dois conjuntos. É dentro do limite de 125% por
+    conjunto que a Meta usa em orçamento diário, e ela compensa ao longo da semana. Não é estouro de
+    plano, mas muda o acumulado: em três dias foram R$ 2.034,38 contra R$ 2.100 de três dias
+    nominais.</p></div></div>
+    <div class="row"><span class="dot a"></span><div><b>Entrega residual no 1313 - TODO ANO A MESMA COISA</b>
+    <p>R$ 2,19 e 79 impressões no dia somando os dois conjuntos, zero cadastro. O anúncio está ACTIVE,
+    sem issues_info e sem reprovação. É o algoritmo tirando a peça da disputa, não erro de
+    configuração.</p></div></div>
+    <div class="row"><span class="dot a"></span><div><b>5,65% dos cadastros acumulados sem atribuição</b>
+    <p>28 linhas. Dentro do esperado para tráfego pago, mas registrado porque reduz a base de atribuição
+    por criativo.</p></div></div>
+    <div class="row"><span class="dot g"></span><div><b>O que foi checado e está limpo</b>
+    <p>Nenhum anúncio reprovado ou com entrega limitada: os 8 anúncios estão ACTIVE com issues_info
+    vazio. Nenhum conjunto sem entrega: os dois gastaram e entregaram. Nenhuma queda de CTR: subiu de
+    4,55% para 4,67%, ganho de 0,12 p.p. Nenhuma concentração indevida de verba: o 1314 leva 42,6% e
+    41,5% nos dois conjuntos e devolve 42,1% e 40,7% dos cadastros. Nenhum custo por cadastro disparando
+    contra a própria média: o 1311 caiu de R$ 4,53 para R$ 4,26 no quente e de R$ 12,75 para R$ 2,66 no
+    aberto.</p></div></div>
+  </div>
+</section>
+
+<div class="band">Ritmo até o evento de 16/12</div>
+
+<section>
+  <div class="sec-head">
+    <h2>Ritmo até o evento</h2>
+    <p>Meta de <b>2.000 leads de mídia</b>, definida por você em 03/12/2026. Com 496 captados em 01 a
+    03/12, faltam 1.504 em 13 dias, o que pede <b>116 cadastros por dia</b>. O ritmo de 03/12 foi 225,
+    ou seja 94% acima do necessário.</p>
+  </div>
+  <div class="pace">
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Dias até 16/12</span><span class="chip n">Contagem</span></div>
+      <div class="big num">12</div>
+      <div class="pace-foot"><span>Evento: 16/12/2026, 19h</span><span>Sem gravação</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Cadastros já captados</span><span class="chip g">24,8% da meta</span></div>
+      <div class="big num">496</div>
+      <div class="pace-foot"><span>Meta: 2.000 leads de mídia</span><span>Faltam 1.504</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Projeção até 16/12</span><span class="chip g">171% da meta</span></div>
+      <div class="big num">3.421</div>
+      <div class="pace-foot"><span>Premissa: 225 cadastros por dia</span><span>Necessário: 116 por dia</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">Investimento projetado</span><span class="chip a">[estimativa]</span></div>
+      <div class="big num">R$ 12.953</div>
+      <div class="pace-foot"><span>Premissa: R$ 840 por dia</span><span>Mais o acumulado de R$ 2.034</span></div>
+    </div>
+    <div class="card">
+      <div class="pace-top"><span class="pace-name">No grupo de WhatsApp</span><span class="chip a">[estimativa]</span></div>
+      <div class="big num">2.874</div>
+      <div class="pace-foot"><span>Premissa: 84% de entrada</span><span>Hoje: 417 de 496 cadastros</span></div>
+    </div>
+  </div>
+  <div class="note"><b>[estimativa]</b> Premissa única: repetir o desempenho do dia 03/12 (225 cadastros
+  e R$ 839,91) nos 13 dias de 04 a 16/12, sem mudança de verba, criativo ou público. Não considera fadiga
+  de criativo, aumento de CPM na reta final nem o efeito natural de aceleração nos últimos dias antes de
+  um evento ao vivo. É cenário de referência interna, não previsão.
+  <br><br>Com o custo por cadastro de R$ 3,73 do dia 03/12, os 2.000 leads sairiam por cerca de
+  <b>R$ 7.460</b>, dos quais R$ 2.034 já foram investidos. Mantendo o gasto atual até 16/12, o lançamento
+  fecha em torno de <b>R$ 12.953</b> e 3.400 cadastros: a meta é batida com folga, e a decisão que sobra
+  é se o excedente vale o investimento ou se a verba diária pode cair.</div>
+  <div class="note"><b>Grupo de WhatsApp:</b> a taxa de entrada de <b>84%</b> foi informada por você em
+  03/12/2026 e não é medida por mim: não tenho acesso ao grupo nem à ferramenta que conta os membros.
+  Aplicada sobre os cadastros, dá 417 pessoas hoje e 2.874 na projeção. Lido pelo outro lado, para ter
+  2.000 pessoas dentro do grupo são necessários <b>2.381 cadastros</b>, 19% acima da meta de leads. O
+  custo por pessoa no grupo fica em <b>R$ 4,44</b>, contra R$ 3,73 por cadastro. Se a sua meta de 2.000
+  for de gente no grupo, e não de lead captado, eu recalculo a régua.</div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>🎯 Próximos passos</h2>
+    <p>Recomendação, nada executado. Toda ação em campanha, verba, público ou anúncio depende do seu
+    "pode fazer".</p>
+  </div>
+  <div class="actions">
+    <div class="card act"><div class="n r">1</div><div><div class="when">Hoje</div>
+      <h3>Gravar as 3 peças novas: 1316, 1317 e 1318</h3>
+      <p>A campanha roda com dois ganchos funcionando (R$ 4,06 e R$ 6,02 no acumulado, R$ 4,12 e R$ 3,41
+      no dia) e um morto. Com 12 dias até o evento, gancho novo demora 2 a 3 dias para aprender: se
+      entrar depois de 10/12 não sobra janela. As três peças já estão escritas e esperando sua validação
+      para gravar. Elas entram como anúncio novo ao lado, nunca editando o 1314 ou o 1311.</p></div></div>
+    <div class="card act"><div class="n r">2</div><div><div class="when">Hoje</div>
+      <h3>Conferir o parâmetro de URL dos 8 anúncios por causa da macro literal</h3>
+      <p>3 cadastros de 03/12 gravaram <span class="mono">{{placement}}</span> e
+      <span class="mono">{{ad.name}}</span> como texto, 1,33% do dia. É checagem de 10 minutos no campo
+      de parâmetro de URL. Se a macro quebrar em volume, a atribuição por conjunto e por criativo para de
+      funcionar e eu perco a tabela que decide verba.</p></div></div>
+    <div class="card act"><div class="n a">3</div><div><div class="when">Esta semana</div>
+      <h3>Manter o 1311 nos dois conjuntos, ao contrário do que eu recomendei ontem</h3>
+      <p>Eu sugeri tirar ele do aberto com base em R$ 15,58 gastos e 1 cadastro. Com R$ 45,26 em 03/12 ele
+      fez 17 cadastros a R$ 2,66 ali, melhor custo do dia, e 51,5% de conversão de página. A recomendação
+      de ontem está revogada: o gancho dele funciona em público frio também.</p></div></div>
+    <div class="card act"><div class="n a">4</div><div><div class="when">Esta semana</div>
+      <h3>Substituir o 1313 quando as peças novas estiverem prontas</h3>
+      <p>R$ 34,96 acumulados, 3 cadastros, R$ 11,65 cada, e os dois conjuntos concordam: 79 impressões no
+      dia inteiro. Ele não queima verba, então não é urgência, mas ocupa espaço de teste. A troca natural
+      é pausar ele no mesmo momento em que o 1316, 1317 ou 1318 subir, para não reduzir o número de peças
+      em disputa.</p></div></div>
+    <div class="card act"><div class="n b">5</div><div><div class="when">Decisão</div>
+      <h3>Decidir se a verba sobe, porque a projeção passa a meta em 71%</h3>
+      <p>No ritmo de 03/12 o lançamento fecha em 3.400 cadastros e R$ 12.953, contra uma meta de 2.000
+      leads que sairia por R$ 7.460. São três caminhos e nenhum é óbvio: manter como está e ter público
+      maior no evento, reduzir a verba e economizar cerca de R$ 5.500, ou manter a verba e subir a meta,
+      se o que você quer é volume de sala. A escolha depende de quanto o evento converte, que é número
+      que só existe depois de 16/12.</p></div></div>
+  </div>
+</section>
+
+<div class="interno">
+  <span>🔒</span>
+  <div><b>Documento interno da Legacy.</b> Contém investimento, faturamento, vendas e desempenho
+  por criativo. O link abre sem login: não encaminhe para fora da empresa.</div>
+</div>
+
+<footer>
+  <div><b>Período:</b> dia 03/12/2026, terceiro dia da campanha e primeiro com verba 50/50, fuso
+  America/Sao_Paulo. O acumulado cobre 01 a 03/12/2026. A <b>leitura de 01/12 é parcial</b>: a campanha
+  subiu às 16h11 de Brasília, então aquele dia tem cerca de 8 horas de veiculação e não pode ser
+  comparado com um dia cheio. Faltam 12 dias para o evento de 16/12/2026 às 19h.</div>
+  <div><b>Escopo:</b> apenas a campanha 127 - [Lançamento Clailton] - [CAD] - [ABO] - Lead Web, ID
+  120251458620640261, com os conjuntos 120251458914180261 (ENG seguidores) e 120251458915090261 (ADV
+  aberto). As campanhas 105 e 125 têm rotina própria e não entram aqui, nem como régua. Orgânico,
+  indicação e Quiz ficam fora: a aba "Leads" da planilha, que recebe o tráfego orgânico, não foi somada
+  em momento nenhum.</div>
+  <div><b>Verba:</b> a divisão entre os conjuntos foi igualada por você em 03/12/2026, de R$ 420 e
+  R$ 280 para R$ 350 e R$ 350. Esta é a primeira análise com o dia inteiro nessa configuração.</div>
+  <div><b>Publicado em:</b> 04/12/2026 pela Aiyka, agente de Marketing e Tráfego Pago da Legacy.</div>
+  <div><b>Correção da análise de ontem:</b> a recomendação de tirar o 1311 - PROJETO QUE NAO SAIU DO
+  PAPEL do conjunto aberto está <b>revogada</b>. Ela foi feita sobre R$ 15,58 de gasto e 1 cadastro, que
+  não sustenta decisão. Com R$ 45,26 no dia 03/12 a peça fez 17 cadastros a R$ 2,66, o melhor custo da
+  matriz. O número de investimento de 02/12 também mudou de R$ 736,19 para R$ 737,59, porque a API
+  consolida o gasto do dia anterior ao longo do dia seguinte.</div>
+  <div><b>Hook rate:</b> calculado como <span class="mono">video_p25_watched_actions</span> ÷
+  <span class="mono">impressions</span>, ou seja, quem assistiu 25% do vídeo. O campo de 3 segundos não
+  existe mais na API v21.0 e o <span class="mono">video_play_actions</span> conta autoplay, por isso não
+  mede atenção.</div>
+  <div><b>Fontes:</b> investimento, impressões, alcance, frequência, CPM, CTR, cliques, quartis de
+  vídeo assistido e visualizações da página vêm da API da Meta, Graph v21.0, conta act_746137414111847,
+  endpoint de insights nos níveis de campanha, conjunto e anúncio, somente chamadas GET. Cadastros vêm
+  da aba "Leads FB" (gid 1878202461) da planilha "Lançamento - Clailton", ID
+  1Foxh9jA57AZWMxY_5ZvPW_zEojvuKbB86LLORwU6Po4, que é a fonte oficial de contagem. Atribuição de conjunto
+  pela coluna I (utm_content) e de criativo pelos 4 primeiros dígitos da coluna J (utm_term). Conferência
+  cruzada com o evento Lead_calc do pixel Legacy Educação, ID 720574246897979. Nome das peças conforme a
+  aba Nomenclatura da planilha de controle de ads, ID 1Qe-YyfllfE-fMu3H-SwL99DsZLn-Fh0H3ZI25s5oQCg,
+  coluna K, trecho depois do último " - ". Tamanho dos públicos lido nos endpoints de público
+  personalizado 120251457537420261 e 120251457592230261.</div>
+  <div><b>Hora da leitura:</b> 04/12/2026, 07h00 a 07h15 de Brasília.</div>
+  <div><b>Dado pessoal:</b> as colunas de nome, e-mail e WhatsApp da planilha não foram lidas, copiadas
+  nem gravadas. A leitura usou apenas data, UTMs e atribuição, sempre em número agregado. LGPD.</div>
+  <div><b>Pipedrive:</b> não consultado. Os leads deste lançamento não entram no CRM, decisão informada
+  por você em 02/12/2026.</div>
+  <div><b>Taxa de entrada no grupo de WhatsApp:</b> 84%, informada por você em 03/12/2026. Não é medida
+  por mim: não tenho acesso ao grupo nem à ferramenta que conta os membros, então o número de pessoas no
+  grupo é sempre [estimativa] derivada dos cadastros.</div>
+  <div><b>Meta:</b> 2.000 leads de mídia até o evento, definida por você em 03/12/2026. Não existe meta
+  de custo por cadastro: a referência de custo é a média da própria campanha 127. Números marcados como
+  [estimativa] trazem a premissa escrita ao lado.</div>
+  
+  <div><b>Nenhuma alteração foi feita por mim</b> na conta de anúncios: campanha, verba, públicos,
+  anúncios e status seguem como estavam. Todas as recomendações desta página dependem do seu "pode
+  fazer".</div>
+</footer>
+
+</div>
+</body>
+</html>
