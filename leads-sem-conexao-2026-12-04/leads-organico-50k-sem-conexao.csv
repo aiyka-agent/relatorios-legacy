@@ -1,98 +1,158 @@
-﻿Prioridade,Faixa de faturamento,Campanha,Data do lead,Dias parado,Situacao no CRM,Nome,Empresa,E-mail,Telefone,Negocio ID
-1,Mais de 4 milhões,125 Black,19/11/2026,15,Sem negocio no funil Legado,Correia Francisco,Correia Francisco,correiatfeduardo1@gmail.com,(24) 93607-3318,
-2,Mais de 4 milhões,105 Legado,14/11/2026,20,Parado em Tentativa de Conexao,Lucas Antonio Silva Pereira,Elera Renováveis,lucassilvapereira92@icloud.com,5532999354552,37123
-3,Mais de 4 milhões,105 Legado,14/11/2026,20,Parado em Tentativa de Conexao,Junior Araujo,Perfil Lider,jr.araujo@perfillider.com.br,5511999653583,37130
-4,Mais de 4 milhões,105 Legado,14/11/2026,20,Parado em Tentativa de Conexao,Ana botelho,Faje logistica e transporte,ana.botelho@fajelog.com.br,5522998917072,37181
-5,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,IVERLAN MOREIRA BARBOSA,Função pública,iverlanb2009@hotmail.com,5527999884115,36856
-6,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Felype Hugo Cabral Marinho,Hospital de emergencia e trauma CG,felypehcm@hotmail.com,5583991269444,36978
-7,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Raerica Gomes Ferreira,Heineken,raericagomes001@gmail.com,5599999034949,36994
-8,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Fabio Lúcio Machado do Nascimento e Silva,Sicredi,binhom28@gmail.com,5555991334825,37005
-9,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Paula do Carmo Rosa Carvalho,CEDAE,paulac@cedae.com.br,5521964418583,37010
-10,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Ronaldo Pereira da Silva,RSE GRAFICA,ronaldo.ps@gmail.com,55 (21) 98204-2050,37025
-11,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Maria Lucia Suaiden Leal,Taec Módulos ltda,malu.suaiden@taecmodulos.com.br,5514996761036,34077
-12,Mais de 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Felipe jose basso caetano,Basso Logistica,felipebasso702@gmail.com,5566992213716,37050
-13,Mais de 4 milhões,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Rubens Phelipe,Atlas,sneburfilho@hotmail.com,5581973283947,36762
-14,Mais de 4 milhões,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Alex Gabriel Profeta,Elite,vimpay.suporte@gmail.com,5511961759452,36798
-15,Mais de 4 milhões,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Lucas Moreira,Gênesis,contato@xtreme.ag,5521990280529,36812
-16,Mais de 4 milhões,125 Black,11/11/2026,23,Parado em Tentativa de Conexao,Edvaldo Jerónimo,Londrina stores,edvaldogeronimo899@gmail.com,(24) 92113-8510,36622
-17,Mais de 4 milhões,125 Black,05/11/2026,29,Parado em Tentativa de Conexao,Emmanuel Hermenegildo,Master Energy,emmanuel@masterenergy.com.br,(19) 99411-0939,35975
-18,De 1 à 4 milhões,105 Legado,22/11/2026,12,Parado em Tentativa de Conexao,Willian Gulity Macedo Santos,WRN INSTALACOES ELETRICAS E HIDRAULICA,gulity.wrninstalacoes@outlook.com,5511977109347,37991
-19,De 1 à 4 milhões,125 Black,18/11/2026,16,Parado em Tentativa de Conexao,Jean Carlos Saccon,Aral,jean@aralcabinas.com.br,(54) 99183-4793,37608
-20,De 1 à 4 milhões,105 Legado,16/11/2026,18,Parado em Tentativa de Conexao,Débora Queiroz,24 horas promotora,debora24bia@gmail.com,5511949708316,37366
-21,De 1 à 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Maria Farias,Center frios,cicerafarias@centerfrios.com,5582988453912,36873
-22,De 1 à 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Liliane Durães Rabelo Costa,Renova Medição Ltda,lilianerabelo.costa@gmail.com,5538998779735,36952
-23,De 1 à 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Marcio Henrique  Origa,Excelse soluções de engenharia,marciooriga@hotmail.com,5571988978222,36968
-24,De 1 à 4 milhões,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Fábio Passos,INGAMED,fabiohpassosr@gmail.com,5544991140991,37036
-25,De 1 à 4 milhões,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Claudemir fernandes,Capotas parana,capotasparanacf@gmail.com,5543991081718,36761
-26,De 1 à 4 milhões,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Victor Hugo,Casafrutas,contatovictor.98@gmail.com,5521976873325,36763
-27,De 1 à 4 milhões,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Washington Ferreira,Green4T,washingtongsf@hotmail.com,5531994302636,36830
-28,De 1 à 4 milhões,125 Black,11/11/2026,23,Parado em Tentativa de Conexao,Iasmin Crepaldi,Tr Crepaldi,iasmincrepaldi98@gmail.com,(48) 99676-0618,36656
-29,De 1 à 4 milhões,125 Black,08/11/2026,26,Parado em Tentativa de Conexao,Anderson gomes,Arg consultoria hospitalar,anderson.br7@hotmail.com,(21) 98610-6737,36200
-30,De 401 mil à 1 milhão,105 Legado,26/11/2026,8,"Parado em Oportunidade, sem tentativa",Paulo Jose Cafuma,Olhos de Linces,paulopunity@gmail.com,5555923669177,38354
-31,De 401 mil à 1 milhão,125 Black,21/11/2026,13,Parado em Tentativa de Conexao,Luiz Cover,Frigorífico Cover,luizangelocover@gmail.com,(54) 99696-8547,37871
-32,De 401 mil à 1 milhão,105 Legado,19/11/2026,15,Parado em Tentativa de Conexao,Weslley Henrique Rodrigues santos,Atacarejo valente Motopeças,motopecasvalente@gmail.com,5531971632204,37732
-33,De 401 mil à 1 milhão,125 Black,17/11/2026,17,Parado em Tentativa de Conexao,Raffael Pessoa,Azular,raffaelandradepessoa@gmail.com,(55) 85999-3728,37516
-34,De 401 mil à 1 milhão,105 Legado,16/11/2026,18,Parado em Tentativa de Conexao,Lucas Gravatá,Lagoa Santa Top Imoveis,lucasgravata@gmail.com,5531991354818,37384
-35,De 401 mil à 1 milhão,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Silvio Tereza,Ampla,silviotereza00@gmail.com,5511955551010,36853
-36,De 401 mil à 1 milhão,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Walisson Fagner Farias da Silva,ROPE TEC,walissonirata@gmail.com,5583998383240,36860
-37,De 401 mil à 1 milhão,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Marc Wendel klaus,Geralfix,marcwklaus@gmail.com,5541995802240,36884
-38,De 401 mil à 1 milhão,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Daiane Assis,Elyon,daiane_caroline10@hotmail.com,5511947801350,36889
-39,De 401 mil à 1 milhão,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Clara Chung,Valor Trade ltda,clarachung23@gmail.com,5511973083186,36918
-40,De 401 mil à 1 milhão,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Juliano Bigonjar,Geracao Net,julianobigonjar@gmail.com,5519989944971,37006
-41,De 401 mil à 1 milhão,125 Black,13/11/2026,21,Parado em Tentativa de Conexao,Claudio Soares,Quality,claudio42soares@gmail.com,(17) 98115-8794,36944
-42,De 401 mil à 1 milhão,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Luciano Carneiro,Fazenda Malu,reis.carneiro@icloud.com,5594981115000,36777
-43,De 401 mil à 1 milhão,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Fabiano De Paulo Mattos,Cook express,fabiano.bhz@hotmail.com,5531973030949,36803
-44,De 401 mil à 1 milhão,125 Black,09/11/2026,25,Parado em Tentativa de Conexao,Gustavo Fichter,Tribunal de Justiça Arbitral e Mediação de Santa Catarina,gustavo.tjaem@gmail.com,(48) 99600-3777,36352
-45,De 101 mil à 400 mil,125 Black,23/11/2026,11,Parado em Tentativa de Conexao,Fernando Luis Hirai,Vision Design Optica,fernando@opticavision.com.br,(11) 99614-5368,38025
-46,De 101 mil à 400 mil,105 Legado,21/11/2026,13,Parado em Tentativa de Conexao,Walison Veloso,PI3,walisonveloso0105@gmail.com,5567992305829,37864
-47,De 101 mil à 400 mil,105 Legado,19/11/2026,15,Parado em Tentativa de Conexao,Roberto da Silva Muniz,The Good Life Rio,roberttomuniz@yahoo.com.br,5521972469779,37726
-48,De 101 mil à 400 mil,125 Black,19/11/2026,15,Parado em Tentativa de Conexao,Davi muniz,Mestre Producoes,ds14.davi@gmail.com,(71) 99662-1836,37713
-49,De 101 mil à 400 mil,105 Legado,17/11/2026,17,Parado em Tentativa de Conexao,Marcio Romeiro,Safebras,marcio.romeiro29@gmail.com,5512992068312,37492
-50,De 101 mil à 400 mil,105 Legado,17/11/2026,17,Parado em Tentativa de Conexao,Filipe Gouvêa Netto,Rações São Tomé,filipegouvea23@gmail.com,5532998516631,37527
-51,De 101 mil à 400 mil,105 Legado,16/11/2026,18,Parado em Tentativa de Conexao,Roger Ramos,Panobianco Academia,ramos.roger@hotmail.com,5519999071085,37375
-52,De 101 mil à 400 mil,105 Legado,15/11/2026,19,Parado em Tentativa de Conexao,Fernando Camilo,FC DETAIL,fernandocamilo_filmes@outlook.com,5516996192201,37296
-53,De 101 mil à 400 mil,125 Black,15/11/2026,19,Parado em Tentativa de Conexao,Elisabete,Estofatto casa,estofaria_@hotmail.com,(67) 99906-4487,37283
-54,De 101 mil à 400 mil,105 Legado,14/11/2026,20,Parado em Tentativa de Conexao,Luciana Tossini,Iniciativa Aplicativos,lutossini@gmail.com,5519983680005,37070
-55,De 101 mil à 400 mil,125 Black,14/11/2026,20,Parado em Tentativa de Conexao,Marlos valença,Escala Marmores,marlos.valenca@gmail.com,(81) 99147-0314,37088
-56,De 101 mil à 400 mil,125 Black,14/11/2026,20,Parado em Tentativa de Conexao,Luciene Souza Miranda,Dr.acai,coracao26miranda@gmail.com,(19) 99472-5095,37119
-57,De 101 mil à 400 mil,125 Black,14/11/2026,20,Parado em Tentativa de Conexao,Autotec centro automotivo,Autotec centro Automotivo,juvenildobusin@yahoo.com.br,(54) 99174-8724,37180
-58,De 101 mil à 400 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,John clecio de lima abreu,Diocesnao bistro,johnclecioo@gmail.com,5588992753258,36840
-59,De 101 mil à 400 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Jefferson Coelho da silva,Fortbras,jeffersoncs18xz@gmail.com,5596991614377,36862
-60,De 101 mil à 400 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Everaldo Vitor de Lima,Seglar imoveis,everaldovitor@hotmail.com,5544998209392,36864
-61,De 101 mil à 400 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Mariana Oliveira,Casa da agropecuária,mary.oliv1911@gmail.com,5586999810791,36929
-62,De 101 mil à 400 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Matheus Vinicius Rodrigues nunes,MCD,matheusvnunes@gmail.com,5561984475029,37045
-63,De 101 mil à 400 mil,125 Black,13/11/2026,21,Parado em Tentativa de Conexao,Max Costa,Consima,maxeac@hotmail.com,(12) 98826-2584,17302
-64,De 101 mil à 400 mil,125 Black,13/11/2026,21,"Parado em Oportunidade, sem tentativa",Thiago Gutemberg Ribeiro,Alpha vip transfer,thiagoibz@hotmail.com,(00) 34644-0336,36938
-65,De 101 mil à 400 mil,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Deifson Nunes de souza,Casa da hr,deifsonpensepositivo@gmail.com,5511947655309,36753
-66,De 101 mil à 400 mil,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Jeferson sangalli,Olompus group,olimpuscco@gmail.com,5549998316666,36795
-67,De 101 mil à 400 mil,125 Black,09/11/2026,25,Parado em Tentativa de Conexao,Lucas De Boni,Lm produtos,lucas@lmprodutos.com,(54) 99712-7461,36365
-68,De 101 mil à 400 mil,125 Black,08/11/2026,26,Parado em Tentativa de Conexao,Petherson Murillo Guimarães Oliveira,Farmapopular,farmaceuticoempreendedorbrasil@gmail.com,(62) 98229-0714,36267
-69,De 101 mil à 400 mil,125 Black,07/11/2026,27,Parado em Tentativa de Conexao,Mirelle,Primare bebidas e eventos,primarebebidaseeventos02@gmail.com,(64) 99647-7251,36137
-70,De 101 mil à 400 mil,125 Black,06/11/2026,28,Parado em Tentativa de Conexao,Camila Kol,Rede master farma,camila_kolzinha@hotmail.com,(67) 99655-4546,30160
-71,De 101 mil à 400 mil,125 Black,05/11/2026,29,Parado em Tentativa de Conexao,Karina B. Domingues,F7 Reparos Automotivo,f7reparacao@outlook.com,(11) 99254-7513,35972
-72,De 71 mil à 100 mil,125 Black,30/11/2026,4,Parado em Tentativa de Conexao,Lara Queiroz,On Chain consultoria estratégica em meios de pagamento LTDA,lara.queiroz@onchainsolutions.com,(31) 97510-0442,38205
-73,De 71 mil à 100 mil,105 Legado,27/11/2026,7,Parado em Tentativa de Conexao,Vitor Alencar de medeiros,Housi media,vitoralenc@gmail.com,552106655141,38392
-74,De 71 mil à 100 mil,105 Legado,24/11/2026,10,Parado em Tentativa de Conexao,Hanna Cristina Terencio Fernandes,Santo Mimo By Hanna,hanna.fernandeste@gmail.com,5511992291835,38131
-75,De 71 mil à 100 mil,125 Black,24/11/2026,10,Parado em Tentativa de Conexao,Thyago Andrade,Keey,thymano@hotmail.com,(34) 99625-7724,38114
-76,De 71 mil à 100 mil,105 Legado,23/11/2026,11,Parado em Tentativa de Conexao,Lu Nogueira,Pedra Mística,luthnogueira@gmail.com,5535988148391,38052
-77,De 71 mil à 100 mil,125 Black,19/11/2026,15,Parado em Tentativa de Conexao,Jelson Vanderley Bernardo De Oliveira,Estação De Serviço Internacional,bernardoluanda71@gmail.com,(35) 96670-1213,37718
-78,De 71 mil à 100 mil,105 Legado,17/11/2026,17,Parado em Tentativa de Conexao,Erik P Machado,Faculdade Irece,erik.machado@faifaculdade.com.br,5574999915735,37473
-79,De 71 mil à 100 mil,105 Legado,14/11/2026,20,Parado em Tentativa de Conexao,Ricardo Hornung,Medfarma,ricardohornung45@gmail.com,5542999276298,37143
-80,De 71 mil à 100 mil,105 Legado,14/11/2026,20,Parado em Tentativa de Conexao,Rogeria Mascarenhas,Mascarenhas Sanches Advogados,rogeriacmb@hotmail.com,5516982282378,37210
-81,De 71 mil à 100 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,Everaldo Lacerda,Academia Estação Training,everaldolacerda1977@gmail.com,5537998191751,36907
-82,De 71 mil à 100 mil,125 Black,13/11/2026,21,Parado em Tentativa de Conexao,Eliane Marques,Dale Mate,elianemarques784@gmail.com,(55) 98454-5748,36886
-83,De 71 mil à 100 mil,105 Legado,12/11/2026,22,Parado em Tentativa de Conexao,Pablo Santos de Oliveira,Instituto Dr Pablo Santos,psoliveiraodonto@yahoo.com.br,5528999826760,36824
-84,De 71 mil à 100 mil,125 Black,11/11/2026,23,Parado em Tentativa de Conexao,Bruno Vaz Tostes,Casa Eko LTDA,brunovaztostes@icloud.com,(55) 66999-1020,36609
-85,De 71 mil à 100 mil,125 Black,05/11/2026,29,Parado em Tentativa de Conexao,Erik Prigol,Panificadora Schafer ltda,erickprigol@gmail.com,(54) 99922-4028,35931
-86,De 71 mil à 100 mil,125 Black,05/11/2026,29,Sem negocio no funil Legado,Wesllen Souza Gonçalves,Impacto auto center,wesllensouzagoncalves@gmail.com,(24) 97401-0516,
-87,De 51 mil à 70 mil,105 Legado,21/11/2026,13,Parado em Tentativa de Conexao,Adriano Denisson Da Silva Cavalcante,A D Da S cavalcante,cavacante202022@gmail.com,5593991669334,37907
-88,De 51 mil à 70 mil,105 Legado,19/11/2026,15,Parado em Tentativa de Conexao,Neila Isac Samuel,"Centro De Formação Cozinha E Arte NF, Lda",neilasamuel12@gmail.com,55 (25) 88649-4354,37702
-89,De 51 mil à 70 mil,125 Black,17/11/2026,17,Parado em Tentativa de Conexao,Mariá Pinheiro,Liberte s.e.,contato@libertesolucoes.com,(31) 99747-8909,37532
-90,De 51 mil à 70 mil,125 Black,15/11/2026,19,Parado em Tentativa de Conexao,Julia Baesse Oliveira,Hanami,juliabaesse@gmail.com,(31) 99388-5686,37344
-91,De 51 mil à 70 mil,105 Legado,13/11/2026,21,Parado em Tentativa de Conexao,EDUARDO PORTO CARVALHO,Eduardo Porto Carvalho Advocacia,adveduardop.carvalho@gmail.com,5598984254499,36965
-92,De 51 mil à 70 mil,125 Black,13/11/2026,21,Parado em Tentativa de Conexao,Lilian Cunha Peixoto,Academia,lilianncunhapeixoto@gmail.com,(21) 97153-4467,36832
-93,De 51 mil à 70 mil,125 Black,10/11/2026,24,Parado em Tentativa de Conexao,Elson Fernandes,Yango Angola,manuelfernandesel09@gmail.com,(24) 95655-5113,36509
-94,De 51 mil à 70 mil,125 Black,07/11/2026,27,Parado em Tentativa de Conexao,Francisco Brito dos santos,Barba Forte,franbrito.2752@gmail.com,(19) 97404-7078,36217
-95,De 51 mil à 70 mil,125 Black,06/11/2026,28,"Parado em Oportunidade, sem tentativa",Lívia Maria S Goncalves,Missão e Destino,missao.destino@gmail.com,(47) 98474-8027,36035
-96,De 51 mil à 70 mil,125 Black,06/11/2026,28,Parado em Tentativa de Conexao,Jose de Arimathea José de Arimathea,A Soberana,javarjao@hotmail.com,(66) 99281-1000,36055
-97,De 51 mil à 70 mil,125 Black,05/11/2026,29,Parado em Tentativa de Conexao,Eliane Daros Heck,Ponto certo ferragens,edheck12@gmail.com,(54) 99994-5309,35935
+﻿Prioridade,Faixa de faturamento,Origem,Data do negocio,Dias parado,Situacao no CRM,Negocio,E-mail,Telefone,Negocio ID
+1,Mais de 4 milhões,Organico,04/12/2026,0,Parado em Tentativa de Conexao,Wendys,dadinha.cabral@yahoo.com,554136870567,39042
+2,Mais de 4 milhões,Organico,26/11/2026,8,"Parado em Oportunidade, sem tentativa",Testeone,testeone@gmail.com,5511932659878,38302
+3,Mais de 4 milhões,Organico,14/11/2026,20,Parado em Tentativa de Conexao,Basso Logistica,felipebasso702@gmail.com,5566992213716,37050
+4,Mais de 4 milhões,Organico,14/11/2026,20,"Parado em Oportunidade, sem tentativa",Teste,teste@teste.com,5518975434242,37191
+5,Mais de 4 milhões,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Heineken,raericagomes001@gmail.com,5599999034949,36994
+6,Mais de 4 milhões,Organico,11/11/2026,23,Parado em Tentativa de Conexao,Londrina stores,edvaldogeronimo899@gmail.com,5524921138510,36622
+7,Mais de 4 milhões,Organico,05/11/2026,29,Parado em Tentativa de Conexao,Brasisal Alimentos Ltda,mabelbf@hotmail.com,5527999714449,35893
+8,Mais de 4 milhões,Organico,03/11/2026,31,Parado em Tentativa de Conexao,Nexus business,abdulcarimo216@gmail.com,5518708323004,35698
+9,Mais de 4 milhões,Organico,29/10/2026,36,Parado em Tentativa de Conexao,Odontocompany,presidencia@odontocompany.com.br,5517991760010,35237
+10,Mais de 4 milhões,Organico,25/10/2026,40,"Parado em Oportunidade, sem tentativa",EDJUR - Centro Académico,eedijur@gmail.com,5534947203493,34819
+11,Mais de 4 milhões,Organico,16/10/2026,49,Parado em Tentativa de Conexao,Mamede,founder@bridgeconomy.com,5541997786914,34135
+12,Mais de 4 milhões,Organico,03/10/2026,62,Parado em Tentativa de Conexao,Inpasa,marcussantiagocamandaroba@gmail.com,5577999066143,33662
+13,Mais de 4 milhões,Organico,28/09/2026,67,Parado em Tentativa de Conexao,Frísia,fernandoa@castrolanda.coop.br,5542999800332,33531
+14,Mais de 4 milhões,Organico,18/09/2026,77,Parado em Tentativa de Conexao,KRLÃORPT.,2203krlao@gmail.com,5573998570227,31801
+15,De 1 à 4 milhões,Organico,03/12/2026,1,Parado em Tentativa de Conexao,Atlantic Capital,taborda@atlanticbank.com.br,5521982644222,39012
+16,De 1 à 4 milhões,Organico,26/11/2026,8,Parado em Tentativa de Conexao,Rafitec Propex,gmc772576@gmail.com,5511971724758,38301
+17,De 1 à 4 milhões,Organico,18/11/2026,16,Parado em Tentativa de Conexao,Aral,jean@aralcabinas.com.br,5554991834793,37608
+18,De 1 à 4 milhões,Organico,14/11/2026,20,Parado em Tentativa de Conexao,Tork,lira2001@uol.com.br,5519991164526,37166
+19,De 1 à 4 milhões,Organico,06/11/2026,28,Parado em Tentativa de Conexao,Casinhas Joao e Maria,jeanjr@casinhasjoaoemaria.com,5547997340022,35982
+20,De 1 à 4 milhões,Organico,24/10/2026,41,Parado em Tentativa de Conexao,Plantec polimeros,suely@plantecembalagem.com.br,5511974956767,34780
+21,De 1 à 4 milhões,Organico,23/10/2026,42,Parado em Tentativa de Conexao,Casa do cigano,cigano@casadocigano.com.br,5511951219031,34683
+22,De 1 à 4 milhões,Organico,22/10/2026,43,Parado em Tentativa de Conexao,"Bolar, Lda",jcarlos.linceastuto@gmail.com,+351916633606,34537
+23,De 1 à 4 milhões,Organico,21/10/2026,44,Parado em Tentativa de Conexao,Achadinhos,palomasrodrigues1998@gmail.com,5547988809279,34435
+24,De 1 à 4 milhões,Organico,17/10/2026,48,Parado em Tentativa de Conexao,Rosa,empresa@gmail.com,5511982742427,34154
+25,De 1 à 4 milhões,Organico,16/10/2026,49,Parado em Tentativa de Conexao,Wig baterias,robertbrsilvarosa@gmail.com,5541992186121,34143
+26,De 1 à 4 milhões,Organico,22/09/2026,73,"Parado em Oportunidade, sem tentativa",Ep eletrica,santsfranciney16@gmail.com,5579996754042,31964
+27,De 1 à 4 milhões,Organico,11/09/2026,84,Parado em Tentativa de Conexao,holiwod,jorge.hauptman1515@icloud.com,553757463421,28886
+28,De 401 mil à 1 milhão,Organico,03/12/2026,1,Parado em Tentativa de Conexao,Kibelanche,vitordahab@gmail.com,5516996240894,38985
+29,De 401 mil à 1 milhão,Organico,26/11/2026,8,"Parado em Oportunidade, sem tentativa",Olhos de Linces,paulopunity@gmail.com,5555923669177,38354
+30,De 401 mil à 1 milhão,Organico,25/11/2026,9,Parado em Tentativa de Conexao,VM gerenciamento,vinicius.pereira.manzini@gmail.com,5518981219436,38276
+31,De 401 mil à 1 milhão,Organico,14/11/2026,20,Parado em Tentativa de Conexao,Reciclagem caldense,bethizinha1306@gmail.com,5535997643229,37168
+32,De 401 mil à 1 milhão,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Não vou falar,saimonsiqueira2018@gmail.com,5588996715041,36791
+33,De 401 mil à 1 milhão,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Elyon,daiane_caroline10@hotmail.com,5511947801350,36889
+34,De 401 mil à 1 milhão,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Zat atacadista,gracielerosa2@gmail.com,5549999589238,36950
+35,De 401 mil à 1 milhão,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Geracao Net,julianobigonjar@gmail.com,5519989944971,37006
+36,De 401 mil à 1 milhão,Organico,07/11/2026,27,Parado em Tentativa de Conexao,Papagaio-Loiro,papagaioloirolda@gmail.com,+351912214423,36099
+37,De 401 mil à 1 milhão,Organico,07/11/2026,27,Parado em Tentativa de Conexao,Lenauto,sneilmatisse@hotmail.com,351917557557,36129
+38,De 401 mil à 1 milhão,Organico,27/10/2026,38,Parado em Tentativa de Conexao,Thiago Castro da Silva - LISTA ELEMENTS,adv.thiagocastro@gmail.com,5561982109493,35012
+39,De 401 mil à 1 milhão,Organico,26/10/2026,39,Parado em Tentativa de Conexao,Contudo materiais de construção,marcia@primacon.com.br,5566999406870,34933
+40,De 401 mil à 1 milhão,Organico,21/10/2026,44,Parado em Tentativa de Conexao,Medseven saude,alexandra.andrettacomegno@gmail.com,5511965991757,34488
+41,De 401 mil à 1 milhão,Organico,16/10/2026,49,Parado em Tentativa de Conexao,Inês Helena Ferreira Pessoa Gugel,inesgugel@gmail.com,5581992676612,34120
+42,De 401 mil à 1 milhão,Organico,08/10/2026,57,Parado em Tentativa de Conexao,Paulo Ricardo,paulinhopalazzi@hotmail.com,5562981600353,33907
+43,De 101 mil à 400 mil,Organico,04/12/2026,0,Parado em Tentativa de Conexao,Santé Pub,davidcgoncalvesbb@gmail.com,5532999632635,39041
+44,De 101 mil à 400 mil,Organico,03/12/2026,1,Parado em Tentativa de Conexao,Digimetal,jlrodrigues.sousa@gmail.com,5511991418483,39011
+45,De 101 mil à 400 mil,Organico,29/11/2026,5,Parado em Tentativa de Conexao,Ad Ambientes Decorações e Serviços  LTDA,nelia700526@gmail.com,5594991586585,38595
+46,De 101 mil à 400 mil,Organico,24/11/2026,10,Parado em Tentativa de Conexao,Spazzio Beauty,jjordanaguimaraes@gmail.com,5562992322547,38097
+47,De 101 mil à 400 mil,Organico,20/11/2026,14,Parado em Tentativa de Conexao,Cristamar,vinicius@cristamar.com.br,5511984564443,37779
+48,De 101 mil à 400 mil,Organico,16/11/2026,18,Parado em Tentativa de Conexao,Ikemacell celulares,ikema_cell2@hotmail.com,5519982570161,37392
+49,De 101 mil à 400 mil,Organico,14/11/2026,20,Parado em Tentativa de Conexao,Instituto Isaias Soares,isasope@gmail.com,5541996121999,37035
+50,De 101 mil à 400 mil,Organico,14/11/2026,20,Parado em Tentativa de Conexao,Autotec centro Automotivo,juvenildobusin@yahoo.com.br,5554991748724,37180
+51,De 101 mil à 400 mil,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Olompus group,olimpuscco@gmail.com,5549998316666,36795
+52,De 101 mil à 400 mil,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Fortbras,jeffersoncs18xz@gmail.com,5596991614377,36862
+53,De 101 mil à 400 mil,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Casa da agropecuária,mary.oliv1911@gmail.com,5586999810791,36929
+54,De 101 mil à 400 mil,Organico,08/11/2026,26,"Parado em Oportunidade, sem tentativa",Lm produtos,lucas@lmprodutos.com.br,5554994127461,36262
+55,De 101 mil à 400 mil,Organico,07/11/2026,27,Parado em Tentativa de Conexao,Recobrança,recobranca@recobranca.com.br,5547984377717,36215
+56,De 101 mil à 400 mil,Organico,04/11/2026,30,"Parado em Oportunidade, sem tentativa",vendedores.com,coracaovalente123@gmail.com,5575945854754,35859
+57,De 101 mil à 400 mil,Organico,04/11/2026,30,Parado em Tentativa de Conexao,MOSQUA,margaspinho@gmail.com,351916067895,35871
+58,De 101 mil à 400 mil,Organico,03/11/2026,31,Parado em Tentativa de Conexao,Nikolas Ribeiro Dias,nikolas@thaisdiashomedecor.com.br,5547984058069,35650
+59,De 101 mil à 400 mil,Organico,03/11/2026,31,Parado em Tentativa de Conexao,candido max lan,candidomkh@gmail.com,5562998161816,35654
+60,De 101 mil à 400 mil,Organico,03/11/2026,31,"Parado em Oportunidade, sem tentativa",Empresa de Teste,teste.previa@exemplo.com,5548991234567,35680
+61,De 101 mil à 400 mil,Organico,02/11/2026,32,Parado em Tentativa de Conexao,VeM Bar e Restaurante,misturafina176@gmail.com,5531994562088,35571
+62,De 101 mil à 400 mil,Organico,31/10/2026,34,Parado em Tentativa de Conexao,Tdx,tonydiniz@yahoo.com,5533999119911,35356
+63,De 101 mil à 400 mil,Organico,30/10/2026,35,Parado em Tentativa de Conexao,Bicicletaria Leblon,faleiro.gustavo@hotmail.com,5521964125700,35314
+64,De 101 mil à 400 mil,Organico,29/10/2026,36,Parado em Tentativa de Conexao,Rg premildados,othaviomiguel3@gmail.com,5527996562030,35185
+65,De 101 mil à 400 mil,Organico,26/10/2026,39,Parado em Tentativa de Conexao,SM SEGUROS,tatianabrito.s@hotmail.com,5521964319550,34974
+66,De 101 mil à 400 mil,Organico,25/10/2026,40,Parado em Tentativa de Conexao,Sense cuidados,tauan.pontes@gmail.com,5561995342255,34847
+67,De 101 mil à 400 mil,Organico,25/10/2026,40,Parado em Tentativa de Conexao,LUXARIA TECH SHOP,nelsonfole@gmail.com,5534843750153,34886
+68,De 101 mil à 400 mil,Organico,23/10/2026,42,Parado em Tentativa de Conexao,Caldeiras Santesso,santessodaniel@gmail.com,5562992082442,34696
+69,De 101 mil à 400 mil,Organico,23/10/2026,42,Parado em Tentativa de Conexao,Nickgurr,altnickx13@gmail.com,5511912345678,34709
+70,De 101 mil à 400 mil,Organico,23/10/2026,42,Parado em Tentativa de Conexao,Teresina Camarão,teresinacamarao@gmail.com,5586999035859,34726
+71,De 101 mil à 400 mil,Organico,22/10/2026,43,"Parado em Oportunidade, sem tentativa",Super cordas,wisdompaulo@yahoo.com,5551966332255,34554
+72,De 101 mil à 400 mil,Organico,20/10/2026,45,Parado em Tentativa de Conexao,Polopecas,alessandra.rosafr@gmail.com,5564999461313,34365
+73,De 101 mil à 400 mil,Organico,18/10/2026,47,Parado em Tentativa de Conexao,Hospital Sagrada Família - GERENTE,vanusaeidt@gmail.com,5549999943182,34233
+74,De 101 mil à 400 mil,Organico,17/10/2026,48,Parado em Tentativa de Conexao,Santana credito ltda,m.cristinasantana@hotmail.com,5519996906836,34185
+75,De 101 mil à 400 mil,Organico,08/10/2026,57,Parado em Tentativa de Conexao,Valdenilson Pereira Meireles,contatomeireles@gmail.com,5543999570353,33903
+76,De 101 mil à 400 mil,Organico,06/10/2026,59,Parado em Tentativa de Conexao,Decoreiro,upartbrasil@gmail.com,5551981610389,33754
+77,De 101 mil à 400 mil,Organico,01/10/2026,64,Parado em Tentativa de Conexao,Eletroclim,nandaefamiliamada791@gmail.com,5591984312642,33611
+78,De 101 mil à 400 mil,Organico,28/09/2026,67,Parado em Tentativa de Conexao,Sw logística,andre.orlandoadm@gmail.com,5531995780275,33500
+79,De 101 mil à 400 mil,Organico,28/09/2026,67,Parado em Tentativa de Conexao,Ideal Comércio de Alimentos Ltda,zenylson@gmail.com,5575983232836,33507
+80,De 101 mil à 400 mil,Organico,28/09/2026,67,Parado em Tentativa de Conexao,Auto Peças Reis,projetos.roig@gmail.com,5561995076560,33524
+81,De 101 mil à 400 mil,Organico,25/09/2026,70,Parado em Tentativa de Conexao,Araucaria Marmoraria,mariela.alberti@marmorariaaraucaria.com.br,5545988055152,33415
+82,De 101 mil à 400 mil,Organico,24/09/2026,71,Parado em Tentativa de Conexao,Pet magazine,josesilvan77@gmail.com,5511987686291,32029
+83,De 101 mil à 400 mil,Organico,21/09/2026,74,Parado em Tentativa de Conexao,Seu Coxinha,janetenorio78@gmail.com,5511972149766,31900
+84,De 101 mil à 400 mil,Organico,20/09/2026,75,Parado em Tentativa de Conexao,Vida Pmo,carlos@vidapmo.com.br,5515997711204,31854
+85,De 101 mil à 400 mil,Organico,20/09/2026,75,Parado em Tentativa de Conexao,Oliver,marcelo.oliver7447@gmail.com,5561991962725,31868
+86,De 101 mil à 400 mil,Organico,20/09/2026,75,Parado em Tentativa de Conexao,Reino Animal,joaopaulo_alvesagro@icloud.com,5564992667508,31874
+87,De 101 mil à 400 mil,Organico,18/09/2026,77,Parado em Tentativa de Conexao,Terramerica padaria,van.lisboa@hotmail.com,5519983147286,31758
+88,De 101 mil à 400 mil,Organico,18/09/2026,77,Parado em Tentativa de Conexao,Ja deu certo,compras@marjoonline.com.br,5521979364668,31778
+89,De 101 mil à 400 mil,Organico,15/09/2026,80,Parado em Tentativa de Conexao,Denis Ferreira,denis@kenosisconsultoria.com.br,5511947880504,29201
+90,De 101 mil à 400 mil,Organico,12/09/2026,83,Parado em Tentativa de Conexao,Andréa Fróes,controladoria@focoelevadores.com.br,551299174813,28934
+91,De 101 mil à 400 mil,Organico,06/09/2026,89,Parado em Tentativa de Conexao,Lunil planejados,angelycadantas@icloud.com,5564981332081,28671
+92,De 101 mil à 400 mil,Organico,05/09/2026,90,Parado em Tentativa de Conexao,Cocorico,joaokana59@gmail.com,5563992080958,28652
+93,De 71 mil à 100 mil,Organico,03/12/2026,1,Parado em Tentativa de Conexao,Casavitor,marinamalheiros21@gmail.com,5561984353512,39024
+94,De 71 mil à 100 mil,Organico,24/11/2026,10,Parado em Tentativa de Conexao,AiCuiaCassanga-Comercio e Prestacao de Servico,fredycassanga@hotmail.com,5524928281402,38126
+95,De 71 mil à 100 mil,Organico,24/11/2026,10,Parado em Tentativa de Conexao,Pao do Vovo,thatiellepamplona@gmail.com,5534991352901,38145
+96,De 71 mil à 100 mil,Organico,23/11/2026,11,Parado em Tentativa de Conexao,Pedra Mística,luthnogueira@gmail.com,5535988148391,38052
+97,De 71 mil à 100 mil,Organico,18/11/2026,16,"Parado em Oportunidade, sem tentativa",Geleias brasil,agna.brasil@hotmail.com,558699446728,37635
+98,De 71 mil à 100 mil,Organico,17/11/2026,17,Parado em Tentativa de Conexao,Faculdade Irece,erik.machado@faifaculdade.com.br,5574999915735,37473
+99,De 71 mil à 100 mil,Organico,16/11/2026,18,Parado em Tentativa de Conexao,Harmony Stones,donziliacarvalho@hotmail.com,35100352691589563,37426
+100,De 71 mil à 100 mil,Organico,15/11/2026,19,Parado em Tentativa de Conexao,Mascarenhas Sanches Advogados,rogeriacmb@hotmail.com,5516982282378,37210
+101,De 71 mil à 100 mil,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Dale Mate,elianemarques784@gmail.com,5555984545748,36886
+102,De 71 mil à 100 mil,Organico,12/11/2026,22,"Parado em Oportunidade, sem tentativa",NÃO PASSA DE UM MERO TESTE,testadores097766@gmail.com,5541991457785,36746
+103,De 71 mil à 100 mil,Organico,08/11/2026,26,Parado em Tentativa de Conexao,Clinica Sons da Fala,joanaacvasco@gmail.com,351917674242,36243
+104,De 71 mil à 100 mil,Organico,03/11/2026,31,Parado em Tentativa de Conexao,CDV ECO CAR PARTS,982832717a@gmail.com,5551981546437,35695
+105,De 71 mil à 100 mil,Organico,01/11/2026,33,Parado em Tentativa de Conexao,Paulo Romero SM-A155M,henriquedealemeidaromeropaulo@gmail.com.br,5551992861717,35480
+106,De 71 mil à 100 mil,Organico,31/10/2026,34,Parado em Tentativa de Conexao,Parque Denardi,gosteidoparque@hotmail.comg,5554999661500,35404
+107,De 71 mil à 100 mil,Organico,30/10/2026,35,Parado em Tentativa de Conexao,Rose pastéis,marianne.sborchia@hotmail.com,5543999147321,35335
+108,De 71 mil à 100 mil,Organico,28/10/2026,37,"Parado em Oportunidade, sem tentativa","GCeMm-Multicervice,LDA",gabrieltavares102938@gmail.com,351923240624,35141
+109,De 71 mil à 100 mil,Organico,23/10/2026,42,Parado em Tentativa de Conexao,Flor de Liz Zen,lizijob@hotmail.com,5551999986763,34654
+110,De 71 mil à 100 mil,Organico,23/10/2026,42,Parado em Tentativa de Conexao,Off Duty Paving Solutions,offdutypavingsolutions@gmail.com,5515616741731,34664
+111,De 71 mil à 100 mil,Organico,22/10/2026,43,Parado em Tentativa de Conexao,RD imports,kennederhander@gmail.com,5531982196633,34575
+112,De 71 mil à 100 mil,Organico,22/10/2026,43,"Parado em Oportunidade, sem tentativa",hgftdt,pela98@gmail.com],5538999787542,34601
+113,De 71 mil à 100 mil,Organico,22/10/2026,43,Parado em Tentativa de Conexao,Oficina Wesley Car,wesleycar1@hotmail.com,5511981990133,34636
+114,De 71 mil à 100 mil,Organico,21/10/2026,44,Parado em Tentativa de Conexao,Contatop  Contabilidade,william.barbosa@contatopcontabilidade.com.br,5511999959911,34458
+115,De 71 mil à 100 mil,Organico,21/10/2026,44,Parado em Tentativa de Conexao,Ortobom,renataortobom@gmail.com,5521991244492,34480
+116,De 71 mil à 100 mil,Organico,04/10/2026,61,Parado em Tentativa de Conexao,Molo Marketing Multicanal,valmir@molo.com.br,5581996262488,33716
+117,De 71 mil à 100 mil,Organico,02/10/2026,63,Parado em Tentativa de Conexao,Mi vidros e esquadrias,pagempresa3524@gmail.com,5567996399116,33628
+118,De 71 mil à 100 mil,Organico,25/09/2026,70,Parado em Tentativa de Conexao,Orizhon Medicina e Diagnostico por Imagem,carlos_ferreira@outlook.com,5531971111919,33414
+119,De 71 mil à 100 mil,Organico,24/09/2026,71,Parado em Tentativa de Conexao,Lacticínios luce,adelmolucas241085@gmail.com,5537998754707,32040
+120,De 71 mil à 100 mil,Organico,24/09/2026,71,Parado em Tentativa de Conexao,WE estofados,aninhalaktini@yahoo.com,5532998055491,33408
+121,De 71 mil à 100 mil,Organico,23/09/2026,72,Parado em Tentativa de Conexao,"NAN Digital, SARL",nhaganelio@gmail.com,5524957170812,32000
+122,De 71 mil à 100 mil,Organico,21/09/2026,74,Parado em Tentativa de Conexao,FB acessórios LTDA,fabricioferreira2695@icloud.com,5521981442113,31912
+123,De 71 mil à 100 mil,Organico,19/09/2026,76,Parado em Tentativa de Conexao,O.S net relecom,orlandosat2013@gmail.com,5588992580501,31836
+124,De 71 mil à 100 mil,Organico,18/09/2026,77,Parado em Tentativa de Conexao,Super Mario,glaucoianael@gmail.com,5596984198835,31747
+125,De 71 mil à 100 mil,Organico,18/09/2026,77,Parado em Tentativa de Conexao,Edson churrascaria,edsonedmilson2@gmail.com,5581992595225,31763
+126,De 71 mil à 100 mil,Organico,18/09/2026,77,Parado em Tentativa de Conexao,Monarkas,monarkas@yahoo.com.br,5521993313092,31793
+127,De 71 mil à 100 mil,Organico,18/09/2026,77,Parado em Tentativa de Conexao,Clean,Crystian989@gmail.com,5561996475386,31816
+128,De 71 mil à 100 mil,Organico,17/09/2026,78,Parado em Tentativa de Conexao,Falcao inteligência tributária,cristianodmsl@gmail.com,5538999709657,31743
+129,De 71 mil à 100 mil,Organico,16/09/2026,79,"Parado em Oportunidade, sem tentativa",DmarRto,rose@dmarelectronics.com,5515083716577,30153
+130,De 51 mil à 70 mil,Organico,03/12/2026,1,Parado em Tentativa de Conexao,estellantis car,maykpessoa94@gmail.com,5563991230092,39009
+131,De 51 mil à 70 mil,Organico,02/12/2026,2,Parado em Tentativa de Conexao,MTR service,costahenrik884@gmail.com,5565993468344,38953
+132,De 51 mil à 70 mil,Organico,27/11/2026,7,Parado em Tentativa de Conexao,Maya & Decor,edithgeo09@gmail.com,5521922241111,38423
+133,De 51 mil à 70 mil,Organico,27/11/2026,7,"Parado em Oportunidade, sem tentativa",Terapeuta Diana,terapeutadiana7@hotmail.com,5535191339178,38450
+134,De 51 mil à 70 mil,Organico,24/11/2026,10,Parado em Tentativa de Conexao,Fábio Braga,fabioluz_br@hotmail.com,5511984739077,38105
+135,De 51 mil à 70 mil,Organico,22/11/2026,12,"Parado em Oportunidade, sem tentativa",Ana,partilhamedida@gmail.com,5535193123456,37925
+136,De 51 mil à 70 mil,Organico,14/11/2026,20,Parado em Tentativa de Conexao,Igreja,alecoachlife@gmail.com,5511999682920,37139
+137,De 51 mil à 70 mil,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Bechtold tecnologia eletrica,flaviobechtold@gmail.com,5547991495228,36794
+138,De 51 mil à 70 mil,Organico,13/11/2026,21,Parado em Tentativa de Conexao,Elisha Cosmeticos,marcio.costa180488@gmail.com,5555619956878,36821
+139,De 51 mil à 70 mil,Organico,10/11/2026,24,Parado em Tentativa de Conexao,Yango Angola,manuelfernandesel09@gmail.com,5524956555113,36509
+140,De 51 mil à 70 mil,Organico,09/11/2026,25,Parado em Tentativa de Conexao,Wellington giacominni,comercial1@bwjtransportesexpress.com.br,5511947209174,36288
+141,De 51 mil à 70 mil,Organico,06/11/2026,28,"Parado em Oportunidade, sem tentativa",Missão e Destino,missao.destino@gmail.com,5547984748027,36035
+142,De 51 mil à 70 mil,Organico,06/11/2026,28,Parado em Tentativa de Conexao,A Soberana,javarjao@hotmail.com,5566992811000,36055
+143,De 51 mil à 70 mil,Organico,05/11/2026,29,Parado em Tentativa de Conexao,Ponto certo ferragens,edheck12@gmail.com,5554999945309,35935
+144,De 51 mil à 70 mil,Organico,03/11/2026,31,Parado em Tentativa de Conexao,Od,djjf@gmail.com,5546989565989,35600
+145,De 51 mil à 70 mil,Organico,02/11/2026,32,Parado em Tentativa de Conexao,Ariely Frizon Melo,arielyfrizonmelo@gmail.vom,5566996213640,35525
+146,De 51 mil à 70 mil,Organico,02/11/2026,32,Parado em Tentativa de Conexao,RESTAURANTE E LANCHONETE CALDO DO TIM,cristiane_fatima@hotmail.com,5531998012996,35544
+147,De 51 mil à 70 mil,Organico,02/11/2026,32,Parado em Tentativa de Conexao,Liliane Sobreira Advocacia e Consultoria Juridica,lilianesobreiraadvocacia@gmail.com,5511998542033,35567
+148,De 51 mil à 70 mil,Organico,30/10/2026,35,"Parado em Oportunidade, sem tentativa",Raphael Roque,raphaelroquep@gmail.com,5515615636449,35345
+149,De 51 mil à 70 mil,Organico,26/10/2026,39,Parado em Tentativa de Conexao,Casa de queijo São João,tamirysapm@gmail.com,5535999713423,34945
+150,De 51 mil à 70 mil,Organico,24/10/2026,41,Parado em Tentativa de Conexao,Jair borges martins martins,jgprodutosdelimpeza@live.com,5546991408478,34768
+151,De 51 mil à 70 mil,Organico,20/10/2026,45,Parado em Tentativa de Conexao,Hagalan Engenharia,Hagalanengenharia@gmail.com,5584999278231,34328
+152,De 51 mil à 70 mil,Organico,20/10/2026,45,Parado em Tentativa de Conexao,Luciana de Oliveira de Oliveira,ophyum2010@hotmail.com,5546999164386,34349
+153,De 51 mil à 70 mil,Organico,16/10/2026,49,Parado em Tentativa de Conexao,Salalemigue,nilzanilsoares2@gmail.com,5565999945566,34125
+154,De 51 mil à 70 mil,Organico,21/09/2026,74,Parado em Tentativa de Conexao,Iracelis de Lima Campos e cia (TLS),alauracmps@hotmail.com,5543991779003,31907
+155,De 51 mil à 70 mil,Organico,12/09/2026,83,Parado em Tentativa de Conexao,Crediário tio Antônio,francinaldosilvat@gmail.com,5569999691693,28964
+156,De 51 mil à 70 mil,Organico,10/09/2026,85,"Parado em Oportunidade, sem tentativa",Consultório odontológico Dra Laura Araújo Roncisvalle,lauraroncisvalle@gmail.com,5541999490287,28830
+157,De 51 mil à 70 mil,Organico,09/09/2026,86,Parado em Tentativa de Conexao,Montenegro marquez transportes,feermont03@gmail.com,5541989003970,28801

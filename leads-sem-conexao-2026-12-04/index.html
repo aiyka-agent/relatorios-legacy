@@ -164,6 +164,8 @@ a.dl::before{content:"⬇";font-size:14px}
 
 tr.tot td{font-weight:700;color:var(--text);background:rgba(65,133,244,.07);border-top:1px solid var(--line)}
 .nota{color:var(--text3);font-size:13.5px;line-height:1.6;max-width:80ch}
+
+.callout b{display:inline}
 </style>
 </head>
 <body>
@@ -215,7 +217,7 @@ viewBox="0 0 10330.57 2236.74"
 
 <div class="callout" style="border-color:#ef4444;background:rgba(239,68,68,.08)">
   <span>🔴</span>
-  <div><b>73,2% do lead qualificado de mídia não teve conexão.</b> De 1.925 leads que declararam faturamento acima de 50 mil, 515 avançaram no funil e <b>1.410 pararam antes</b>. No orgânico o padrão se repete: 97 de 127, ou 76,4%.</div>
+  <div><b>73,2% do lead qualificado de mídia não teve conexão.</b> De 1.925 leads que declararam faturamento acima de 50 mil, 515 avançaram no funil e <b>1.410 pararam antes</b>. No orgânico o padrão se repete: <b>157 de 240</b>, ou 65,4%.</div>
 </div>
 
 <section>
@@ -228,19 +230,19 @@ viewBox="0 0 10330.57 2236.74"
     <tbody>
       <tr><td>Conectou e avançou</td>
         <td>515</td><td>26,8%</td>
-        <td>30</td><td>23,6%</td></tr>
+        <td>83</td><td>34,6%</td></tr>
       <tr><td>Parou em Tentativa de Conexão</td>
         <td>1.343</td><td>69,8%</td>
-        <td>92</td><td>72,4%</td></tr>
+        <td>138</td><td>57,5%</td></tr>
       <tr><td>Parado em Oportunidade, sem tentativa</td>
         <td>26</td><td>1,4%</td>
-        <td>3</td><td>2,4%</td></tr>
+        <td>19</td><td>7,9%</td></tr>
       <tr><td>Sem negócio no funil Legado</td>
         <td>41</td><td>2,1%</td>
-        <td>2</td><td>1,6%</td></tr>
+        <td>0</td><td>0,0%</td></tr>
       <tr class="tot"><td><b>Total analisado</b></td>
         <td><b>1.925</b></td><td>100%</td>
-        <td><b>127</b></td><td>100%</td></tr>
+        <td><b>240</b></td><td>100%</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -252,16 +254,15 @@ viewBox="0 0 10330.57 2236.74"
   </div>
   <div class="tablewrap"><table class="tb">
     <thead><tr><th>Faixa declarada</th><th>Mídia paga</th><th>%</th><th>Orgânico</th><th>%</th></tr></thead>
-    <tbody>
-      <tr><td>Mais de 4 milhões</td><td>73</td><td>5,2%</td>
-      <td>17</td><td>17,5%</td></tr><tr><td>De 1 à 4 milhões</td><td>96</td><td>6,8%</td>
-      <td>12</td><td>12,4%</td></tr><tr><td>De 401 mil à 1 milhão</td><td>159</td><td>11,3%</td>
-      <td>15</td><td>15,5%</td></tr><tr><td>De 101 mil à 400 mil</td><td>587</td><td>41,6%</td>
-      <td>27</td><td>27,8%</td></tr><tr><td>De 71 mil à 100 mil</td><td>283</td><td>20,1%</td>
-      <td>15</td><td>15,5%</td></tr><tr><td>De 51 mil à 70 mil</td><td>212</td><td>15,0%</td>
-      <td>11</td><td>11,3%</td></tr>
+    <tbody><tr><td>Mais de 4 milhões</td><td>73</td><td>5,2%</td>
+      <td>14</td><td>8,9%</td></tr><tr><td>De 1 à 4 milhões</td><td>96</td><td>6,8%</td>
+      <td>13</td><td>8,3%</td></tr><tr><td>De 401 mil à 1 milhão</td><td>159</td><td>11,3%</td>
+      <td>15</td><td>9,6%</td></tr><tr><td>De 101 mil à 400 mil</td><td>587</td><td>41,6%</td>
+      <td>50</td><td>31,8%</td></tr><tr><td>De 71 mil à 100 mil</td><td>283</td><td>20,1%</td>
+      <td>37</td><td>23,6%</td></tr><tr><td>De 51 mil à 70 mil</td><td>212</td><td>15,0%</td>
+      <td>28</td><td>17,8%</td></tr>
       <tr class="tot"><td><b>Total sem conexão</b></td>
-        <td><b>1.410</b></td><td>100%</td><td><b>97</b></td><td>100%</td></tr>
+        <td><b>1.410</b></td><td>100%</td><td><b>157</b></td><td>100%</td></tr>
     </tbody>
   </table></div>
   <div class="callout" style="margin-top:16px">
@@ -286,14 +287,13 @@ viewBox="0 0 10330.57 2236.74"
     <div class="card"><div class="k">Mais de 30 dias</div><div class="v">577</div>
       <div class="d">Esfriaram. Retomar aqui exige abordagem diferente, não a ligação padrão.</div></div>
   </div>
-  <p class="nota" style="margin-top:14px">No orgânico a mediana é 21 dias e nenhum passa de 29,
-  porque a planilha de orgânico só tem registro de novembro.</p>
+  <p class="nota" style="margin-top:14px">No orgânico o quadro é <b>pior</b>: mediana de 36 dias, máximo de 90, e <b>95 dos 157 parados há mais de 30 dias</b> (61%, contra 41% no pago). Só 11 estão dentro do prazo de 7 dias.</p>
 </section>
 
 <section>
   <div class="sec-head">
     <h2>Quando entraram</h2>
-    <p>Mês de entrada dos 1410 leads de mídia sem conexão.</p>
+    <p>Mês de entrada dos 1.410 leads de mídia sem conexão.</p>
   </div>
   <div class="tablewrap"><table class="tb">
     <thead><tr><th>Mês</th><th>Leads parados</th><th>% do total</th></tr></thead>
@@ -321,9 +321,9 @@ viewBox="0 0 10330.57 2236.74"
     </div>
     <div class="card">
       <div class="k">Orgânico</div>
-      <div class="v">97</div>
-      <div class="d">Abas de orgânico das duas planilhas. Só novembro, que é o que existe registrado.</div>
-      <p style="margin-top:12px"><a class="dl" href="leads-organico-50k-sem-conexao.csv" download>Baixar CSV · 16 KB</a></p>
+      <div class="v">157</div>
+      <div class="d">Pipedrive, pessoas com Origem do Lead igual a Orgânico, de 01/09 a 04/12/2026.</div>
+      <p style="margin-top:12px"><a class="dl" href="leads-organico-50k-sem-conexao.csv" download>Baixar CSV · 22 KB</a></p>
     </div>
   </div>
   <p class="nota" style="margin-top:14px"><b>Colunas:</b> prioridade, faixa de faturamento, campanha, data do lead,
@@ -343,8 +343,9 @@ viewBox="0 0 10330.57 2236.74"
   <div class="pace">
     <div class="card"><div class="n r">1</div><div>
       <h3>O gargalo não é de mídia</h3>
-      <p>Mídia e orgânico têm quase a mesma taxa de não conexão, 73,2% e 76,4%.
-      Se fosse qualidade de lead, o orgânico se comportaria diferente do pago. O problema está depois da entrada.</p></div>
+      <p>Mídia e orgânico têm taxa de não conexão parecida, 73,2% e 65,4%, e o orgânico fica
+      <b>parado por mais tempo</b>: mediana de 36 dias contra 26 no pago. Se fosse qualidade de lead, o orgânico
+      se comportaria diferente. O problema está depois da entrada, não na origem.</p></div>
     </div>
     <div class="card"><div class="n r">2</div><div>
       <h3>Os 41 sem negócio merecem conferência técnica</h3>
@@ -365,8 +366,7 @@ viewBox="0 0 10330.57 2236.74"
 
 <footer>
   <div><b>Período:</b> leads que entraram de 01/09/2026 a 04/12/2026, fuso America/Sao_Paulo.
-  A lista de orgânico cobre só novembro, porque as abas de orgânico das duas planilhas não têm
-  registro de setembro nem de outubro. Situação no CRM lida em 04/12/2026.</div>
+  As duas listas cobrem os três meses. Situação no CRM lida em 04/12/2026.</div>
   <div><b>Escopo:</b> leads que declararam faturamento <b>acima de 50 mil</b> no formulário, das campanhas
   105 (Legado) e 125 (Black Legacy). Mídia paga e orgânico em listas separadas. Lançamento Clailton (127)
   e tráfego de perfil (119 e 121) ficam fora: não têm funil comercial.</div>
@@ -374,10 +374,11 @@ viewBox="0 0 10330.57 2236.74"
   seguinte no funil Legado (Agendamento Closer, Reunião Realizada, Forecast, Vendido). Quem ficou em
   Oportunidade ou em Tentativa de Conexão entra como sem conexão. Se a régua de conexão do comercial for
   outra, por exemplo atividade registrada no negócio, o número muda e eu refaço.</div>
-  <div><b>Fontes:</b> planilhas "Base de Dados Form" (Legado) e "Black Legacy", abas de lead e de orgânico,
-  para faturamento declarado; Pipedrive, funil Legado (pipeline 2), para a etapa de cada negócio.
-  Cruzamento por e-mail e, quando não havia e-mail correspondente, por telefone. Só leitura, nenhuma
-  alteração no CRM.</div>
+  <div><b>Fontes, que são diferentes nas duas listas:</b> a de <b>mídia paga</b> sai das planilhas
+  "Base de Dados Form" (Legado) e "Black Legacy", filtrando utm_source e utm_medium de Meta Ads, e é cruzada
+  com o Pipedrive por e-mail e telefone. A de <b>orgânico</b> sai inteira do Pipedrive, pelo campo
+  <b>Origem do Lead igual a Orgânico</b> na pessoa, com a faixa lida no campo Faturamento do negócio.
+  Funil Legado (pipeline 2) nos dois casos. Só leitura, nenhuma alteração no CRM.</div>
   <div><b>Limite conhecido:</b> o cruzamento depende de o e-mail ou o telefone do lead baterem com os do
   contato no Pipedrive. Lead cadastrado com dado diferente do que preencheu no formulário pode aparecer
   como sem negócio mesmo tendo sido trabalhado. É o caso a conferir nos 41 sem negócio.</div>
