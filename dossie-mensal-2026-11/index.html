@@ -79,6 +79,8 @@ tr.div td{border-bottom:1px solid var(--line)}
 @media(max-width:860px){.g4,.g3,.g2{grid-template-columns:1fr 1fr}h1{font-size:26px}
   body{padding:28px 14px 50px}.v{font-size:21px}}
 @media(max-width:560px){.g4,.g3,.g2{grid-template-columns:1fr}table{font-size:11.5px}}
+
+tr.mq td{background:rgba(34,197,94,.07)}
 </style>
 </head>
 <body>
@@ -281,6 +283,64 @@ tr.div td{border-bottom:1px solid var(--line)}
   </div>
 </div>
 
+
+<div class="faixa">Faixa de faturamento dos leads <span class="sep">·</span> novembro 2026</div>
+<div class="card">
+  <div class="k" style="margin-bottom:10px">Distribuição declarada no formulário, só leads de mídia paga</div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Faixa declarada</th><th>105 Legado</th><th>%</th><th>125 Black</th><th>%</th><th>Total</th><th>%</th></tr></thead>
+    <tbody>
+      <tr><td>Até 25 mil</td>
+      <td>54</td><td>7,7%</td>
+      <td>571</td><td>44,6%</td>
+      <td>625</td><td>31,5%</td></tr><tr><td>De 26 mil à 50 mil</td>
+      <td>111</td><td>15,8%</td>
+      <td>196</td><td>15,3%</td>
+      <td>307</td><td>15,5%</td></tr><tr class="mq"><td>De 51 mil à 70 mil</td>
+      <td>67</td><td>9,5%</td>
+      <td>97</td><td>7,6%</td>
+      <td>164</td><td>8,3%</td></tr><tr class="mq"><td>De 71 mil à 100 mil</td>
+      <td>111</td><td>15,8%</td>
+      <td>96</td><td>7,5%</td>
+      <td>207</td><td>10,4%</td></tr><tr class="mq"><td>De 101 mil à 400 mil</td>
+      <td>246</td><td>35,0%</td>
+      <td>177</td><td>13,8%</td>
+      <td>423</td><td>21,3%</td></tr><tr class="mq"><td>De 401 mil à 1 milhão</td>
+      <td>73</td><td>10,4%</td>
+      <td>62</td><td>4,8%</td>
+      <td>135</td><td>6,8%</td></tr><tr class="mq"><td>De 1 à 4 milhões</td>
+      <td>29</td><td>4,1%</td>
+      <td>38</td><td>3,0%</td>
+      <td>67</td><td>3,4%</td></tr><tr class="mq"><td>Mais de 4 milhões</td>
+      <td>12</td><td>1,7%</td>
+      <td>42</td><td>3,3%</td>
+      <td>54</td><td>2,7%</td></tr>
+      <tr class="tot"><td><b>Total</b></td>
+        <td><b>703</b></td><td>100%</td>
+        <td><b>1279</b></td><td>100%</td>
+        <td><b>1.982</b></td><td>100%</td></tr>
+    </tbody>
+  </table></div>
+  <div class="nota" style="margin-top:12px">As linhas destacadas são as que contam como MQL. A régua é
+  diferente nas duas campanhas: a <b>105 conta de 71 mil para cima</b> e a <b>125 conta de 51 mil para cima</b>,
+  por isso a faixa de 51 a 70 mil é MQL na Black e não é no Legado.</div>
+</div>
+
+<div class="card">
+  <div class="k" style="margin-bottom:10px">O que a distribuição mostra</div>
+  <div class="p">
+    <b>O Legado atrai empresa maior.</b> 67,0% dos leads dele declaram 71 mil ou mais,
+    e a faixa de 101 a 400 mil sozinha é 35,0% do total. Na Black, a faixa mais pesada é
+    <b>até 25 mil, com 44,6%</b>, que está abaixo da régua de MQL dos dois produtos.
+  </div>
+  <div class="p" style="margin-top:10px">
+    <b>47,0% de todo o lead pago de novembro declara menos de 51 mil</b> (932 de 1982),
+    ou seja, não vira MQL em nenhuma das duas campanhas. No Legado são
+    23,5% e na Black 60,0%.
+    É a maior perda do funil e ela acontece antes de qualquer contato do comercial.
+  </div>
+</div>
+
 <div class="faixa">Criativos <span class="sep">·</span> novembro 2026</div>
 <div class="card">
   <div class="tablewrap"><table>
@@ -292,16 +352,16 @@ tr.div td{border-bottom:1px solid var(--line)}
       <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL<span class="cc">105</span></td><td>R$ 6.680</td><td>R$ 144,12</td><td>1,61%</td><td>43</td><td>R$ 155</td><td>17</td><td>16</td><td>1</td><td>R$ 6.680</td><td>R$ 5.000</td><td>0,7x</td></tr>
       <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA<span class="cc">105</span></td><td>R$ 4.510</td><td>R$ 64,06</td><td>1,00%</td><td>35</td><td>R$ 129</td><td>11</td><td>8</td><td>3</td><td>R$ 1.503</td><td>R$ 47.800</td><td>10,6x</td></tr>
       <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO<span class="cc">105</span></td><td>R$ 2.849</td><td>R$ 84,60</td><td>1,10%</td><td>15</td><td>R$ 190</td><td>11</td><td>8</td><td>1</td><td>R$ 2.849</td><td>R$ 5.000</td><td>1,8x</td></tr>
-      <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO<span class="cc">125</span></td><td>R$ 366</td><td>R$ 86,86</td><td>2,80%</td><td>5</td><td>R$ 73</td><td>1</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1272 - FATUROU O ANO TODO CADE O DINHEIRO<span class="cc">125</span></td><td>R$ 225</td><td>R$ 82,71</td><td>3,02%</td><td>2</td><td>R$ 112</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1282 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR<span class="cc">125</span></td><td>R$ 169</td><td>R$ 142,82</td><td>16,91%</td><td>2</td><td>R$ 84</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL<span class="cc">105</span></td><td>R$ 153</td><td>R$ 101,37</td><td>1,59%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO<span class="cc">105</span></td><td>R$ 103</td><td>R$ 88,14</td><td>2,66%</td><td>1</td><td>R$ 103</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL<span class="cc">105</span></td><td>R$ 84</td><td>R$ 104,94</td><td>1,37%</td><td>0</td><td>—</td><td>1</td><td>1</td><td>1</td><td>R$ 84</td><td>R$ 19.000</td><td>225,5x</td></tr>
-      <tr><td>1284 - SUA EMPRESA FATURA MAS CADE O DINHEIRO<span class="cc">125</span></td><td>R$ 46</td><td>R$ 66,37</td><td>3,49%</td><td>1</td><td>R$ 46</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1293 - IMPOSTO DIRETO DO SEU CAIXA<span class="cc">105</span></td><td>R$ 42</td><td>R$ 148,91</td><td>0,70%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1273 - VOCE JA TENTOU DE TUDO<span class="cc">125</span></td><td>R$ 27</td><td>R$ 73,55</td><td>3,05%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
-      <tr><td>1270 - EMPRESAS EM RECUPERACAO JUDICIAL<span class="cc">125</span></td><td>R$ 21</td><td>R$ 59,35</td><td>1,41%</td><td>0</td><td>—</td><td>0</td><td>0</td><td>0</td><td>—</td><td>R$ 0</td><td>—</td></tr>
+      <tr><td>1274 - POR QUE ELE CRESCE E VOCE NAO<span class="cc">125</span></td><td>R$ 366</td><td>R$ 86,86</td><td>2,80%</td><td>5</td><td>R$ 73</td><td>1</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1272 - FATUROU O ANO TODO CADE O DINHEIRO<span class="cc">125</span></td><td>R$ 225</td><td>R$ 82,71</td><td>3,02%</td><td>2</td><td>R$ 112</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1282 - ENQUANTO TODO MUNDO VENDE A GENTE QUER TE AJUDAR<span class="cc">125</span></td><td>R$ 169</td><td>R$ 142,82</td><td>16,91%</td><td>2</td><td>R$ 84</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL<span class="cc">105</span></td><td>R$ 153</td><td>R$ 101,37</td><td>1,59%</td><td>0</td><td>sem MQL</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO<span class="cc">105</span></td><td>R$ 103</td><td>R$ 88,14</td><td>2,66%</td><td>1</td><td>R$ 103</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1277 - EMPRESAS EM RECUPERACAO JUDICIAL<span class="cc">105</span></td><td>R$ 84</td><td>R$ 104,94</td><td>1,37%</td><td>0</td><td>sem MQL</td><td>1</td><td>1</td><td>1</td><td>R$ 84</td><td>R$ 19.000</td><td>225,5x</td></tr>
+      <tr><td>1284 - SUA EMPRESA FATURA MAS CADE O DINHEIRO<span class="cc">125</span></td><td>R$ 46</td><td>R$ 66,37</td><td>3,49%</td><td>1</td><td>R$ 46</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1293 - IMPOSTO DIRETO DO SEU CAIXA<span class="cc">105</span></td><td>R$ 42</td><td>R$ 148,91</td><td>0,70%</td><td>0</td><td>sem MQL</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1273 - VOCE JA TENTOU DE TUDO<span class="cc">125</span></td><td>R$ 27</td><td>R$ 73,55</td><td>3,05%</td><td>0</td><td>sem MQL</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
+      <tr><td>1270 - EMPRESAS EM RECUPERACAO JUDICIAL<span class="cc">125</span></td><td>R$ 21</td><td>R$ 59,35</td><td>1,41%</td><td>0</td><td>sem MQL</td><td>0</td><td>0</td><td>0</td><td>sem venda</td><td>R$ 0</td><td>sem venda</td></tr>
     </tbody>
   </table></div>
   <div class="nota">
@@ -345,13 +405,13 @@ tr.div td{border-bottom:1px solid var(--line)}
         <tr class="tot"><td>Lead Falso</td><td>9,8%</td><td>20,3%</td><td>10,6%</td></tr>
         <tr><td>Parou de responder</td><td>23,0%</td><td>19,5%</td><td>8,6%</td></tr>
         <tr><td>Não é o momento</td><td>9,8%</td><td>9,3%</td><td>7,6%</td></tr>
-        <tr><td>Sem contato e sem nome da empresa</td><td class="nd">—</td><td class="nd">—</td><td>6,9%</td></tr>
+        <tr><td>Sem contato e sem nome da empresa</td><td class="nd">0</td><td class="nd">0</td><td>6,9%</td></tr>
         <tr><td>Não tem como pagar</td><td>18,0%</td><td>3,4%</td><td>5,0%</td></tr>
-        <tr><td>Não estava buscando a solução</td><td class="nd">—</td><td class="nd">—</td><td>4,3%</td></tr>
-        <tr><td>Sem perfil para nenhum produto</td><td class="nd">—</td><td class="nd">—</td><td>3,0%</td></tr>
-        <tr><td>Fechou com a concorrência</td><td class="nd">—</td><td class="nd">—</td><td>2,6%</td></tr>
+        <tr><td>Não estava buscando a solução</td><td class="nd">0</td><td class="nd">0</td><td>4,3%</td></tr>
+        <tr><td>Sem perfil para nenhum produto</td><td class="nd">0</td><td class="nd">0</td><td>3,0%</td></tr>
+        <tr><td>Fechou com a concorrência</td><td class="nd">0</td><td class="nd">0</td><td>2,6%</td></tr>
         <tr><td>3+ No show</td><td>0%</td><td>0,8%</td><td>1,7%</td></tr>
-        <tr><td>Outros motivos</td><td class="nd">—</td><td>13,6%</td><td>5,2%</td></tr>
+        <tr><td>Outros motivos</td><td class="nd">0</td><td>13,6%</td><td>5,2%</td></tr>
       </tbody>
     </table></div>
     <div class="nota">
