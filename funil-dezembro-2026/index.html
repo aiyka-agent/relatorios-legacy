@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Funil do Mês · Dezembro 2026 · Legacy</title>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#010816;--card:#0B1527;--line:#1B2740;--txt:#E8EDF5;--txt2:#A9B6CC;--txt3:#6B7890;
+      --azul:#4185F4;--azul2:#609CF6;--ok:#22C55E;--amb:#F59E0B;--red:#F04545;
+      --ft:'Urbanist',sans-serif;--fb:'Red Hat Display',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:linear-gradient(160deg,#010816,#0A1A2E);color:var(--txt);font-family:var(--fb);
+     min-height:100vh;padding:40px 18px 56px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto}
+.back{display:inline-block;color:var(--txt3);text-decoration:none;font-size:13px;margin-bottom:22px}
+.back:hover{color:var(--azul)}
+.top{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:30px}
+.marca{font-family:var(--ft);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+       color:var(--azul);font-weight:700;margin-bottom:10px}
+h1{font-family:var(--ft);font-size:30px;font-weight:800;letter-spacing:-.01em;line-height:1.16}
+.sub{color:var(--txt2);font-size:14.5px;margin-top:9px;line-height:1.55;max-width:660px}
+.secao{font-family:var(--ft);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
+       color:var(--txt3);font-weight:700;margin:36px 0 14px}
+.status{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--amb);
+        border-radius:12px;padding:18px 20px;margin-bottom:8px}
+.status h2{font-family:var(--ft);font-size:17px;font-weight:700;color:#fff;margin-bottom:8px}
+.status p{color:var(--txt2);font-size:14.2px;line-height:1.62}
+.status b{color:#fff;font-weight:600}
+.grid{display:grid;gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px}
+.kpi .lb{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--txt3);font-weight:700}
+.kpi .vl{font-family:var(--ft);font-size:25px;font-weight:800;margin-top:6px;
+         font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .nt{font-size:12.2px;color:var(--txt2);margin-top:4px;line-height:1.45}
+.vd{color:var(--ok)}.am{color:var(--amb)}.rd{color:var(--red)}.az{color:var(--azul2)}
+.etapa{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin-bottom:8px}
+.eh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.en{font-family:var(--ft);font-size:15.5px;font-weight:700;color:#fff}
+.ev{font-family:var(--ft);font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;margin-left:auto}
+.barra{height:8px;background:#10223D;border-radius:30px;overflow:hidden;margin-bottom:9px}
+.barra i{display:block;height:100%;border-radius:30px;background:linear-gradient(90deg,#135ECB,#4185F4)}
+.barra i.v{background:linear-gradient(90deg,#15803D,#22C55E)}
+.barra i.a{background:linear-gradient(90deg,#B45309,#F59E0B)}
+.barra i.r{background:linear-gradient(90deg,#B91C1C,#F04545)}
+.ed{font-size:12.8px;color:var(--txt2);line-height:1.55}
+.ed b{color:#fff;font-weight:600}
+.taxa{display:flex;align-items:center;gap:9px;margin:0 0 8px;padding-left:18px;font-size:12.6px;color:var(--txt3)}
+.taxa .n{font-family:var(--ft);font-weight:700;font-variant-numeric:tabular-nums;font-size:14px}
+.tablewrap{overflow-x:auto;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:13.2px;font-variant-numeric:tabular-nums;min-width:540px}
+th{background:#10223D;font-family:var(--ft);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;
+   color:var(--txt2);font-weight:700;text-align:right;padding:10px 11px;white-space:nowrap}
+th:first-child{text-align:left}
+td{padding:10px 11px;text-align:right;border-bottom:1px solid var(--line);color:var(--txt2);white-space:nowrap}
+td:first-child{text-align:left;color:var(--txt)}
+tr:last-child td{border-bottom:none}
+tr.forte td{font-weight:600;color:#fff}
+.faixa{background:linear-gradient(90deg,#135ECB,#4185F4);border-radius:10px;padding:13px 18px;
+       font-family:var(--ft);font-size:12.5px;font-weight:700;letter-spacing:.04em;color:#fff;margin:30px 0 4px}
+.nota{background:rgba(65,133,244,.06);border:1px solid rgba(65,133,244,.2);border-radius:10px;
+      padding:14px 16px;font-size:13px;color:var(--txt2);line-height:1.55;margin-top:10px}
+.nota b{color:#fff}
+.interno{display:flex;gap:11px;background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.22);
+         border-radius:10px;padding:14px 16px;margin:34px 0 0;font-size:13px;color:var(--txt2);line-height:1.5}
+.interno b{color:#fff}
+footer{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);color:var(--txt3);
+       font-size:12.2px;line-height:1.6}
+@media screen and (min-width:560px){.grid.k2{grid-template-columns:repeat(2,1fr)}
+  .grid.k4{grid-template-columns:repeat(2,1fr)}}
+@media screen and (min-width:820px){.grid.k4{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">← Todos os relatórios</a>
+
+<div class="top">
+  <div class="marca">Legacy Executoria · Legado Empresarial</div>
+  <h1>Funil do Mês · Dezembro 2026</h1>
+  <p class="sub">Visão geral de como o mês está correndo, do investimento até o faturamento.
+  Realizado de 01 a 07/12, com 7 dos 31 dias corridos e 5 dos 21 dias úteis.</p>
+</div>
+
+<div class="status">
+  <h2>🟡 Topo do funil acima do plano, fundo travando</h2>
+  <p>Investimento, MQL, reunião marcada e reunião realizada estão todos <b>entre 150% e 160% do
+  provisionado</b> para o período. O gargalo está na última etapa: de reunião realizada para venda,
+  a conversão está em <b>13%, contra 25% planejados</b>. Com o funil cheio, o que limita o
+  faturamento hoje é o fechamento, não a mídia.</p>
+</div>
+
+<div class="secao">Os números do mês até agora</div>
+<div class="grid k4">
+  <div class="kpi"><div class="lb">Investimento</div><div class="vl">R$ 15,6 mil</div>
+    <div class="nt">R$ 2.232 por dia</div></div>
+  <div class="kpi"><div class="lb">MQLs</div><div class="vl">156</div>
+    <div class="nt">22 por dia · plano 15</div></div>
+  <div class="kpi"><div class="lb">CPMQL</div><div class="vl vd">R$ 100</div>
+    <div class="nt">No alvo do planejado</div></div>
+  <div class="kpi"><div class="lb">Faturamento</div><div class="vl">R$ 23 mil</div>
+    <div class="nt">3 clientes · ticket R$ 7.667</div></div>
+</div>
+
+<div class="secao">O funil, etapa por etapa</div>
+
+<div class="etapa">
+  <div class="eh"><span class="en">Leads</span><span class="ev az">294</span></div>
+  <div class="barra"><i style="width:100%"></i></div>
+  <div class="ed">Entrada do funil. <b>42 por dia</b> no ritmo atual.</div>
+</div>
+<div class="taxa">↓ Lead para MQL <span class="n vd">53%</span></div>
+
+<div class="etapa">
+  <div class="eh"><span class="en">MQLs</span><span class="ev vd">156</span></div>
+  <div class="barra"><i class="v" style="width:53%"></i></div>
+  <div class="ed"><b>153% do provisionado</b> (102). Planejado para o mês: 450.
+  Projeção no ritmo atual: <b>691</b>.</div>
+</div>
+<div class="taxa">↓ MQL para reunião marcada <span class="n vd">24%</span> <span style="color:var(--txt3)">· plano 20%</span></div>
+
+<div class="etapa">
+  <div class="eh"><span class="en">Reuniões marcadas</span><span class="ev vd">38</span></div>
+  <div class="barra"><i class="v" style="width:13%"></i></div>
+  <div class="ed"><b>152% do provisionado</b> (25). Planejado para o mês: 90.
+  Projeção: <b>168</b>.</div>
+</div>
+<div class="taxa">↓ Marcada para realizada <span class="n vd">63%</span> <span style="color:var(--txt3)">· plano 60%</span></div>
+
+<div class="etapa">
+  <div class="eh"><span class="en">Reuniões realizadas</span><span class="ev vd">24</span></div>
+  <div class="barra"><i class="v" style="width:8%"></i></div>
+  <div class="ed"><b>160% do provisionado</b> (15). Planejado para o mês: 54.
+  Projeção: <b>106</b>.</div>
+</div>
+<div class="taxa">↓ Realizada para venda <span class="n rd">13%</span> <span style="color:var(--txt3)">· plano 25%</span> 🔴</div>
+
+<div class="etapa" style="border-left:3px solid var(--red)">
+  <div class="eh"><span class="en">Clientes adquiridos</span><span class="ev am">3</span></div>
+  <div class="barra"><i class="r" style="width:1%"></i></div>
+  <div class="ed">Em linha com o provisionado (3), mas <b>21% do planejado do mês</b> (14), com
+  23% do mês decorrido. É a única etapa que não acompanha o topo.</div>
+</div>
+
+<div class="faixa">A CONVERSÃO DE REUNIÃO REALIZADA EM VENDA É O QUE SEPARA R$ 102 MIL DE R$ 212 MIL NO MÊS</div>
+
+<div class="nota">
+  <b>Como ler isso:</b> a projeção de fechamento é de 106 reuniões realizadas. Nos 13% atuais,
+  isso dá 13 clientes e cerca de R$ 102 mil. Nos 25% planejados, daria 26 clientes e cerca de
+  R$ 212 mil, com o mesmo volume de reunião e o mesmo investimento em mídia. A diferença não está
+  no topo do funil.
+</div>
+
+<div class="secao">Planejado, provisionado e realizado</div>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Métrica</th><th>Planejado</th><th>Provisionado</th><th>Realizado</th><th>Delta</th><th>Projeção</th></tr></thead>
+<tbody>
+<tr class="forte"><td>Investimento</td><td>R$ 45.000</td><td>R$ 10.161</td><td>R$ 15.624</td><td class="vd">154%</td><td>R$ 69.192</td></tr>
+<tr><td>Leads</td><td>&ndash;</td><td>&ndash;</td><td>294</td><td>&ndash;</td><td>&ndash;</td></tr>
+<tr><td>CPMQL</td><td>R$ 100</td><td>R$ 150</td><td>R$ 100</td><td class="vd">67%</td><td>&ndash;</td></tr>
+<tr class="forte"><td>MQLs</td><td>450</td><td>102</td><td>156</td><td class="vd">153%</td><td>691</td></tr>
+<tr><td>MQLs por dia</td><td>15</td><td>&ndash;</td><td>22</td><td class="vd">147%</td><td>&ndash;</td></tr>
+<tr><td>Investimento por dia</td><td>R$ 1.452</td><td>&ndash;</td><td>R$ 2.232</td><td>154%</td><td>&ndash;</td></tr>
+<tr><td>Lead para RM</td><td>20%</td><td>25%</td><td>24%</td><td class="vd">&ndash;</td><td>&ndash;</td></tr>
+<tr class="forte"><td>Reuniões marcadas</td><td>90</td><td>25</td><td>38</td><td class="vd">152%</td><td>168</td></tr>
+<tr><td>RM para RR</td><td>60%</td><td>60%</td><td>63%</td><td class="vd">&ndash;</td><td>&ndash;</td></tr>
+<tr class="forte"><td>Reuniões realizadas</td><td>54</td><td>15</td><td>24</td><td class="vd">160%</td><td>106</td></tr>
+<tr><td>RR para venda</td><td>25%</td><td>25%</td><td class="rd">13%</td><td class="rd">52%</td><td>&ndash;</td></tr>
+<tr class="forte"><td>Clientes adquiridos</td><td>14</td><td>3</td><td>3</td><td class="am">100%</td><td>13</td></tr>
+<tr><td>Ticket médio</td><td>R$ 8.000</td><td>R$ 8.000</td><td>R$ 7.667</td><td class="am">96%</td><td>&ndash;</td></tr>
+<tr class="forte"><td>Faturamento</td><td>R$ 112.000</td><td>R$ 25.290</td><td>R$ 23.000</td><td class="am">91%</td><td>R$ 101.857</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="nota">
+  <b>Delta</b> compara o realizado com o provisionado do período, não com o planejado do mês inteiro.
+  Por isso MQL aparece em 153% mesmo tendo entregue 35% da meta mensal em 23% dos dias.
+</div>
+
+<div class="secao">O que observar</div>
+
+<div class="etapa">
+  <div class="ed"><b>🟢 Mídia entregando acima do plano.</b> CPMQL em R$ 100, exatamente o planejado,
+  com 22 MQLs por dia contra 15 previstos. O custo está metade da média do ano fechado, que foi
+  R$ 200 de janeiro a novembro.</div>
+</div>
+<div class="etapa">
+  <div class="ed"><b>🟢 Meio do funil saudável.</b> Lead para reunião marcada em 24% contra 20%
+  planejados, e marcada para realizada em 63% contra 60%. O comercial está conseguindo agendar
+  e fazer acontecer.</div>
+</div>
+<div class="etapa">
+  <div class="ed"><b>🔴 Fechamento é o gargalo.</b> 13% de conversão em venda contra 25% planejados.
+  Com 24 reuniões realizadas, a diferença é de 3 clientes para 6. Vale olhar se é perfil de lead,
+  objeção recorrente ou etapa de proposta.</div>
+</div>
+<div class="etapa">
+  <div class="ed"><b>🟡 Ticket 4% abaixo do plano.</b> R$ 7.667 contra R$ 8.000. Em volume pequeno
+  isso oscila naturalmente, então ainda não é tendência.</div>
+</div>
+
+<div class="interno">
+  <span>🔒</span>
+  <div><b>Documento interno da Legacy.</b> Contém investimento, faturamento, vendas e desempenho
+  por etapa de funil. O link abre sem login: não encaminhe para fora da empresa.</div>
+</div>
+
+<footer>
+  <b>Período:</b> 01 a 07/12/2026 (7 de 31 dias corridos, 5 de 21 úteis) · <b>Publicado em:</b> 08/12/2026<br>
+  <b>Fontes:</b> planejado, provisionado, realizado, delta e projeção da BP do Legado para dezembro
+  de 2026, conforme planilha enviada por Anderson Paim em 08/12/2026. Investimento confere com a aba
+  "Overview - Mídia" (R$ 15.624,03 no período).<br>
+  <b>Recorte:</b> Legado Empresarial, inbound. Não inclui Academy, Black nem o lançamento do Clailton.<br>
+  <b>Observação:</b> a BP registra 294 leads no período e a aba "Overview - Mídia" registra 264,
+  com o mesmo investimento. A diferença de 30 leads não foi conciliada.
+</footer>
+
+</div>
+</body>
+</html>
