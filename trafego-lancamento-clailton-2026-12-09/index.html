@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Tr&aacute;fego do Lan&ccedil;amento Clailton 09/12/26 &middot; Legacy</title>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#010816;--card:#0B1527;--card2:#0E1B30;--line:#1B2740;--txt:#E8EDF5;--txt2:#A9B6CC;
+      --txt3:#6B7890;--azul:#4185F4;--ok:#2BBF7E;--warn:#E8A33D;--bad:#E25757;
+      --ft:'Urbanist',sans-serif;--fb:'Red Hat Display',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--txt);font-family:var(--fb);padding:40px 20px 70px;
+     -webkit-font-smoothing:antialiased;line-height:1.5}
+.wrap{max-width:1200px;margin:0 auto}
+.voltar{display:inline-block;color:var(--txt3);text-decoration:none;font-size:12.5px;margin-bottom:22px}
+.voltar:hover{color:var(--azul)}
+.capa{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:8px}
+.marca{font-family:var(--ft);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+       color:var(--azul);font-weight:700;margin-bottom:11px}
+h1{font-family:var(--ft);font-size:34px;font-weight:800;letter-spacing:-.015em;line-height:1.12}
+.capa .sub{color:var(--txt2);font-size:14.5px;margin-top:10px;max-width:760px}
+.faixa{font-family:var(--ft);font-size:11px;letter-spacing:.17em;text-transform:uppercase;
+       font-weight:700;color:#fff;background:linear-gradient(90deg,#1D4F9E,#4185F4);
+       padding:9px 16px;border-radius:7px;margin:40px 0 15px}
+.faixa2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#7f8da3;margin:30px 0 13px;padding-bottom:7px;border-bottom:1px solid #1e2836}
+.sep{opacity:.5;margin:0 5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px 22px;margin-bottom:12px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--txt3);font-weight:700}
+.v{font-family:var(--ft);font-size:25px;font-weight:700;color:#fff;margin-top:5px;letter-spacing:-.01em}
+.v.sm{font-size:20px}
+.nt{color:var(--txt2);font-size:12px;margin-top:4px;line-height:1.45}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{font-family:var(--ft);font-size:9.3px;letter-spacing:.07em;text-transform:uppercase;color:var(--txt3);
+   font-weight:700;text-align:right;padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{text-align:right;padding:9px 7px;border-bottom:1px solid rgba(27,39,64,.55);color:var(--txt);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+/* tabelas largas: coluna de identificacao fixa, demais colunas compactas para caber sem rolagem */
+.tbl-larga th,.tbl-larga td{padding:8px 5px;font-size:11.5px}
+.tbl-larga th:first-child,.tbl-larga td:first-child{position:sticky;left:0;
+  background:#0e141d;z-index:2;padding-right:11px;line-height:1.3}
+.tbl-larga tbody tr:hover td:first-child{background:#141c27}
+.tbl-larga tr.tot td:first-child{background:#101a28}
+.tbl-larga th{white-space:nowrap}
+.tbl-criativos th:first-child,.tbl-criativos td:first-child{width:170px;min-width:170px}
+.tbl-criativos th,.tbl-criativos td{padding:8px 4px}
+.tbl-calc th:first-child,.tbl-calc td:first-child{width:120px;min-width:120px;white-space:nowrap}
+tbody tr:hover{background:rgba(255,255,255,.022)}
+tr.tot td{font-weight:700;color:#fff;background:rgba(65,133,244,.055)}
+tr.div td{border-bottom:1px solid var(--line)}
+.cc{display:inline-block;font-size:8.6px;font-weight:700;letter-spacing:.06em;padding:1.5px 5px;
+    border-radius:20px;background:rgba(65,133,244,.16);color:#7FB0FF;margin-left:7px;vertical-align:1px}
+.up{color:var(--ok);font-weight:600}.dn{color:var(--bad);font-weight:600}.nd{color:var(--txt3)}
+.chip{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+      padding:3px 8px;border-radius:30px;white-space:nowrap}
+.c-ok{background:rgba(43,191,126,.15);color:#4FD6A0}
+.c-warn{background:rgba(232,163,61,.15);color:#F0BC6E}
+.c-bad{background:rgba(226,87,87,.15);color:#F08585}
+.c-neu{background:rgba(107,120,144,.15);color:#9AA8BF}
+.ev{display:flex;gap:11px;margin-bottom:13px;align-items:flex-start}
+.ev .dia{font-family:var(--ft);font-size:10px;font-weight:700;color:var(--azul);letter-spacing:.06em;
+         background:rgba(65,133,244,.12);padding:3px 8px;border-radius:5px;flex:none;margin-top:2px;min-width:52px;text-align:center}
+.ev b{font-size:13.5px;color:#fff;font-weight:700}
+.ev .d{color:var(--txt2);font-size:12.6px;margin-top:3px;line-height:1.5}
+.lead{font-family:var(--ft);font-size:16.5px;font-weight:700;color:#fff;margin-bottom:7px;line-height:1.3}
+.p{color:var(--txt2);font-size:13.2px;line-height:1.62}
+.p + .lead{margin-top:19px}
+.nota{color:var(--txt3);font-size:11.3px;line-height:1.6;margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}
+.barra{height:7px;background:#16233C;border-radius:4px;overflow:hidden;margin-top:9px}
+.barra i{display:block;height:100%;border-radius:4px;background:var(--azul)}
+.barra i.ok{background:var(--ok)}.barra i.warn{background:var(--warn)}
+.interno{display:flex;align-items:center;gap:9px;background:rgba(226,87,87,.07);
+  border:1px solid rgba(226,87,87,.26);border-radius:9px;padding:11px 15px;margin-top:40px;
+  color:#F0A0A0;font-size:12.2px;line-height:1.5}
+.interno b{color:#F08585;font-weight:700}
+.rod{margin-top:18px;padding-top:22px;border-top:1px solid var(--line);color:var(--txt3);
+     font-size:11.3px;line-height:1.75;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.alvo{display:flex;gap:11px;align-items:flex-start;margin-bottom:14px}
+.num{font-family:var(--ft);font-size:12px;font-weight:800;color:#fff;background:var(--azul);
+     width:23px;height:23px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.num.w{background:var(--warn)}.num.b{background:var(--bad)}
+.pauta{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(27,39,64,.55)}
+.pauta:last-child{border-bottom:0}
+.pauta .mi{font-family:var(--ft);font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--azul);
+   background:rgba(65,133,244,.12);padding:4px 9px;border-radius:5px;flex:none;min-width:74px;text-align:center;margin-top:2px}
+.pauta .co b{font-size:13.8px;color:#fff;font-weight:700;display:block;margin-bottom:4px}
+.pauta .co{color:var(--txt2);font-size:12.9px;line-height:1.6}
+.dest{background:var(--card2);border-left:3px solid var(--azul);border-radius:0 9px 9px 0;
+      padding:14px 17px;margin:14px 0;color:var(--txt2);font-size:12.9px;line-height:1.62}
+.dest b{color:#fff}
+a.lk{color:#7FB0FF;text-decoration:none;border-bottom:1px solid rgba(127,176,255,.3)}
+a.lk:hover{border-bottom-color:#7FB0FF}
+@media(max-width:860px){.g4,.g3,.g2{grid-template-columns:1fr 1fr}h1{font-size:26px}
+  body{padding:28px 14px 50px}.v{font-size:21px}.pauta{flex-direction:column;gap:7px}}
+@media(max-width:560px){.g4,.g3,.g2{grid-template-columns:1fr}table{font-size:11.5px}}
+/* calculadora de cenarios */
+.calc{background:#111823;border:1px solid #243041;border-radius:10px;padding:17px 18px;margin:15px 0}
+.calcg{display:grid;grid-template-columns:repeat(5,1fr);gap:11px;margin-bottom:5px}
+.cf label{display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#7f8da3;margin-bottom:5px;font-weight:700}
+.cf input{width:100%;background:#0b1118;border:1px solid #2b3747;border-radius:6px;color:#e8edf4;
+  font-family:var(--ft);font-size:15px;font-weight:700;padding:8px 9px;text-align:center}
+.cf input:focus{outline:none;border-color:#3d87f5;background:#0d1520}
+.cf .hint{font-size:10px;color:#5d6b7e;margin-top:4px;text-align:center}
+.cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px;align-items:center}
+.cbtn{background:#1a2432;border:1px solid #2b3747;color:#b8c4d4;border-radius:6px;padding:6px 11px;
+  font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.cbtn:hover{background:#223044;color:#e8edf4;border-color:#3d87f5}
+.cbtn.on{background:#1d3c6e;border-color:#3d87f5;color:#fff}
+.clab{font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#5d6b7e;font-weight:700;margin-right:3px}
+.alerta{background:#1d1410;border-left:3px solid #d98326;border-radius:0 7px 7px 0;padding:10px 13px;
+  margin-top:12px;font-size:12.5px;color:#e8d5bd;display:none}
+.alerta.on{display:block}
+@media(max-width:860px){.calcg{grid-template-columns:repeat(2,1fr)}}
+</style>
+<style>
+.hero{background:linear-gradient(135deg,rgba(0,209,178,.10),rgba(0,209,178,.02));
+  border:1px solid rgba(0,209,178,.28);border-radius:16px;padding:26px 24px;margin-bottom:14px}
+.hero .big{font:800 54px/1 'Urbanist',sans-serif;color:#00d1b2;letter-spacing:-1.5px}
+.hero .lbl{font:600 12px/1.4 'Red Hat Display',sans-serif;color:#7d8da3;
+  text-transform:uppercase;letter-spacing:.14em;margin-bottom:7px}
+.hero .sub{font:400 14px/1.6 'Red Hat Display',sans-serif;color:#aab7c8;margin-top:9px}
+.rank{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rank:last-child{border-bottom:0}
+.rank .pos{font:800 15px/1 'Urbanist',sans-serif;color:#5c6b80;width:22px;text-align:right;flex:none}
+.rank .bar{flex:1;height:10px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden}
+.rank .bar i{display:block;height:100%;background:linear-gradient(90deg,#00d1b2,#00a88f);border-radius:5px}
+.rank .bar i.b2{background:linear-gradient(90deg,#4a9eff,#2d7fd9)}
+.rank .bar i.b3{background:linear-gradient(90deg,#9b7fe8,#7b5fc8)}
+.rank .nm{font:600 13px/1.4 'Red Hat Display',sans-serif;color:#e8eef5;width:220px;flex:none}
+.rank .nm span{display:block;font-weight:400;font-size:11.5px;color:#7d8da3;margin-top:2px}
+.rank .vl{font:700 15px/1 'Urbanist',sans-serif;color:#fff;width:112px;text-align:right;flex:none}
+.rank .vl span{display:block;font:400 11px/1.3 'Red Hat Display',sans-serif;color:#7d8da3;margin-top:3px}
+.medal{display:inline-block;padding:2px 8px;border-radius:5px;font:700 10px/1.5 'Red Hat Display',sans-serif;
+  text-transform:uppercase;letter-spacing:.09em;margin-left:7px;vertical-align:middle}
+.num.w{background:var(--warn)}
+.num.b{background:var(--bad)}
+.medal.g{background:rgba(0,209,178,.16);color:#00d1b2}
+.medal.r{background:rgba(255,107,107,.14);color:#ff8a8a}
+@media(max-width:720px){
+ .hero .big{font-size:40px}
+ .rank{flex-wrap:wrap;gap:8px}
+ .rank .nm{width:calc(100% - 36px)}
+ .rank .bar{order:3;flex:1 1 60%}
+ .rank .vl{order:4;width:auto;text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="voltar" href="../">&larr; Todos os relat&oacute;rios</a>
+
+<div class="capa">
+  <div class="marca">Legacy Executoria</div>
+  <h1>Tr&aacute;fego do Lan&ccedil;amento Clailton &middot; 09/12/26</h1>
+  <div class="sub">
+    Dados de m&iacute;dia da campanha 127 de 01 a 09/12, a sete dias do evento de 16/12: convers&atilde;o
+    da p&aacute;gina, ranking de p&uacute;blicos e de an&uacute;ncios, dia a dia e as decis&otilde;es que
+    precisam sair da call de alinhamento.
+  </div>
+</div>
+
+<div class="faixa">1 · Os tr&ecirc;s n&uacute;meros que importam</div>
+
+<div class="grid g3">
+  <div class="hero">
+    <div class="lbl">Convers&atilde;o da p&aacute;gina</div>
+    <div class="big">39%</div>
+    <div class="sub">De cada 10 pessoas que chegam na p&aacute;gina, <b>4 se cadastram</b>.
+    3.649 visitas geraram 1.424 cadastros.</div>
+  </div>
+  <div class="hero">
+    <div class="lbl">Melhor p&uacute;blico</div>
+    <div class="big">38,8%</div>
+    <div class="sub"><b>Seguidores do Clailton.</b> Converte 3,4 pontos acima do p&uacute;blico aberto,
+    com o maior CTR entre os dois grandes.</div>
+  </div>
+  <div class="hero">
+    <div class="lbl">Melhor an&uacute;ncio</div>
+    <div class="big">1314</div>
+    <div class="sub"><b>NAO SEI NEM POR ONDE COMECAR [CURTO]</b>. Sozinho trouxe
+    874 dos 1.424 cadastros, a R$ 4,59 cada.</div>
+  </div>
+</div>
+
+<div class="grid g4">
+  <div class="card"><div class="k">Investido</div><div class="v">R$ 6.315,20</div>
+    <div class="nt">01 a 09/12, verba pr&oacute;pria fora dos R$ 45.000 do Legado.</div></div>
+  <div class="card"><div class="k">Cadastrados</div><div class="v">1.424</div>
+    <div class="nt">1.345 com p&uacute;blico identificado, 79 sem UTM.</div></div>
+  <div class="card"><div class="k">Custo por cadastro</div><div class="v">R$ 4,43</div>
+    <div class="nt">Sem meta definida para este lan&ccedil;amento, ent&atilde;o sem compara&ccedil;&atilde;o.</div></div>
+  <div class="card"><div class="k">Pessoas alcan&ccedil;adas</div><div class="v">77.305</div>
+    <div class="nt">168.734 impress&otilde;es, frequ&ecirc;ncia 2,18.</div></div>
+</div>
+
+<div class="card">
+  <div class="lead">A leitura em uma frase</div>
+  <div class="p">
+    <b>A sete dias do evento, o lan&ccedil;amento tem 1.424 cadastrados a R$ 4,43 cada,
+    e a p&aacute;gina converte 39%.</b> CTR de 4,54% e CPC de R$ 0,82
+    s&atilde;o n&uacute;meros de an&uacute;ncio que a audi&ecirc;ncia quer ver. Frequ&ecirc;ncia de
+    2,18 em nove dias significa que n&atilde;o h&aacute; satura&ccedil;&atilde;o: ainda cabe verba.
+  </div>
+  <div class="dest">
+    <b>O que precisa de decis&atilde;o nesta call:</b> o p&uacute;blico de remarketing tem
+    1.000 pessoas que entraram na p&aacute;gina e n&atilde;o se cadastraram, e o
+    conjunto est&aacute; <b>pausado e sem an&uacute;ncio</b>. As tr&ecirc;s copies de remarketing est&atilde;o
+    escritas desde 02/12. &Eacute; o p&uacute;blico mais quente que existe e ele n&atilde;o est&aacute;
+    sendo trabalhado.
+  </div>
+</div>
+
+<div class="faixa">2 · Os p&uacute;blicos <span class="sep">·</span> quem converte melhor</div>
+
+<div class="card">
+  <div class="lead">Ranking por convers&atilde;o da p&aacute;gina</div>
+  <div class="rank">
+    <div class="pos">1</div>
+    <div class="nm">Seguidores do Clailton<span>218 a 257 mil pessoas no p&uacute;blico</span></div>
+    <div class="bar"><i class="" style="width:100%"></i></div>
+    <div class="vl">38,8%<span>574 cadastros</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">2</div>
+    <div class="nm">Engajamento 365 dias<span>3,1 a 3,6 milh&otilde;es de pessoas</span></div>
+    <div class="bar"><i class="b2" style="width:95%"></i></div>
+    <div class="vl">36,7%<span>84 cadastros</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">3</div>
+    <div class="nm">P&uacute;blico aberto<span>Advantage+ ligado, sem segmenta&ccedil;&atilde;o</span></div>
+    <div class="bar"><i class="b3" style="width:91%"></i></div>
+    <div class="vl">35,4%<span>687 cadastros</span></div>
+  </div>
+  <div class="nota" style="margin-top:14px">Convers&atilde;o = cadastros dividido por visitas na p&aacute;gina, por p&uacute;blico. Cadastros vindos da aba Leads FB pelo utm_content; visitas da API do Meta.</div>
+</div>
+
+<div class="tablewrap card">
+<table class="tbl-larga">
+<thead><tr><th>P&uacute;blico</th><th>Verba/dia</th><th>Investido</th><th>Alcance</th><th>Freq.</th>
+  <th>CPM</th><th>CTR</th><th>Visitas</th><th>Cadastros</th><th>Convers&atilde;o</th><th>CPL</th></tr></thead>
+<tbody>
+  <tr><td>Seguidores do Clailton<span class="cc">ENG</span></td><td>R$ 280</td>
+      <td>R$ 2.764,52</td><td>38.629</td>
+      <td>1,56</td><td>R$ 45,96</td>
+      <td>4,83%</td><td>1.480</td>
+      <td>574</td><td class="up">38,8%</td>
+      <td>R$ 4,82</td></tr>
+  <tr><td>P&uacute;blico aberto<span class="cc">ADV</span></td><td>R$ 420</td>
+      <td>R$ 3.113,62</td><td>51.544</td>
+      <td>1,90</td><td>R$ 31,52</td>
+      <td>4,28%</td><td>1.940</td>
+      <td>687</td><td>35,4%</td>
+      <td>R$ 4,53</td></tr>
+  <tr><td>Engajamento 365<span class="cc">ENG</span></td><td>R$ 200</td>
+      <td>R$ 437,06</td><td>8.380</td>
+      <td>1,18</td><td>R$ 44,14</td>
+      <td class="up">5,38%</td><td>229</td>
+      <td>84</td><td>36,7%</td>
+      <td>R$ 5,20</td></tr>
+  <tr><td>Remarketing<span class="cc">RMK</span></td><td class="nd">pausado</td>
+      <td class="nd">-</td><td class="nd">-</td><td class="nd">-</td><td class="nd">-</td>
+      <td class="nd">-</td><td class="nd">-</td><td class="nd">-</td><td class="nd">-</td>
+      <td class="nd">-</td></tr>
+  <tr class="tot"><td>Total</td><td>R$ 900</td><td>R$ 6.315,20</td><td>77.305</td>
+      <td>2,18</td><td>R$ 37,43</td><td>4,54%</td>
+      <td>3.649</td><td>1.345</td><td>39%</td>
+      <td>R$ 4,43</td></tr>
+</tbody>
+</table>
+<div class="nota">
+  A linha de total usa os 1.424 cadastros da planilha e as 3.649 visitas da API; as
+  linhas por p&uacute;blico somam 1.345, porque <b>79 cadastros chegaram sem utm_content</b>
+  (74 vazios e 5 com a macro n&atilde;o substitu&iacute;da). Alcance e frequ&ecirc;ncia do total n&atilde;o
+  s&atilde;o a soma das linhas: a mesma pessoa pode estar em mais de um p&uacute;blico.
+</div>
+</div>
+
+<div class="card">
+  <div class="lead">A decis&atilde;o de 60/40 estava certa, e o motivo mudou</div>
+  <div class="p">
+    Em 01/12 eu recomendei 80% da verba no p&uacute;blico aberto, com o argumento de que seguidores
+    marcava 5.300 pessoas e saturaria em dias. <b>Hoje o p&uacute;blico de seguidores tem 218 a 257 mil
+    pessoas e o de engajamento tem 3,1 a 3,6 milh&otilde;es.</b> O p&uacute;blico de seguidores por API
+    foi preenchendo conforme a Meta registrava o evento, e a leitura de 01/12 era um retrato de come&ccedil;o.
+  </div>
+  <div class="dest">
+    <b>N&atilde;o h&aacute; satura&ccedil;&atilde;o em nenhum dos tr&ecirc;s.</b> Frequ&ecirc;ncia de
+    1,56 em seguidores, 1,90 no aberto e
+    1,18 no engajamento, em nove dias de veicula&ccedil;&atilde;o. A r&eacute;gua de
+    alerta que eu havia proposto (frequ&ecirc;ncia acima de 2,5) continua sem ser atingida, e ela segue
+    pendente de valida&ccedil;&atilde;o.
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>Os seguidores custam mais caro e convertem melhor.</b> CPM de R$ 45,96 contra
+    R$ 31,52 do aberto, 46% acima, mas com CTR maior
+    (4,83% contra 4,28%) e convers&atilde;o de p&aacute;gina
+    3,4 pontos melhor. No fim, o CPL fica praticamente igual:
+    R$ 4,82 contra R$ 4,53.
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>O engajamento 365 &eacute; o mais barato de testar e o menos explorado.</b> Tem o melhor CTR da
+    campanha (5,38%), frequ&ecirc;ncia de 1,18 e levou s&oacute;
+    R$ 437,06 de verba. Com 3,1 milh&otilde;es de pessoas dentro, ele n&atilde;o satura
+    at&eacute; o evento.
+  </div>
+</div>
+
+<div class="faixa">3 · Os an&uacute;ncios <span class="sep">·</span> quem traz cadastro</div>
+
+<div class="card">
+  <div class="lead">Ranking por cadastros gerados</div>
+  <div class="rank">
+    <div class="pos">1</div>
+    <div class="nm">1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]<span>R$ 4.013,09 investidos</span></div>
+    <div class="bar"><i class="" style="width:100%"></i></div>
+    <div class="vl">874<span>R$ 4,59 por cadastro</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">2</div>
+    <div class="nm">1317 - LARGAR O PLANO EM FEVEREIRO v2<span>R$ 1.187,50 investidos</span></div>
+    <div class="bar"><i class="b2" style="width:28%"></i></div>
+    <div class="vl">249<span>R$ 4,77 por cadastro</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">3</div>
+    <div class="nm">1311 - PROJETO QUE NAO SAIU DO PAPEL<span>R$ 591,78 investidos</span></div>
+    <div class="bar"><i class="b3" style="width:13%"></i></div>
+    <div class="vl">111<span>R$ 5,33 por cadastro</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">4</div>
+    <div class="nm">1316 - NAO SEI NEM POR ONDE COMECAR [CURTO] v<span>R$ 259,68 investidos</span></div>
+    <div class="bar"><i class="b3" style="width:8%"></i></div>
+    <div class="vl">68<span>R$ 3,82 por cadastro</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">5</div>
+    <div class="nm">1312 - NAO SEI NEM POR ONDE COMECAR<span>R$ 138,76 investidos</span></div>
+    <div class="bar"><i class="b3" style="width:3%"></i></div>
+    <div class="vl">28<span>R$ 4,96 por cadastro</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">6</div>
+    <div class="nm">1315 - LARGAR O PLANO EM FEVEREIRO<span>R$ 75,30 investidos</span></div>
+    <div class="bar"><i class="b3" style="width:1%"></i></div>
+    <div class="vl">11<span>R$ 6,85 por cadastro</span></div>
+  </div>
+  <div class="rank">
+    <div class="pos">7</div>
+    <div class="nm">1313 - TODO ANO A MESMA COISA<span>R$ 51,11 investidos</span></div>
+    <div class="bar"><i class="b3" style="width:0%"></i></div>
+    <div class="vl">4<span>R$ 12,78 por cadastro</span></div>
+  </div>
+  <div class="nota" style="margin-top:14px">
+    Cadastros atribu&iacute;dos pelo utm_term, somando os tr&ecirc;s conjuntos. Barra proporcional ao
+    primeiro colocado.
+  </div>
+</div>
+
+<div class="tablewrap card">
+<table>
+<thead><tr><th>An&uacute;ncio</th><th>Investido</th><th>CPM</th><th>CTR</th><th>Visitas</th>
+  <th>Cadastros</th><th>Convers&atilde;o</th><th>CPL</th><th>Viram 75% do v&iacute;deo</th></tr></thead>
+<tbody>
+  <tr><td>1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]</td><td>R$ 4.013,09</td>
+      <td>R$ 42,02</td><td>4,64%</td><td>2.274</td>
+      <td>874</td><td class="up">38,4%</td>
+      <td>R$ 4,59</td><td>7.402</td></tr>
+  <tr><td>1317 - LARGAR O PLANO EM FEVEREIRO v2</td><td>R$ 1.187,50</td>
+      <td>R$ 30,39</td><td>4,37%</td><td>720</td>
+      <td>249</td><td>34,6%</td>
+      <td>R$ 4,77</td><td>2.822</td></tr>
+  <tr><td>1311 - PROJETO QUE NAO SAIU DO PAPEL</td><td>R$ 591,78</td>
+      <td>R$ 36,11</td><td>4,21%</td><td>298</td>
+      <td>111</td><td>37,2%</td>
+      <td>R$ 5,33</td><td>897</td></tr>
+  <tr><td>1316 - NAO SEI NEM POR ONDE COMECAR [CURTO] v2</td><td>R$ 259,68</td>
+      <td class="up">R$ 26,10</td><td>3,99%</td>
+      <td>177</td><td>68</td>
+      <td class="up">38,4%</td><td class="up">R$ 3,82</td>
+      <td>593</td></tr>
+  <tr><td>1312 - NAO SEI NEM POR ONDE COMECAR</td><td>R$ 138,76</td>
+      <td>R$ 31,78</td><td class="up">6,07%</td>
+      <td>113</td><td>28</td>
+      <td class="dn">24,8%</td><td>R$ 4,96</td>
+      <td>192</td></tr>
+  <tr><td>1315 - LARGAR O PLANO EM FEVEREIRO</td><td>R$ 75,30</td>
+      <td>R$ 35,42</td><td>4,66%</td><td>39</td>
+      <td>11</td><td class="dn">28,2%</td>
+      <td class="dn">R$ 6,85</td><td>123</td></tr>
+  <tr><td>1313 - TODO ANO A MESMA COISA</td><td>R$ 51,11</td>
+      <td>R$ 36,20</td><td>5,31%</td><td>31</td>
+      <td>4</td><td class="dn">12,9%</td>
+      <td class="dn">R$ 12,78</td><td>46</td></tr>
+  <tr class="tot"><td>Total</td><td>R$ 6.315,20</td><td>R$ 37,43</td>
+      <td>4,54%</td><td>3.649</td><td>1.345</td>
+      <td>39%</td><td>R$ 4,43</td><td>14.075</td></tr>
+</tbody>
+</table>
+<div class="nota">
+  Verde &eacute; o melhor da coluna e vermelho o pior, s&oacute; onde a amostra sustenta a leitura.
+  O 1313 e o 1315 t&ecirc;m 4 e 11 cadastros: a convers&atilde;o deles &eacute; sinal fraco, n&atilde;o
+  veredicto. CPM e CTR do total saem de impress&otilde;es e cliques somados, n&atilde;o da m&eacute;dia
+  das linhas.
+</div>
+</div>
+
+<div class="card">
+  <div class="lead">O 1314 est&aacute; carregando o lan&ccedil;amento</div>
+  <div class="p">
+    <b>R$ 4.013,09 dos R$ 6.315,20, 64% da verba, e 874 dos
+    1.345 cadastros atribu&iacute;dos, 65%.</b> Ele converte 38,4% e
+    entrega cadastro a R$ 4,59. O algoritmo concentrou nele porque ele est&aacute;
+    performando, n&atilde;o por erro de configura&ccedil;&atilde;o.
+  </div>
+  <div class="dest">
+    <b>O risco &eacute; o mesmo das campanhas do Legado: uma pe&ccedil;a s&oacute; sustentando tudo.</b>
+    A sete dias do evento isso &eacute; menos grave, porque n&atilde;o h&aacute; tempo para fadiga
+    aparecer com frequ&ecirc;ncia de 2,18. Mas se o 1314 cair, n&atilde;o existe segunda
+    pe&ccedil;a com volume para assumir: o 1317 vem com 249 cadastros, 3,5 vezes menos.
+  </div>
+  <div class="p" style="margin-top:9px">
+    <b>A vers&atilde;o v2 do mesmo gancho tem o melhor custo da campanha.</b> O 1316, que &eacute;
+    "NAO SEI NEM POR ONDE COMECAR [CURTO] v2", entrega cadastro a R$ 3,82 com o menor CPM
+    (R$ 26,10) e convers&atilde;o de 38,4%, igual &agrave; do 1314. Levou
+    s&oacute; R$ 259,68 de verba. <b>Vale dar volume a ele.</b>
+  </div>
+</div>
+
+<div class="tablewrap card">
+<table>
+<thead><tr><th>Cruzamento an&uacute;ncio e p&uacute;blico</th><th>Seguidores</th><th>Aberto</th>
+  <th>Engajamento 365</th><th>Total</th></tr></thead>
+<tbody>
+  <tr><td>1314 - NAO SEI NEM POR ONDE COMECAR [CURTO]</td><td class="up">464</td><td>366</td>
+      <td>44</td><td>874</td></tr>
+  <tr><td>1317 - LARGAR O PLANO EM FEVEREIRO v2</td><td>36</td><td class="up">201</td><td>12</td>
+      <td>249</td></tr>
+  <tr><td>1311 - PROJETO QUE NAO SAIU DO PAPEL</td><td>53</td><td>49</td><td>9</td><td>111</td></tr>
+  <tr><td>1316 - NAO SEI NEM POR ONDE COMECAR [CURTO] v2</td><td>6</td><td>54</td><td>8</td>
+      <td>68</td></tr>
+</tbody>
+</table>
+<div class="nota">
+  <b>O mesmo an&uacute;ncio funciona diferente em cada p&uacute;blico, e isso &eacute; decis&atilde;o de
+  verba.</b> O 1314 traz mais cadastro em seguidores que no aberto (464 contra 366), apesar de o aberto
+  ter mais verba. O 1317 &eacute; o contr&aacute;rio: 201 no aberto contra 36 em seguidores. Quem segue o
+  Clailton responde ao gancho curto; quem n&atilde;o conhece responde ao gancho da obje&ccedil;&atilde;o.
+</div>
+</div>
+
+<div class="faixa">4 · Dia a dia <span class="sep">·</span> 01 a 09/12</div>
+
+<div class="tablewrap card">
+<table>
+<thead><tr><th>Dia</th><th>Investido</th><th>Visitas</th><th>Cadastros</th><th>CPL</th>
+  <th>Convers&atilde;o</th><th>Volume</th></tr></thead>
+<tbody>
+  <tr><td>01/12</td><td>R$ 456,88</td><td>239</td><td>76</td>
+      <td>R$ 6,01</td><td class="dn">31,8%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:35%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>02/12</td><td>R$ 737,70</td><td>467</td><td>191</td>
+      <td>R$ 3,86</td><td class="up">40,9%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:87%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>03/12</td><td>R$ 842,06</td><td>496</td><td>219</td>
+      <td>R$ 3,85</td><td class="up">44,2%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:100%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>04/12</td><td>R$ 714,60</td><td>392</td><td>154</td>
+      <td>R$ 4,64</td><td class="up">39,3%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:70%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>05/12</td><td>R$ 653,30</td><td>362</td><td>128</td>
+      <td>R$ 5,10</td><td class="">35,4%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:58%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>06/12</td><td>R$ 764,20</td><td>465</td><td>180</td>
+      <td>R$ 4,25</td><td class="">38,7%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:82%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>07/12</td><td>R$ 878,94</td><td>524</td><td>182</td>
+      <td>R$ 4,83</td><td class="dn">34,7%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:83%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>08/12</td><td>R$ 877,78</td><td>498</td><td>176</td>
+      <td>R$ 4,99</td><td class="">35,3%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:80%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr><td>09/12</td><td>R$ 380,16</td><td>206</td><td>85</td>
+      <td>R$ 4,47</td><td class="up">41,3%</td>
+      <td><div class="bar" style="width:100%;height:9px;background:rgba(255,255,255,.05);border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:39%;background:linear-gradient(90deg,#00d1b2,#00a88f)"></i></div></td></tr>
+  <tr class="tot"><td>Total</td><td>R$ 6.315,20</td><td>3.649</td><td>1.424</td>
+      <td>R$ 4,43</td><td>39%</td><td class="nd">-</td></tr>
+</tbody>
+</table>
+<div class="nota">
+  Verde marca convers&atilde;o igual ou acima de 39% e vermelho abaixo de 35%. O dia 09 est&aacute;
+  parcial, fechado por volta das 11h. Investimento e visitas da API do Meta, cadastros da aba Leads FB.
+</div>
+</div>
+
+<div class="card">
+  <div class="lead">O melhor dia foi 03/12 e a convers&atilde;o caiu depois</div>
+  <div class="p">
+    <b>03/12 fez 219 cadastros a R$ 3,85 com 44,2% de convers&atilde;o</b>, o melhor dia da
+    campanha. De 07 a 08/12 a convers&atilde;o ficou em 34,7% e 35,3%, perto do piso, com a verba mais
+    alta do per&iacute;odo (R$ 879,00 e R$ 878,00).
+  </div>
+  <div class="dest">
+    <b>Isso &eacute; o esperado quando a verba sobe, n&atilde;o um problema novo.</b> Mais verba alcan&ccedil;a
+    gente mais distante do n&uacute;cleo, que clica igual e se cadastra menos. O CPL subiu de
+    R$ 3,85 para R$ 4,99, 30% em cinco dias, e isso &eacute; o pre&ccedil;o de escalar.
+    A decis&atilde;o &eacute; se R$ 5,00 por cadastro ainda vale, e para isso falta a meta deste
+    lan&ccedil;amento, que nunca foi definida.
+  </div>
+</div>
+
+<div class="faixa">5 · O que precisa sair desta call</div>
+
+<div class="card">
+  <div class="alvo">
+    <div class="num b">1</div>
+    <div><b style="color:#fff">O remarketing est&aacute; parado com 1.000 pessoas dentro</b>
+      <div class="p">O p&uacute;blico "Entrou e NAO cadastrou - 14d" tem 1.000 a 1.100 pessoas e o
+      conjunto est&aacute; pausado, sem nenhum an&uacute;ncio. As tr&ecirc;s copies de remarketing
+      est&atilde;o escritas e revisadas desde 02/12. &Eacute; a a&ccedil;&atilde;o de maior retorno
+      sobre verba j&aacute; gasta, e depende de um "pode subir".</div></div>
+  </div>
+  <div class="alvo">
+    <div class="num w">2</div>
+    <div><b style="color:#fff">O pixel n&atilde;o est&aacute; contando os cadastros</b>
+      <div class="p">O Meta registra <b>1 evento Lead_calc em nove dias</b>; a planilha registra
+      1.424. Os tr&ecirc;s conjuntos otimizam por convers&atilde;o com um sinal que praticamente
+      n&atilde;o chega. A campanha performa <b>apesar disso, n&atilde;o por causa disso</b>, e consertar
+      pode melhorar a entrega no trecho final. Preciso de autoriza&ccedil;&atilde;o para investigar.</div></div>
+  </div>
+  <div class="alvo">
+    <div class="num">3</div>
+    <div><b style="color:#fff">Dar volume ao 1316 e ao engajamento 365</b>
+      <div class="p">O 1316 entrega cadastro a R$ 3,82, o melhor da campanha, com
+      R$ 259,68 de verba. O conjunto de engajamento tem o melhor CTR e 3,1 milh&otilde;es de
+      pessoas. Os dois est&atilde;o subaproveitados e n&atilde;o saturam at&eacute; 16/12.</div></div>
+  </div>
+  <div class="alvo">
+    <div class="num">4</div>
+    <div><b style="color:#fff">Este lan&ccedil;amento n&atilde;o tem meta</b>
+      <div class="p">N&atilde;o existe meta de inscritos nem de custo por inscri&ccedil;&atilde;o definida
+      (registrado em 01/12). Sem isso eu reporto n&uacute;mero sem veredicto: n&atilde;o consigo dizer se
+      1.424 cadastros a R$ 4,43 est&aacute; bom ou ruim. Se a call definir, passo a medir
+      contra ela a partir de amanh&atilde;.</div></div>
+  </div>
+  <div class="alvo">
+    <div class="num">5</div>
+    <div><b style="color:#fff">79 cadastros chegaram sem p&uacute;blico identificado</b>
+      <div class="p">74 sem utm_content e 5 com a macro <code>{{adset.name}}</code> n&atilde;o
+      substitu&iacute;da. S&atilde;o 6% do total: n&atilde;o invalida nada, mas &eacute; o tipo de furo que
+      cresce. Vale conferir junto com o pixel.</div></div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="lead">Verba at&eacute; o evento</div>
+  <div class="p">
+    Com os tr&ecirc;s conjuntos ativos somando <b>R$ 900 por dia</b>, faltam 7 dias at&eacute;
+    16/12: <b>R$ 6.300</b> a investir, fechando o lan&ccedil;amento em <b>R$ 12.615</b>.
+    Ao CPL atual de R$ 4,43, isso traz cerca de <b>1.420 novos cadastros</b> e leva o total para
+    perto de <b>2.845</b>.
+  </div>
+  <div class="nota" style="margin-top:12px">
+    Proje&ccedil;&atilde;o pelo CPL dos &uacute;ltimos nove dias, sem ajuste para a subida natural de custo
+    perto do evento nem para o remarketing, que ainda n&atilde;o roda. Serve como ordem de grandeza, e
+    n&atilde;o como compromisso. A verba deste lan&ccedil;amento &eacute; pr&oacute;pria e n&atilde;o
+    entra nos R$ 45.000 provisionados do Legado.
+  </div>
+</div>
+
+<div class="interno">
+  <span>&#128274;</span>
+  <div><b>Documento interno da Legacy.</b> Cont&eacute;m investimento, custo por cadastro e desempenho por
+  an&uacute;ncio e p&uacute;blico. O link abre sem login: n&atilde;o encaminhe para fora da empresa.</div>
+</div>
+
+<div class="rod">
+  <div>
+    Per&iacute;odo: 01 a 09/12/2026, fuso America/Sao_Paulo, com o dia 09 parcial &middot; publicado em
+    09/12/2026<br>
+    Fontes: Meta Ads API (Graph v21.0, conta act_746137414111847, campanha 127
+    <code>120251458620640261</code>) para investimento, impress&otilde;es, alcance, frequ&ecirc;ncia, CPM,
+    CTR, visitas na p&aacute;gina e reten&ccedil;&atilde;o de v&iacute;deo; planilha
+    "Lan&ccedil;amento - Clailton", aba <b>Leads FB</b>, para os cadastros, atribu&iacute;dos por
+    utm_content (p&uacute;blico) e utm_term (an&uacute;ncio); aba
+    "Lan&ccedil;amento - Clailton" da planilha Marketing - Legacy Educa&ccedil;&atilde;o para a s&eacute;rie
+    di&aacute;ria; Banco de an&uacute;ncios, aba Nomenclatura, para o nome de cada pe&ccedil;a; tamanho dos
+    p&uacute;blicos lido na API no dia. Todas lidas em 09/12/2026.<br>
+    Recorte: somente a campanha 127 do lan&ccedil;amento do Clailton, que tem verba pr&oacute;pria. As
+    campanhas 105, 125 e 128 do Legado ficam fora e t&ecirc;m p&aacute;gina pr&oacute;pria. Convers&atilde;o
+    da p&aacute;gina = cadastros dividido por visitas na p&aacute;gina (landing_page_view), que &eacute;
+    medida de p&aacute;gina e n&atilde;o de clique. <b>Este lan&ccedil;amento n&atilde;o tem meta de
+    inscritos nem de CPL</b> (Paim, 01/12/2026), ent&atilde;o nenhuma c&eacute;lula compara com meta.
+    Nenhum dado pessoal de cadastrado foi lido: s&oacute; data, p&uacute;blico e an&uacute;ncio, sempre
+    agregados.
+  </div>
+  <div>Produzido pela Aiyka<br>Marketing &middot; Tr&aacute;fego Pago</div>
+</div>
+
+</div>
+</body>
+</html>
