@@ -91,8 +91,14 @@ h2{font-size:25px;font-weight:700}
 .f-conv .rate{font-weight:700;color:var(--text);font-size:15px}
 .callout{display:flex;gap:14px;align-items:flex-start;border-radius:12px;padding:16px 18px;
  background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.3)}
+.callout.ok{background:rgba(34,197,94,.07);border-color:rgba(34,197,94,.32)}
+.callout>div{min-width:0}
+.warn>div{min-width:0}
+.callout p,.warn p{margin:6px 0 0}
+.callout p:first-of-type,.warn p:first-of-type{margin-top:4px}
 .callout.ok{background:rgba(34,197,94,.07);border-color:rgba(34,197,94,.3)}
-.callout b{font-family:var(--display);font-size:16px;display:block;margin-bottom:2px}
+.callout>div>b{font-family:var(--display);font-size:16px;display:block;margin-bottom:2px}
+.callout p b{font-family:inherit;font-size:inherit;display:inline}
 .callout p{margin:0;color:var(--text2);font-size:14px}
 .camps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .camp h3{font-size:19px;font-weight:700}
@@ -124,7 +130,8 @@ table.tb tr.soma td:first-child{color:var(--text)}
 .anom{display:flex;flex-direction:column;gap:10px}
 .anom .row{display:flex;gap:13px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}
 .anom .row:last-child{border-bottom:0}
-.anom .row b{font-family:var(--display);font-size:15.5px;display:block}
+.anom .row>div>b{font-family:var(--display);font-size:15.5px;display:block}
+.anom .row p b{font-family:inherit;font-size:inherit;display:inline}
 .anom .row p{margin:2px 0 0;color:var(--text2);font-size:14px}
 .note{font-size:12.5px;color:var(--text3);line-height:1.6}
 .interno{display:flex;gap:13px;align-items:flex-start;border-radius:12px;padding:15px 18px;
@@ -134,7 +141,8 @@ footer{color:var(--text3);font-size:13px;display:flex;flex-direction:column;gap:
 
 .warn{display:flex;gap:14px;align-items:flex-start;border-radius:14px;padding:18px 20px;
  background:rgba(245,158,11,.10);border:1px solid rgba(245,158,11,.42)}
-.warn b{font-family:var(--display);font-size:17px;display:block;margin-bottom:3px}
+.warn>div>b{font-family:var(--display);font-size:17px;display:block;margin-bottom:3px}
+.warn p b{font-family:inherit;font-size:inherit;display:inline}
 .warn p{margin:0;color:var(--text2);font-size:14px}
 .up{color:var(--red);font-weight:700}
 .down{color:var(--green);font-weight:700}
@@ -387,7 +395,8 @@ viewBox="0 0 10330.57 2236.74"
     </tbody>
   </table>
   </div>
-  <div class="note">
+  <div class="callout ok">
+    <span>&#10003;</span>
     <div><b>A proje&ccedil;&atilde;o cabe nos R$ 45.000, pelo plano de dois ritmos</b>
     <p>O plano de dezembro &eacute; investimento forte at&eacute; 17/12 e m&atilde;o leve de 18 a 31,
     para fechar nos R$ 45.000 sem pausar campanha e sem perder intelig&ecirc;ncia. Com
@@ -413,7 +422,7 @@ viewBox="0 0 10330.57 2236.74"
 <section>
   <div class="sec-head">
     <div class="label">Checagem obrigat&oacute;ria</div>
-    <h2>O que saiu do padr&atilde;o em 105, 125 e 128</h2>
+    <h2>O que saiu do padr&atilde;o em 105 e 128</h2>
     <p>Custo disparando contra a pr&oacute;pria m&eacute;dia, queda brusca de CTR, lead sem UTM e
     concentra&ccedil;&atilde;o de verba em um &uacute;nico an&uacute;ncio.</p>
   </div>
