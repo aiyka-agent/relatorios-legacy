@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Análise Diária · 10/12/2026 · Legacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;
+--bg:#010816;--bg2:#0A1A2E;--surface:#050F24;--head:#10223D;--line:rgba(255,255,255,0.10);
+--text:#FFFFFF;--text2:#A9B4C8;--text3:#8C98AF;--faint:#6B7890;
+--brand:#4185F4;--brand-deep:#135ECB;--brand-light:#609CF6;
+--green:#22C55E;--amber:#F59E0B;--red:#F04545;
+--display:'Urbanist','Segoe UI',system-ui,sans-serif;--body:'Red Hat Display','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:linear-gradient(135deg,#010816 0%,#011126 55%,#0A1A2E 100%);background-attachment:fixed;
+ color:var(--text);font-family:var(--body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.beams{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+ linear-gradient(118deg,transparent 0 38%,rgba(65,133,244,.05) 38% 44%,transparent 44% 100%),
+ radial-gradient(ellipse at 85% 0%,rgba(65,133,244,.12),transparent 55%)}
+.page{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 16px 64px;
+ display:flex;flex-direction:column;gap:42px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.num{font-variant-numeric:tabular-nums}
+.label{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-light)}
+.muted{color:var(--text3)}
+.back{display:inline-block;color:var(--text3);font-size:13px;text-decoration:none;margin-bottom:4px}
+.back:hover{color:var(--brand-light)}
+header{display:flex;flex-direction:column;gap:20px}
+.logo svg{height:36px;width:auto;display:block;max-width:100%}
+.title-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+h1{font-size:clamp(28px,5vw,44px);font-weight:800;line-height:1.05}
+.sub{color:var(--text2);font-size:15px;margin-top:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:12px;
+ font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--brand);color:#fff}
+.verdict{border:1px solid rgba(65,133,244,.5);border-radius:16px;
+ background:linear-gradient(135deg,rgba(19,94,203,.22),rgba(5,15,36,.9));box-shadow:0 0 24px rgba(65,133,244,.22);
+ padding:22px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.verdict .v{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;margin-top:6px}
+.dot.g{background:var(--green);box-shadow:0 0 10px rgba(34,197,94,.6)}
+.dot.a{background:var(--amber);box-shadow:0 0 10px rgba(245,158,11,.6)}
+.dot.r{background:var(--red);box-shadow:0 0 10px rgba(240,69,69,.6)}
+.verdict b{font-family:var(--display);font-size:18px;display:block;line-height:1.2}
+.verdict span{color:var(--text2);font-size:14px}
+section{display:flex;flex-direction:column;gap:18px}
+.sec-head{display:flex;flex-direction:column;gap:6px}
+h2{font-size:25px;font-weight:700}
+.sec-head p{margin:0;color:var(--text2);max-width:70ch}
+.card{background:rgba(5,15,36,.85);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pace-legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--text3)}
+.pace-legend i{display:inline-block;vertical-align:middle;margin-right:6px}
+.lg-fill{width:18px;height:8px;border-radius:4px;background:var(--brand)}
+.lg-tick{width:2px;height:14px;background:#fff}
+.pace{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.pace .card{display:flex;flex-direction:column;gap:12px}
+.pace-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pace-name{font-weight:600;color:var(--text2);font-size:14px}
+.chip{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.g{color:var(--green);background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3)}
+.chip.a{color:var(--amber);background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3)}
+.chip.r{color:var(--red);background:rgba(240,69,69,.1);border:1px solid rgba(240,69,69,.3)}
+.chip.n{color:var(--text2);background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.big{font-family:var(--display);font-weight:800;font-size:34px;line-height:1}
+.big small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--text3);margin-left:6px}
+.track{position:relative;height:12px;border-radius:6px;background:rgba(255,255,255,.07)}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--brand-deep),var(--brand))}
+.fill.over{background:linear-gradient(90deg,var(--brand),var(--brand-light))}
+.tick{position:absolute;top:-5px;bottom:-5px;width:2px;background:#fff;border-radius:1px}
+.pace-foot{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--text3);flex-wrap:wrap}
+.pace-foot b{color:var(--text);font-weight:600}
+.cmp{display:flex;flex-direction:column;gap:10px}
+.cmp-row{display:grid;grid-template-columns:104px minmax(0,1fr) 84px;align-items:center;gap:12px;font-size:14px}
+.cmp-row .bar{height:22px;border-radius:6px}
+.cmp-row .val{text-align:right;font-weight:700}
+.funnel{display:flex;flex-direction:column}
+.f-step{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;align-items:center}
+.f-name{font-weight:600;color:var(--text2)}
+.f-bar-wrap{min-width:0}
+.f-bar{height:44px;border-radius:10px;display:flex;align-items:center;padding:0 16px;
+ background:linear-gradient(90deg,var(--brand-deep),var(--brand));font-family:var(--display);font-weight:800;font-size:21px;min-width:62px}
+.f-bar.zero{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);color:var(--text3)}
+.f-conv{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:8px 0}
+.f-conv .arrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13.5px;color:var(--text3);
+ padding-left:14px;border-left:2px solid rgba(65,133,244,.35);margin-left:14px}
+.f-conv .rate{font-weight:700;color:var(--text);font-size:15px}
+.callout{display:flex;gap:14px;align-items:flex-start;border-radius:12px;padding:16px 18px;
+ background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.3)}
+.callout.ok{background:rgba(34,197,94,.07);border-color:rgba(34,197,94,.32)}
+.callout>div{min-width:0}
+.warn>div{min-width:0}
+.callout p,.warn p{margin:6px 0 0}
+.callout p:first-of-type,.warn p:first-of-type{margin-top:4px}
+.callout.ok{background:rgba(34,197,94,.07);border-color:rgba(34,197,94,.3)}
+.callout>div>b{font-family:var(--display);font-size:16px;display:block;margin-bottom:2px}
+.callout p b{font-family:inherit;font-size:inherit;display:inline}
+.callout p{margin:0;color:var(--text2);font-size:14px}
+.camps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.camp h3{font-size:19px;font-weight:700}
+.camp .tag{color:var(--text3);font-size:13px;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px;margin-top:16px}
+.stat .k{font-size:12px;color:var(--text3)}
+.stat .v{font-family:var(--display);font-weight:700;font-size:21px}
+.camp-note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--text2)}
+.tablewrap{overflow-x:auto;max-width:100%}
+table.tb{width:100%;border-collapse:separate;border-spacing:0;min-width:620px;font-size:14px}
+table.tb th{text-align:right;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);
+ background:var(--head);padding:10px 12px;font-weight:700;white-space:nowrap}
+table.tb th:first-child{text-align:left;border-radius:10px 0 0 10px}
+table.tb th:last-child{border-radius:0 10px 10px 0}
+table.tb td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.tb td:first-child{text-align:left;color:var(--text2);font-weight:600;white-space:normal}
+table.tb tr.soma td{background:rgba(65,133,244,.08);font-weight:700;color:var(--text)}
+table.tb tr.soma td:first-child{color:var(--text)}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.act{display:flex;gap:16px;align-items:flex-start}
+.act .n{font-family:var(--display);font-weight:800;font-size:29px;line-height:1;flex:none;width:34px}
+.act .n.r{color:var(--red)}.act .n.a{color:var(--amber)}.act .n.b{color:var(--brand-light)}
+.act .when{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.act h3{font-size:16.5px;font-weight:700;margin:3px 0 6px}
+.act p{margin:0;color:var(--text2);font-size:14px}
+.band{border-radius:10px;padding:11px 16px;text-align:center;
+ background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+ font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.anom{display:flex;flex-direction:column;gap:10px}
+.anom .row{display:flex;gap:13px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}
+.anom .row:last-child{border-bottom:0}
+.anom .row>div>b{font-family:var(--display);font-size:15.5px;display:block}
+.anom .row p b{font-family:inherit;font-size:inherit;display:inline}
+.anom .row p{margin:2px 0 0;color:var(--text2);font-size:14px}
+.note{font-size:12.5px;color:var(--text3);line-height:1.6}
+.interno{display:flex;gap:13px;align-items:flex-start;border-radius:12px;padding:15px 18px;
+ background:rgba(240,69,69,.07);border:1px solid rgba(240,69,69,.26);color:#F0A0A0;font-size:13px;line-height:1.6}
+.interno b{color:#F08585}
+footer{color:var(--text3);font-size:13px;display:flex;flex-direction:column;gap:6px}
+
+.warn{display:flex;gap:14px;align-items:flex-start;border-radius:14px;padding:18px 20px;
+ background:rgba(245,158,11,.10);border:1px solid rgba(245,158,11,.42)}
+.warn>div>b{font-family:var(--display);font-size:17px;display:block;margin-bottom:3px}
+.warn p b{font-family:inherit;font-size:inherit;display:inline}
+.warn p{margin:0;color:var(--text2);font-size:14px}
+.up{color:var(--red);font-weight:700}
+.down{color:var(--green);font-weight:700}
+.flat{color:var(--text2);font-weight:700}
+.vol{color:var(--text);font-weight:700}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.kpi .card{display:flex;flex-direction:column;gap:9px}
+.kpi .sp{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.kpi .bd{display:flex;gap:16px;font-size:13px;color:var(--text3);flex-wrap:wrap}
+.kpi .bd b{color:var(--text2);font-weight:600}
+@media screen and (max-width:760px){
+ .verdict,.camps,.actions{grid-template-columns:1fr}
+ .f-step,.f-conv{grid-template-columns:62px minmax(0,1fr);gap:10px}
+ .f-bar{font-size:17px;height:38px}
+ .cmp-row{grid-template-columns:78px minmax(0,1fr) 72px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .page{padding:22px 14px 48px;gap:34px}
+ h2{font-size:21px}
+}
+</style>
+</head>
+<body>
+<div class="beams" aria-hidden="true"></div>
+<div class="page">
+
+<header>
+  <a class="back" href="../">&larr; Todos os relat&oacute;rios</a>
+<div class="logo"><svg role="img" aria-label="Legacy Executoria" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 10330.57 2236.74"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil2 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:url(#id0);fill-rule:nonzero}
+    .fil0 {fill:url(#id1);fill-rule:nonzero}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="-0" y1="2209.34" x2="2343.59" y2="2335.91">
+   <stop offset="0" style="stop-opacity:1; stop-color:#4273BD"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#609CF6"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="0" y1="2209.34" x2="2343.59" y2="2335.91">
+  </linearGradient>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_828973680">
+   <polygon class="fil0" points="2874.75,2236.73 1319.62,2236.73 1458.89,1995.12 2442.01,1995.12 2008.7,1244.44 1950.43,1144.02 1862.79,992.02 1845.87,962.33 1436.69,253.84 1583.44,0 2097.19,889.91 2156.02,992.02 2735.52,1995.12 "/>
+   <polygon class="fil1" points="713.21,1506.88 431.36,1995.12 1249.42,1995.12 1109.92,2236.73 -0,2236.73 1290.78,1.11 1436.69,253.84 864.67,1244.44 1682.74,1244.44 1531.27,1506.88 "/>
+  </g>
+  <path class="fil2" d="M3149.62 1135.01l0 -774.16 77.41 0 0 696.75 355.56 0 0 77.41 -432.97 0zm554.63 0l0 -774.16 471.13 0 0 77.42 -393.72 0 0 243.31 325.7 0 0 77.41 -325.7 0 0 298.61 393.72 0 0 77.41 -471.13 0zm940.6 14.38c-53.08,0 -102.67,-10.51 -148.93,-31.34 -46.26,-20.83 -86.82,-49.77 -121.47,-86.82 -34.65,-37.05 -61.75,-79.81 -81.29,-128.29 -19.54,-48.48 -29.31,-100.27 -29.31,-155.57 0,-56.41 10.14,-108.94 30.41,-157.6 20.27,-48.66 48.11,-91.24 83.5,-127.55 35.39,-36.31 76.12,-64.51 122.02,-84.79 45.89,-20.28 94.56,-30.41 146.17,-30.41 59.35,0 115.57,13.82 168.47,41.47 52.9,27.65 97.69,66.91 134.55,117.78l-69.12 37.6c-29.5,-38.7 -64.88,-68.38 -106.36,-89.03 -41.47,-20.64 -84.23,-30.97 -128.11,-30.97 -41.66,0 -80.73,8.3 -117.41,25.07 -36.68,16.78 -69.12,40.18 -97.14,70.04 -28.02,29.86 -49.95,64.33 -65.8,103.41 -15.85,39.07 -23.78,81.1 -23.78,126.08 0,44.6 7.93,86.45 23.78,125.52 15.85,39.08 37.79,73.36 65.62,103.04 27.83,29.68 60.09,52.9 96.95,69.68 36.87,16.77 76.31,25.25 118.34,25.25 34.65,0 67.65,-6.08 98.8,-18.06 31.15,-11.98 59.54,-28.75 85.34,-50.51 25.8,-21.75 47.74,-47.18 65.62,-76.31 17.88,-29.12 30.78,-60.83 38.89,-95.11l-209.02 0 0 -70.23 299.16 0c-1.11,53.45 -11.8,103.59 -32.07,150.41 -20.28,46.82 -47.74,87.92 -82.58,123.5 -34.84,35.58 -74.84,63.41 -120,83.5 -45.16,20.09 -93.64,30.23 -145.25,30.23zm705.59 -788.53l96.22 0 282.01 774.16 -82.39 0 -60.27 -165.89 -374.36 0 -60.27 165.89 -82.39 0 281.46 -774.16zm-110.59 530.85l317.4 0 -158.7 -435.74 -158.7 435.74zm913.5 257.68c-52.35,0 -101.56,-10.51 -147.64,-31.34 -46.08,-20.83 -86.45,-49.58 -121.28,-86.26 -34.84,-36.68 -62.12,-79.26 -81.84,-127.92 -19.73,-48.66 -29.68,-100.64 -29.68,-155.94 0,-55.3 9.95,-107.28 29.68,-155.94 19.72,-48.66 47,-91.42 81.84,-128.11 34.84,-36.68 75.2,-65.44 121.28,-86.26 46.08,-20.83 95.3,-31.15 147.64,-31.15 62.67,0 120.36,14.56 173.08,43.68 52.72,29.12 96.4,67.83 131.05,116.12l-68.57 37.05c-27.28,-36.5 -61.75,-65.62 -103.59,-87.18 -41.84,-21.56 -85.89,-32.26 -131.98,-32.26 -42.39,0 -81.84,8.48 -118.52,25.62 -36.68,17.14 -68.94,40.74 -96.59,70.6 -27.65,29.86 -49.21,64.33 -64.7,103.41 -15.48,39.07 -23.22,80.55 -23.22,124.42 0,44.6 7.93,86.45 23.59,125.52 15.67,39.07 37.42,73.54 65.25,103.4 27.83,29.86 60.09,53.08 96.77,69.86 36.68,16.77 75.76,25.25 117.41,25.25 47.93,0 92.53,-11.06 133.64,-32.99 41.1,-21.93 75.02,-50.5 101.93,-85.89l68.57 37.05c-34.65,48.29 -78.34,86.82 -131.05,115.75 -52.72,28.93 -110.41,43.5 -173.08,43.5zm889.18 -788.53l91.24 0 -261 423.57 0 350.58 -77.42 0 0 -350.58 -260.45 -423.57 91.24 0 207.92 338.97 208.47 -338.97z"/>
+  <path class="fil2" d="M3117.62 2221.57l0 -816.6 520.29 0 0 174.99 -345.3 0 0 116.66 265.98 0 0 174.99 -265.98 0 0 174.99 345.3 0 0 174.99 -520.29 0zm613.62 0l298.64 -410.64 -295.15 -405.97 215.82 0 187.82 257.81 187.82 -257.81 215.81 0 -295.14 405.97 298.64 410.64 -216.99 0 -190.15 -261.32 -190.15 261.32 -216.98 0zm919.27 0l0 -816.6 520.3 0 0 174.99 -345.31 0 0 116.66 265.98 0 0 174.99 -265.98 0 0 174.99 345.31 0 0 174.99 -520.3 0zm1026.58 15.17c-55.22,0 -107.13,-11.08 -155.73,-33.05 -48.61,-21.97 -91.19,-52.3 -127.93,-91.19 -36.75,-38.89 -65.53,-83.99 -86.33,-135.13 -20.8,-51.13 -31.3,-105.77 -31.3,-164.1 0,-58.72 10.5,-113.74 31.3,-164.88 20.8,-51.13 49.58,-96.05 86.33,-134.74 36.75,-38.69 79.33,-69.02 127.93,-90.99 48.6,-21.97 100.51,-32.86 155.73,-32.86 66.11,0 126.96,15.17 182.57,45.69 55.61,30.53 101.69,71.35 138.24,122.3l-156.32 83.99c-20.22,-23.33 -44.52,-41.99 -72.91,-55.99 -28.39,-14 -58.91,-21 -91.58,-21 -31.11,0 -60.27,6.42 -87.69,19.25 -27.41,12.83 -51.52,30.53 -72.32,53.28 -20.81,22.75 -37.14,49.19 -48.8,79.13 -11.67,29.94 -17.5,62.22 -17.5,96.83 0,34.22 5.83,66.3 17.5,96.24 11.67,29.94 28,56.19 48.8,78.94 20.8,22.75 44.91,40.64 72.32,53.66 27.41,13.03 56.58,19.64 87.69,19.64 32.67,0 63.19,-7.19 91.58,-21.39 28.39,-14.19 52.69,-33.05 72.91,-56.77l156.32 85.16c-36.55,50.55 -82.63,91.19 -138.24,121.91 -55.61,30.72 -116.46,46.08 -182.57,46.08zm781.61 0c-65.33,0 -122.88,-15.94 -172.85,-47.83 -49.97,-31.89 -89.05,-74.86 -117.24,-128.72 -28.19,-53.85 -42.38,-113.55 -42.38,-179.26l0 -475.96 174.99 0 0 475.96c0,33.06 6.22,63.19 18.66,90.6 12.45,27.41 30.52,49.38 54.05,65.72 23.53,16.33 51.72,24.5 84.77,24.5 33.44,0 61.83,-8.16 85.16,-24.31 23.33,-16.14 41.02,-37.91 53.08,-65.32 12.06,-27.41 18.08,-57.75 18.08,-91.19l0 -475.96 174.99 0 0 475.96c0,49.38 -7.97,95.47 -23.92,138.44 -15.94,42.97 -38.69,80.88 -68.25,113.55 -29.55,32.66 -64.55,58.14 -104.99,76.41 -40.44,18.28 -85.16,27.41 -134.16,27.41zm1089.59 -831.77l0 174.99 -233.31 0 0 641.62 -174.99 0 0 -641.62 -233.31 0 0 -174.99 641.62 0zm449.13 831.77c-55.22,0 -107.13,-11.08 -155.74,-33.05 -48.61,-21.97 -91.38,-52.3 -128.32,-91.19 -36.94,-38.89 -65.91,-83.99 -86.91,-135.13 -21,-51.13 -31.49,-105.77 -31.49,-164.1 0,-58.33 10.5,-113.16 31.49,-164.3 21,-51.13 49.97,-96.05 86.91,-134.93 36.94,-38.89 79.71,-69.41 128.32,-91.38 48.61,-21.97 100.52,-32.86 155.74,-32.86 55.61,0 107.71,10.89 156.32,32.86 48.61,21.97 91.38,52.49 128.32,91.38 36.94,38.89 65.91,83.8 86.71,134.93 20.81,51.14 31.11,105.97 31.11,164.3 0,58.33 -10.3,112.96 -31.11,164.1 -20.8,51.13 -49.77,96.24 -86.71,135.13 -36.94,38.89 -79.72,69.22 -128.32,91.19 -48.61,21.97 -100.72,33.05 -156.32,33.05zm0 -174.99c31.11,0 60.47,-6.61 87.88,-19.64 27.41,-13.02 51.52,-30.91 72.52,-53.66 21,-22.75 37.53,-49 49.38,-78.94 11.86,-29.94 17.69,-62.02 17.69,-96.24 0,-34.22 -5.83,-66.3 -17.69,-96.24 -11.86,-29.94 -28.39,-56.39 -49.38,-79.13 -21,-22.75 -45.11,-40.63 -72.52,-53.66 -27.41,-13.03 -56.77,-19.44 -87.88,-19.44 -31.11,0 -60.27,6.42 -87.69,19.44 -27.41,13.03 -51.72,30.91 -72.72,53.66 -21,22.75 -37.33,49.19 -49.19,79.13 -11.86,29.94 -17.89,62.02 -17.89,96.24 0,34.22 6.03,66.3 17.89,96.24 11.86,29.94 28.19,56.19 49.19,78.94 21,22.75 45.3,40.64 72.72,53.66 27.41,13.03 56.58,19.64 87.69,19.64zm501.63 159.82l0 -816.6 332.47 0c44.72,0 85.16,11.28 121.33,33.83 36.16,22.55 64.94,52.69 86.13,90.6 21.19,37.91 31.69,79.72 31.69,125.21 0,35 -5.83,67.47 -17.5,97.6 -11.67,30.14 -28.19,56.78 -49.77,79.91 -21.58,23.13 -47.05,41.8 -76.22,55.8l193.65 333.64 -201.82 0 -184.32 -317.31 -60.66 0 0 317.31 -174.99 0zm174.99 -492.3l136.49 0c15.55,0 29.75,-4.08 42.58,-12.06 12.83,-7.97 23.14,-18.47 30.92,-31.69 7.78,-13.22 11.66,-27.8 11.66,-43.75 0,-15.94 -3.89,-30.52 -11.66,-43.74 -7.78,-13.22 -18.08,-23.92 -30.92,-31.89 -12.83,-7.97 -27.03,-11.86 -42.58,-11.86l-136.49 0 0 174.99zm557.62 492.3l0 -816.6 174.99 0 0 816.6 -174.99 0zm605.46 -816.6l197.15 0 296.31 816.6 -185.49 0 -46.66 -128.32 -325.47 0 -46.66 128.32 -185.48 0 296.31 -816.6zm0 513.29l197.15 0 -99.15 -270.65 -98 270.65z"/>
+ </g>
+</svg>
+</div>
+  <div class="title-row">
+    <div>
+      <div class="label">Inbound Legado &middot; campanhas 105 e 128 &middot; m&iacute;dia paga</div>
+      <h1>An&aacute;lise Di&aacute;ria &middot; 10/12/2026</h1>
+      <div class="sub">Acompanhamento do dia &middot; quinta-feira 10/12/2026, 00:00 &agrave;s 23:59 (fuso America/Sao_Paulo)</div>
+    </div>
+    <span class="pill">Meta Ads + Pipedrive + BP 2026</span>
+  </div>
+</header>
+
+<div class="verdict" role="list">
+  <div class="v" role="listitem"><i class="dot g"></i><div><b>Topo no melhor n&iacute;vel do m&ecirc;s: 39 MQL com CPMQL de R$ 49,27</b><span>269% da meta di&aacute;ria de MQL da BP e CPMQL <span class="down num">50,7%</span> abaixo dos R$ 100 planejados. Gastamos menos que no dia anterior e geramos mais MQL.</span></div></div>
+  <div class="v" role="listitem"><i class="dot g"></i><div><b>Fundo de funil acima da meta: 11 reuni&otilde;es marcadas</b><span>Contra 2,90 por dia na meta da BP. Custo por agendamento de R$ 174,68, 65,1% abaixo dos R$ 500 da meta. A 105 entrou com 9 das 11.</span></div></div>
+  <div class="v" role="listitem"><i class="dot a"></i><div><b>Dois pontos de aten&ccedil;&atilde;o: a fila da 128 e a proje&ccedil;&atilde;o de verba</b><span>A 128 soma 92 MQL em quatro dias, com 6 agendamentos e 3 reuni&otilde;es realizadas. E a proje&ccedil;&atilde;o de fechamento do m&ecirc;s bate R$ 46.871,49, R$ 1.871,49 acima do provisionado.</span></div></div>
+</div>
+
+<div class="band">MQL mais barato do m&ecirc;s &middot; fundo acima da meta &middot; verba projetada acima do provisionado</div>
+
+<section>
+  <div class="sec-head">
+    <div class="label">Resultado do dia</div>
+    <h2>Quinta-feira 10/12 contra a meta di&aacute;ria da BP</h2>
+    <p>Meta di&aacute;ria &eacute; o planejado de dezembro da BP dividido por 31 dias. Uma m&eacute;trica por bloco.</p>
+  </div>
+  <div class="kpi">
+    <div class="card">
+      <div class="sp"><span class="pace-name">Investimento</span><span class="chip n">132% da meta di&aacute;ria</span></div>
+      <div class="big num">R$ 1.921,53</div>
+      <div class="bd"><span>Meta di&aacute;ria da BP: <b>R$ 1.451,61</b></span><span>Plano de verba do dia: <b>R$ 2.066,00</b></span><span>Varia&ccedil;&atilde;o contra o plano: <b>-7,0%</b></span></div>
+    </div>
+    <div class="card">
+      <div class="sp"><span class="pace-name">Leads</span><span class="chip n">Volume</span></div>
+      <div class="big num">56</div>
+      <div class="bd"><span>M&eacute;dia de 7 dias, 105 mais o slot: <b>42,71</b></span><span>Varia&ccedil;&atilde;o: <b>+31,1%</b></span></div>
+    </div>
+    <div class="card">
+      <div class="sp"><span class="pace-name">CPL</span><span class="chip g">33,8% abaixo</span></div>
+      <div class="big num">R$ 34,31</div>
+      <div class="bd"><span>M&eacute;dia de 7 dias: <b>R$ 51,86</b></span><span>Sem planejado na BP: <b>refer&ecirc;ncia interna</b></span></div>
+    </div>
+    <div class="card">
+      <div class="sp"><span class="pace-name">MQL</span><span class="chip g">269% da meta</span></div>
+      <div class="big num">39</div>
+      <div class="bd"><span>Meta di&aacute;ria da BP: <b>14,52</b></span><span>M&eacute;dia de 7 dias: <b>24,00</b></span></div>
+    </div>
+    <div class="card">
+      <div class="sp"><span class="pace-name">CPMQL</span><span class="chip g">50,7% abaixo</span></div>
+      <div class="big num">R$ 49,27</div>
+      <div class="bd"><span>Meta da BP: <b>R$ 100,00</b></span><span>M&eacute;dia de 7 dias: <b>R$ 92,29</b></span></div>
+    </div>
+    <div class="card">
+      <div class="sp"><span class="pace-name">Custo por agendamento</span><span class="chip g">65,1% abaixo</span></div>
+      <div class="big num">R$ 174,68</div>
+      <div class="bd"><span>Meta da BP: <b>R$ 500,00</b></span><span>RM no dia: <b>11</b></span></div>
+    </div>
+  </div>
+  <p class="note">Investimento, impress&otilde;es, cliques, CTR e CPM da API da Meta. Leads e MQL contados lead a lead nas
+  planilhas de formul&aacute;rio, porque a linha de 10/12 da planilha de m&iacute;dia, fonte oficial de MQL pela regra
+  R-015, ainda estava vazia na leitura de hoje. A linha Leads da BP de dezembro n&atilde;o tem planejado, ent&atilde;o a
+  refer&ecirc;ncia de leads e de CPL &eacute; a m&eacute;dia interna dos 7 dias anteriores, 03 a 09/12, apurada na planilha de
+  m&iacute;dia. Custo por agendamento &eacute; investimento do dia dividido pelas reuni&otilde;es marcadas no dia.</p>
+</section>
+
+<div class="band">Campanha por campanha</div>
+
+<section>
+  <div class="sec-head">
+    <div class="label">105 e 128</div>
+    <h2>A 128 puxou o topo e a 105 puxou o fundo</h2>
+    <p>Dia 10/12 inteiro, cada campanha com a sua r&eacute;gua de MQL.</p>
+  </div>
+  <div class="tablewrap">
+  <table class="tb">
+    <thead><tr><th>M&eacute;trica</th><th>105 Legado</th><th>128 Plano 2027</th><th>Soma</th></tr></thead>
+    <tbody>
+      <tr><td>Investimento</td><td class="num">R$ 1.235,48</td><td class="num">R$ 686,05</td><td class="num">R$ 1.921,53</td></tr>
+      <tr><td>Participa&ccedil;&atilde;o na verba</td><td class="num">64,3%</td><td class="num">35,7%</td><td class="num">100,0%</td></tr>
+      <tr><td>Leads</td><td class="num">16</td><td class="num">40</td><td class="num">56</td></tr>
+      <tr><td>CPL</td><td class="num">R$ 77,22</td><td class="num">R$ 17,15</td><td class="num">R$ 34,31</td></tr>
+      <tr><td>MQL</td><td class="num">11</td><td class="num">28</td><td class="num">39</td></tr>
+      <tr><td>CPMQL</td><td class="num">R$ 112,32</td><td class="num">R$ 24,50</td><td class="num">R$ 49,27</td></tr>
+      <tr><td>Lead &rsaquo; MQL</td><td class="num">68,8%</td><td class="num">70,0%</td><td class="num">69,6%</td></tr>
+      <tr><td>Reuni&otilde;es marcadas</td><td class="num">9</td><td class="num">2</td><td class="num">11</td></tr>
+      <tr><td>Custo por agendamento</td><td class="num">R$ 137,28</td><td class="num">R$ 343,02</td><td class="num">R$ 174,68</td></tr>
+      <tr><td>Reuni&otilde;es realizadas</td><td class="num">2</td><td class="num">1</td><td class="num">3</td></tr>
+      <tr><td>Vendas</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+      <tr><td>CPM</td><td class="num">R$ 85,80</td><td class="num">R$ 64,91</td><td class="num">R$ 77,36</td></tr>
+      <tr class="soma"><td>CTR</td><td class="num">1,60%</td><td class="num">2,27%</td><td class="num">1,88%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="camps">
+    <div class="card camp">
+      <h3>105 Legado</h3>
+      <div class="tag">Ativa, R$ 1.235,48 no dia</div>
+      <div class="camp-note">Gastou 11,1% menos que a pr&oacute;pria m&eacute;dia de 7 dias e entregou mais: 16 leads contra
+      14,43 por dia, alta de 10,9%, e 11 MQL contra 9,43, alta de 16,7%. O CPMQL caiu para R$ 112,32, 23,8% abaixo da
+      pr&oacute;pria m&eacute;dia de R$ 147,47, ainda 12,3% acima dos R$ 100 da BP. A qualifica&ccedil;&atilde;o melhorou:
+      68,8% de Lead para MQL contra 65,3% na m&eacute;dia de 7 dias, alta de 3,4 p.p., ent&atilde;o o ganho veio de perfil,
+      n&atilde;o s&oacute; de volume. &Eacute; ela que sustenta o fundo: 9 das 11 reuni&otilde;es marcadas do dia, a
+      R$ 137,28 por agendamento. O CPM de R$ 85,80 segue 12,2% acima dos R$ 76,49 da m&eacute;dia de 14 dias, quarto dia
+      fora da faixa, mas recuou contra os R$ 88,49 de ontem.</div>
+    </div>
+    <div class="card camp">
+      <h3>128 Plano 2027</h3>
+      <div class="tag">Ativa, R$ 686,05 no dia</div>
+      <div class="camp-note">Quarto dia cheio e o melhor de todos no topo: 40 leads, 28 MQL e CPMQL de R$ 24,50, que
+      &eacute; 56,7% abaixo dos R$ 56,58 do slot na m&eacute;dia de 7 dias e 75,5% abaixo dos R$ 100 da BP. CPM de
+      R$ 64,91, o mais barato da conta e o quarto dia seguido em queda, com CTR de 2,27%, o mais alto. O gargalo
+      continua na sa&iacute;da: 28 MQL no dia e 2 agendamentos, passagem de 7,1% contra os 20% da BP. No acumulado de
+      quatro dias s&atilde;o 92 MQL, 6 agendamentos e 3 reuni&otilde;es realizadas. Barato no topo sem vaz&atilde;o no
+      fundo acumula estoque, n&atilde;o faturamento.</div>
+    </div>
+  </div>
+  <p class="note">R&eacute;gua de MQL por faixa de faturamento declarada no formul&aacute;rio: a 105 conta da faixa
+  De 71 mil &agrave; 100 mil para cima e a 128 da faixa De 51 mil &agrave; 70 mil para cima, porque a 128 herdou a
+  r&eacute;gua da Black junto com o slot de verba, conforme o Paim definiu em 09/12/2026. Reuni&otilde;es e vendas do
+  Pipedrive, por entrada na etapa no dia, com a campanha lida no utm_campaign do neg&oacute;cio.</p>
+</section>
+
+<div class="band">Funil e taxas de convers&atilde;o</div>
+
+<section>
+  <div class="sec-head">
+    <div class="label">Lead at&eacute; venda</div>
+    <h2>Onde o funil ganhou e onde perdeu no dia</h2>
+    <p>Etapas contadas por entrada na etapa no per&iacute;odo, nunca pela etapa atual nem pela data de ganho.</p>
+  </div>
+  <div class="tablewrap">
+  <table class="tb">
+    <thead><tr><th>Etapa</th><th>105</th><th>128</th><th>Outras</th><th>Total do dia</th></tr></thead>
+    <tbody>
+      <tr><td>Lead</td><td class="num">16</td><td class="num">40</td><td class="num">0</td><td class="num">56</td></tr>
+      <tr><td>MQL</td><td class="num">11</td><td class="num">28</td><td class="num">0</td><td class="num">39</td></tr>
+      <tr><td>Reuni&atilde;o marcada</td><td class="num">9</td><td class="num">2</td><td class="num">0</td><td class="num">11</td></tr>
+      <tr><td>Reuni&atilde;o realizada</td><td class="num">2</td><td class="num">1</td><td class="num">2</td><td class="num">5</td></tr>
+      <tr class="soma"><td>Venda</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tablewrap" style="margin-top:14px">
+  <table class="tb">
+    <thead><tr><th>Taxa entre etapas</th><th>Realizado</th><th>Refer&ecirc;ncia</th><th>Origem da refer&ecirc;ncia</th><th>Varia&ccedil;&atilde;o</th></tr></thead>
+    <tbody>
+      <tr><td>Lead &rsaquo; MQL</td><td class="num">69,6%</td><td class="num">56,2%</td><td>M&eacute;dia dos 7 dias anteriores, refer&ecirc;ncia interna</td><td class="num down">+13,5 p.p.</td></tr>
+      <tr><td>MQL &rsaquo; RM</td><td class="num">28,2%</td><td class="num">20,0%</td><td>Planejado da BP de dezembro</td><td class="num down">+8,2 p.p.</td></tr>
+      <tr><td>RM &rsaquo; RR</td><td class="num">27,3%</td><td class="num">60,0%</td><td>Planejado da BP de dezembro</td><td class="num up">-32,7 p.p.</td></tr>
+      <tr class="soma"><td>RR &rsaquo; Venda</td><td class="num">0,0%</td><td class="num">25,0%</td><td>Planejado da BP de dezembro</td><td class="num up">-25,0 p.p.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="warn">
+    <span>&#9888;</span>
+    <div><b>O dia perdeu na realiza&ccedil;&atilde;o da reuni&atilde;o, n&atilde;o na gera&ccedil;&atilde;o</b>
+    <p>Entrada e qualifica&ccedil;&atilde;o foram as melhores do m&ecirc;s: 56 leads, 39 MQL, Lead para MQL em 69,6%
+    contra 56,2% na m&eacute;dia de 7 dias, e 11 reuni&otilde;es marcadas contra 2,90 da meta di&aacute;ria. A queda
+    est&aacute; na passagem seguinte: <b>11 agendamentos e 3 reuni&otilde;es realizadas no dia</b>, 27,3% contra os 60%
+    da BP, menos da metade da r&eacute;gua.</p>
+    <p>Leitura t&eacute;cnica antes de qualquer veredicto: em um &uacute;nico dia o numerador de reuni&atilde;o marcada,
+    reuni&atilde;o realizada e venda vem de leads de safras anteriores, ent&atilde;o estas taxas medem a opera&ccedil;&atilde;o
+    do dia e n&atilde;o a convers&atilde;o da safra. Com 11 agendamentos no denominador, uma parte das reuni&otilde;es de
+    hoje foi marcada para os pr&oacute;ximos dias e vai aparecer na realiza&ccedil;&atilde;o de 11 e 12/12. A leitura de
+    safra sai na semanal de sexta. O que j&aacute; sustenta decis&atilde;o &eacute; o estoque da 128, abaixo.</p>
+    <p>Sobre a <b>convers&atilde;o em venda</b>, a &uacute;ltima passagem do funil, da reuni&atilde;o realizada para o
+    contrato assinado: zero no dia, com 5 reuni&otilde;es realizadas no total de m&iacute;dia paga. &Eacute; pouco
+    denominador para veredicto isolado, e a BP de dezembro j&aacute; mostra o realizado do m&ecirc;s em 13% contra os 25%
+    planejados.</p></div>
+  </div>
+  <p class="note">A coluna Outras traz m&iacute;dia paga fora do escopo do dia: 2 reuni&otilde;es realizadas de safra
+  anterior da 125 (Black Legacy), pausada desde 06/12. As taxas da tabela usam s&oacute; o escopo de capta&ccedil;&atilde;o
+  com verba no dia, 105 e 128. Quatro reuni&otilde;es realizadas de Quiz, indica&ccedil;&atilde;o e org&acirc;nico ficaram
+  fora de toda a p&aacute;gina, pela regra R-008.</p>
+</section>
+
+<div class="band">Ritmo de verba</div>
+
+<section>
+  <div class="sec-head">
+    <div class="label">Provisionado de R$ 45.000</div>
+    <h2>Dezembro acumulado contra o plano</h2>
+    <p>&Uacute;nico bloco com acumulado do m&ecirc;s, por pedido do Paim: o provisionado n&atilde;o pode ser estourado.
+    Soma 105 e 128 mais o que a 125 gastou no m&ecirc;s antes de ser pausada, porque a 128 ocupa o slot de verba que era
+    da Black.</p>
+  </div>
+  <div class="tablewrap">
+  <table class="tb">
+    <thead><tr><th>Janela</th><th>Planejado</th><th>Realizado</th><th>Varia&ccedil;&atilde;o</th></tr></thead>
+    <tbody>
+      <tr><td>01 e 02/12</td><td class="num">R$ 3.880,00</td><td class="num">R$ 4.818,16</td><td class="num up">+24,2%</td></tr>
+      <tr><td>03 a 10/12</td><td class="num">R$ 16.528,00</td><td class="num">R$ 17.461,33</td><td class="num up">+5,6%</td></tr>
+      <tr><td>S&oacute; o dia 10/12</td><td class="num">R$ 2.066,00</td><td class="num">R$ 1.921,53</td><td class="num down">-7,0%</td></tr>
+      <tr class="soma"><td>Acumulado 01 a 10/12</td><td class="num">R$ 20.408,00</td><td class="num">R$ 22.279,49</td><td class="num up">+9,2%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="callout">
+    <span>&#9888;</span>
+    <div><b>A proje&ccedil;&atilde;o fecha o m&ecirc;s em R$ 46.871,49, R$ 1.871,49 acima do provisionado</b>
+    <p>A conta usa o plano de janelas do m&ecirc;s, n&atilde;o a m&eacute;dia linear: realizado de R$ 22.279,49 at&eacute;
+    10/12 mais o plano restante, que &eacute; R$ 1.757 por dia de 11 a 18/12 (R$ 14.056), R$ 1.136 por dia de 19 a 24/12
+    (R$ 6.816), parado em 25/12 e R$ 620 por dia de 26 a 31/12 (R$ 3.720), somando R$ 24.592 de 11 a 31/12.</p>
+    <p>O excesso vem de tr&aacute;s, n&atilde;o de hoje: 01 e 02/12 ficaram R$ 938,16 acima e a janela de 03 a 10/12
+    ficou R$ 933,33 acima. <b>Para caber nos R$ 45.000, o corte &eacute; de R$ 93,57 por dia nos 20 dias restantes com
+    verba</b>, o equivalente a R$ 60 na 105 e R$ 34 no Plano 2027, mantendo a propor&ccedil;&atilde;o atual de 64,3% e
+    35,7%. Por campanha, a proje&ccedil;&atilde;o d&aacute; R$ 30.629,77 na 105 contra R$ 30.000 planejados, excesso de
+    R$ 629,77, e R$ 16.241,72 no slot do Plano 2027 contra R$ 15.000, excesso de R$ 1.241,72: o desvio est&aacute;
+    concentrado no slot.</p>
+    <p>Alternativa, se voc&ecirc; preferir n&atilde;o mexer no ritmo forte at&eacute; 18/12: cortar s&oacute; nas duas
+    janelas finais, o que d&aacute; R$ 155,96 por dia nos 12 dias com verba de 19 a 31/12. Nenhuma altera&ccedil;&atilde;o
+    foi feita na conta: a decis&atilde;o de verba &eacute; sua.</p></div>
+  </div>
+  <p class="note">O realizado soma as campanhas 105 e 128 mais o que a 125 gastou at&eacute; ser pausada em 06/12, porque
+  o plano aloca na big idea do Plano 2027 a verba que era da Black. Campanhas de tr&aacute;fego para perfil ficam fora do
+  escopo e da conta de verba, assim como a 127 do lan&ccedil;amento do Clailton, que tem verba pr&oacute;pria. O planejado
+  de 01 e 02/12 &eacute; o res&iacute;duo entre o provisionado de R$ 45.000 e a soma das janelas di&aacute;rias que o Paim
+  definiu a partir de 03/12.</p>
+</section>
+
+<div class="band">Anomalias</div>
+
+<section>
+  <div class="sec-head">
+    <div class="label">Checagem obrigat&oacute;ria</div>
+    <h2>O que saiu do padr&atilde;o em 105 e 128</h2>
+    <p>Custo disparando contra a pr&oacute;pria m&eacute;dia, queda brusca de CTR, lead sem UTM e
+    concentra&ccedil;&atilde;o de verba em um &uacute;nico an&uacute;ncio.</p>
+  </div>
+  <div class="anom">
+    <div class="row"><span class="chip a">Aten&ccedil;&atilde;o</span><div><b>92 MQL da 128 em quatro dias, 6 agendamentos e 3 reuni&otilde;es realizadas</b>
+    <p>A 128 fez 19 MQL em 07/12, 21 em 08/12, 24 em 09/12 e 28 em 10/12, os mais baratos da conta, hoje a R$ 24,50.
+    Seis entraram na etapa de agendamento e <b>tr&ecirc;s tiveram a reuni&atilde;o realizada</b>, a mais recente em
+    10/12 &agrave;s 14h21. A passagem de MQL para reuni&atilde;o marcada est&aacute; em 6,5% no acumulado, contra os 20%
+    da BP: na meta seriam 18 e existem 6, ent&atilde;o faltam 12. S&atilde;o <b>86 MQL ainda na primeira etapa</b>, o
+    equivalente a R$ 3.461,84 de m&iacute;dia j&aacute; gasta parada, pelo custo m&eacute;dio de R$ 40,25 por MQL da
+    campanha. O estoque cresceu 28 MQL em um dia enquanto a sa&iacute;da andou 2: a dist&acirc;ncia est&aacute; aumentando,
+    n&atilde;o diminuindo. Quem decide fila de atendimento &eacute; o comercial, ent&atilde;o isso entra como
+    sugest&atilde;o para levar a eles, n&atilde;o como a&ccedil;&atilde;o de m&iacute;dia.</p></div></div>
+    <div class="row"><span class="chip a">Aten&ccedil;&atilde;o</span><div><b>Concentra&ccedil;&atilde;o de 99,8% da verba da 128 em um &uacute;nico an&uacute;ncio</b>
+    <p>O 1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA] levou R$ 684,99 dos R$ 686,05 da campanha, acima dos 96,9%
+    da pr&oacute;pria base de quatro dias. As outras quatro pe&ccedil;as somaram R$ 1,06 no dia inteiro, todas ativas:
+    1320 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [ALEX], 1321 - O QUE ACONTECEU COM AS GIGANTES,
+    1322 - EMPRESAS FECHARAM AS PORTAS e 1323 - EM 2027 ISSO VAI SAIR CARO. A campanha inteira segue a curva desse
+    criativo, ent&atilde;o a fadiga dele vai aparecer como queda da campanha. Com CBO o caminho &eacute; conjunto separado
+    ou limite de or&ccedil;amento, n&atilde;o esperar que o algoritmo redistribua. Quarto dia que o item fica aberto.
+    Decis&atilde;o do Paim.</p></div></div>
+    <div class="row"><span class="chip a">Aten&ccedil;&atilde;o</span><div><b>CPM da 105 fora da faixa pelo quarto dia seguido</b>
+    <p>R$ 85,80 contra R$ 76,49 na m&eacute;dia de 14 dias, alta de 12,2%, com CTR de 1,60% contra 1,65%, praticamente
+    estável. CTR est&aacute;vel com CPM acima da faixa aponta para custo de leil&atilde;o e satura&ccedil;&atilde;o de
+    p&uacute;blico, n&atilde;o para pe&ccedil;a menos atrativa. Dois sinais de al&iacute;vio: o CPM recuou de R$ 88,49
+    para R$ 85,80 e o resultado absorveu o custo, com CPL 19,9% e CPMQL 23,8% abaixo da m&eacute;dia da pr&oacute;pria
+    campanha. Se n&atilde;o voltar para a faixa de R$ 76 at&eacute; a semanal de sexta, levo a conversa de p&uacute;blico
+    e de entrada de pe&ccedil;a nova estruturada, com venda na conta.</p></div></div>
+    <div class="row"><span class="chip a">Aten&ccedil;&atilde;o</span><div><b>Lead sem UTM: 4 na 128</b>
+    <p>Na planilha do Plano 2027 foram 44 cadastros no dia: 36 com utm_source facebook, 4 em branco e 4 marcados como
+    org&acirc;nico. Os 4 em branco entram como m&iacute;dia porque o Paim confirmou em 09/12/2026 que do dia 07 em diante
+    todo cadastro daquela planilha sem origem pr&oacute;pria &eacute; de m&iacute;dia; os 4 de org&acirc;nico ficaram fora,
+    e foi isso que levou a contagem de 40 leads e 28 MQL da campanha. Na planilha da 105 n&atilde;o houve furo: os 16
+    cadastros do dia chegaram todos com utm_source facebook e utm_term preenchidos. A corre&ccedil;&atilde;o do fluxo da
+    128 para propagar os par&acirc;metros em 100% das linhas segue como pr&oacute;ximo passo t&eacute;cnico.</p></div></div>
+    <div class="row"><span class="chip g">Sem anomalia</span><div><b>Nenhum criativo com custo disparando contra a pr&oacute;pria m&eacute;dia</b>
+    <p>Todas as pe&ccedil;as com verba relevante gastaram dentro ou abaixo da pr&oacute;pria m&eacute;dia de 14 dias:
+    1294 - POR QUE TOMAM O MOUNJARO com R$ 932,87 contra R$ 1.193,33 por dia, queda de 21,8%,
+    1319 com R$ 684,99 contra R$ 731,13, queda de 6,3%, 1264 - FATURAMENTO NAO E LUCRO REAL com R$ 107,82 contra
+    R$ 140,31, queda de 23,2%, e 1261 - FATURA BEM MAS O CAIXA NAO FECHA com R$ 106,63 contra R$ 95,85, alta de 11,2%,
+    varia&ccedil;&atilde;o normal de CBO. As duas pe&ccedil;as com alta percentual grande, 1263 e 1293, gastaram R$ 3,83 e
+    R$ 3,58 no dia: valor residual, sem leitura poss&iacute;vel.</p></div></div>
+    <div class="row"><span class="chip g">Sem anomalia</span><div><b>Nenhuma queda brusca de CTR nas pe&ccedil;as com verba</b>
+    <p>1294 manteve 1,72% contra 1,72% na m&eacute;dia de 14 dias, 1319 subiu para 2,27% contra 2,09%, 1261 subiu para
+    1,15% contra 1,11% e 1264 recuou para 1,43% contra 1,62%, queda de 0,19 p.p. dentro da varia&ccedil;&atilde;o normal.
+    No n&iacute;vel de campanha, 105 com 1,60% contra 1,65% e 128 com 2,27% contra 2,11%.</p></div></div>
+    <div class="row"><span class="chip g">Sem anomalia</span><div><b>Concentra&ccedil;&atilde;o da 105 dentro do padr&atilde;o</b>
+    <p>O 1294 levou 75,5% da verba da campanha no dia, contra 79,0% na m&eacute;dia de 14 dias: concentra&ccedil;&atilde;o
+    alta, mas menor que o pr&oacute;prio padr&atilde;o e com quatro pe&ccedil;as dividindo o resto, 1264 com 8,7%, 1261 com
+    8,6%, 1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO com 6,0% e
+    1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL com 0,6%.</p></div></div>
+    <div class="row"><span class="chip n">Nomenclatura</span><div><b>Todas as campanhas com gasto no dia est&atilde;o nomeadas corretamente</b>
+    <p>As cinco campanhas que gastaram em 10/12 t&ecirc;m marcador de tipo no nome: 105 e 128 com [CAD], 119 e 121 com
+    [TRA] e 127 com [Lan&ccedil;amento Clailton]. Nenhuma campanha ficou sem classifica&ccedil;&atilde;o, ent&atilde;o
+    n&atilde;o h&aacute; pedido de corre&ccedil;&atilde;o de nomenclatura nesta leitura.</p></div></div>
+  </div>
+</section>
+
+<div class="band">Pr&oacute;ximos passos</div>
+
+<section>
+  <div class="sec-head">
+    <div class="label">Prioridade por impacto</div>
+    <h2>Tr&ecirc;s decis&otilde;es, nenhuma aplicada</h2>
+    <p>M&iacute;dia eu executo depois do seu ok. O que depende do comercial entra como sugest&atilde;o para levar a eles.</p>
+  </div>
+  <div class="actions">
+    <div class="card act">
+      <div class="n r">1</div>
+      <div><div class="when">Hoje</div>
+        <h3>Levar ao comercial a fila dos 92 MQL da 128</h3>
+        <p>Quatro dias no ar, 92 MQL gerados, 6 agendamentos e 3 reuni&otilde;es realizadas. Restam <b>86 MQL na primeira
+        etapa</b>, o equivalente a R$ 3.461,84 de m&iacute;dia j&aacute; gasta, e pela passagem de 20% da BP seriam 18,
+        ent&atilde;o faltam 12. O estoque cresceu 28 em um dia e a sa&iacute;da andou 2: o item sobe de prioridade porque
+        a dist&acirc;ncia est&aacute; aumentando. Eu preparo a lista com etapa, data e faixa de faturamento para
+        voc&ecirc; encaminhar, sem dado pessoal al&eacute;m do necess&aacute;rio. Quem decide fila de atendimento &eacute;
+        o comercial: n&atilde;o mando mensagem para eles sem o seu ok.</p></div>
+    </div>
+    <div class="card act">
+      <div class="n a">2</div>
+      <div><div class="when">Esta semana</div>
+        <h3>Decidir o corte de R$ 93,57 por dia para fechar nos R$ 45.000</h3>
+        <p>A proje&ccedil;&atilde;o pelo plano de janelas d&aacute; R$ 46.871,49, R$ 1.871,49 acima do provisionado, com o
+        desvio concentrado no slot do Plano 2027, R$ 1.241,72 de excesso contra R$ 629,77 na 105. Duas op&ccedil;&otilde;es:
+        <b>cortar R$ 93,57 por dia nos 20 dias restantes com verba</b>, ou preservar o ritmo forte at&eacute; 18/12 e
+        cortar R$ 155,96 por dia nos 12 dias de 19 a 31/12. A primeira dilui e preserva aprendizado, a segunda mant&eacute;m
+        a concentra&ccedil;&atilde;o no in&iacute;cio do m&ecirc;s que voc&ecirc; desenhou. Nada foi alterado na conta.</p></div>
+    </div>
+    <div class="card act">
+      <div class="n b">3</div>
+      <div><div class="when">Esta semana</div>
+        <h3>Abrir a distribui&ccedil;&atilde;o de verba dentro da 128</h3>
+        <p>O 1319 leva 99,8% da verba da campanha e as outras quatro pe&ccedil;as somaram R$ 1,06 no dia. Com CBO o
+        algoritmo n&atilde;o vai redistribuir sozinho: ou entra conjunto separado para as pe&ccedil;as novas, ou a campanha
+        segue dependente de um criativo &uacute;nico e a fadiga dele vira queda da campanha. A 128 j&aacute; &eacute;
+        35,7% da verba do dia e 71,8% dos MQL, ent&atilde;o o risco n&atilde;o &eacute; pequeno. Quarto dia aberto.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="interno">
+  <span>&#128274;</span>
+  <div><b>Documento interno da Legacy.</b> Cont&eacute;m investimento, vendas e desempenho de campanha.
+  O link abre sem login: n&atilde;o encaminhe para fora da empresa.</div>
+</div>
+
+<footer>
+  <div><b>Per&iacute;odo:</b> quinta-feira 10/12/2026, 00:00 &agrave;s 23:59, fuso America/Sao_Paulo. S&oacute; o dia,
+  sem acumulado do m&ecirc;s, com exce&ccedil;&atilde;o do bloco de ritmo de verba, que compara o acumulado contra o
+  provisionado por pedido do Paim. Escopo: campanhas de capta&ccedil;&atilde;o inbound com [CAD] na nomenclatura e verba
+  no per&iacute;odo, hoje 105 (Legado) e 128 (Plano 2027). A 125 (Black Legacy) est&aacute; pausada desde 06/12 e fica fora
+  da an&aacute;lise de desempenho; o que ela ainda gerou de safra anterior aparece na coluna Outras do funil. Campanhas de
+  tr&aacute;fego para perfil ficam fora de tudo, inclusive do bloco de anomalia, assim como a 127 do lan&ccedil;amento do
+  Clailton, org&acirc;nico, indica&ccedil;&atilde;o e Quiz. Criativo n&atilde;o &eacute; julgado aqui: fica na semanal de
+  sexta. Disparo de e-mail e WhatsApp s&atilde;o se&ccedil;&atilde;o do dossi&ecirc; mensal e n&atilde;o entram na
+  di&aacute;ria. Faturamento, ROAS e CAC n&atilde;o entram: com poucas vendas no per&iacute;odo &eacute; ru&iacute;do.</div>
+  <div><b>Publicado em:</b> 11/12/2026 pela Aiyka, agente de Marketing e Tr&aacute;fego Pago da Legacy.</div>
+  <div><b>Fontes:</b> investimento, impress&otilde;es, cliques, CTR e CPM da API da Meta (Graph v21.0, conta
+  act_746137414111847, insights nos n&iacute;veis de campanha e an&uacute;ncio com incremento di&aacute;rio), lidos em
+  11/12/2026. Leads e MQL do dia contados lead a lead nas planilhas de formul&aacute;rio, Base de Dados Form do Legado para
+  a 105 e Fluxo Nina - Plano 2027 para a 128, porque a linha de 10/12 da planilha de m&iacute;dia, fonte oficial pela regra
+  R-015, ainda estava vazia na leitura de hoje. A refer&ecirc;ncia interna de 7 dias, 03 a 09/12, vem da planilha de
+  m&iacute;dia Marketing - Legacy Educa&ccedil;&atilde;o, abas Meta - LEGADO [WEB] e Meta - Black / Plano 2027.
+  Reuni&atilde;o marcada, reuni&atilde;o realizada e venda do Pipedrive (pipeline 2 FUNIL LEGADO, etapas 9, 10 e 11), por
+  entrada na etapa, lidas no hist&oacute;rico de eventos do neg&oacute;cio, com filtro aplicado antes da busca: 519
+  neg&oacute;cios do pipeline 2 com movimenta&ccedil;&atilde;o a partir de 09/12, mais a varredura dos 96 neg&oacute;cios
+  da campanha 128 para o acumulado dela. Nome de an&uacute;ncio da planilha de controle de ads, aba Nomenclatura.</div>
+  <div><b>Metas:</b> aba "Dez/26 - Inbound total" da BP 2026, lida em 11/12/2026: investimento R$ 45.000
+  (R$ 30.000 na 105 e R$ 15.000 na big idea do Plano 2027, que entra no lugar da Black), CPMQL R$ 100,
+  MQL 450, MQL &rsaquo; RM 20%, RM 90, RM &rsaquo; RR 60%, RR 54, RR &rsaquo; Venda 25%, clientes adquiridos 14,
+  ticket m&eacute;dio R$ 8.000, faturamento inbound R$ 112.000, 31 dias totais e 21 &uacute;teis. A linha Leads est&aacute;
+  sem planejado na aba. Plano de verba vigente informado pelo Paim: R$ 1.369 na 105 e R$ 697 no slot do Plano 2027 por dia
+  de 03 a 10/12, R$ 1.164 e R$ 593 de 11 a 18/12, R$ 753 e R$ 383 de 19 a 24/12, parado em 25/12, R$ 411 e R$ 209 de 26 a
+  31/12. Refer&ecirc;ncia secund&aacute;ria: m&eacute;dia di&aacute;ria dos 7 dias anteriores e m&eacute;dia de 14 dias no
+  n&iacute;vel de an&uacute;ncio, as duas declaradas como refer&ecirc;ncia interna de ritmo. Novembro n&atilde;o entra como
+  compara&ccedil;&atilde;o de meta: teve Black Friday e distorce a leitura.</div>
+  <div><b>Recorte:</b> s&oacute; m&iacute;dia paga, campanhas de capta&ccedil;&atilde;o com [CAD] e verba no per&iacute;odo:
+  105 (Legado) e 128 (Plano 2027). R&eacute;gua de MQL por faixa declarada: 105 da faixa "De 71 mil &agrave; 100 mil" para
+  cima; 128 da faixa "De 51 mil &agrave; 70 mil" para cima, porque a 128 herdou a r&eacute;gua da Black junto com o slot de
+  verba, conforme o Paim definiu em 09/12/2026. Na planilha do Plano 2027, cadastro sem origem pr&oacute;pria conta como
+  m&iacute;dia por confirma&ccedil;&atilde;o do Paim em 09/12/2026; os marcados como org&acirc;nico ficaram fora.
+  Reuni&atilde;o marcada, reuni&atilde;o realizada e venda contadas por entrada na etapa no per&iacute;odo, nunca pela etapa
+  atual nem pela data de ganho. Nenhum dado pessoal de lead foi lido: s&oacute; etapa, data, valor e UTM, sempre
+  agregado.</div>
+</footer>
+
+</div>
+</body>
+</html>
