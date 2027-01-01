@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#010816">
+<title>Análise de Criativos · 25/12 a 31/12 · Legacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800&family=Red+Hat+Display:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;
+--bg:#010816;--bg2:#0A1A2E;--surface:#050F24;--head:#10223D;--line:rgba(255,255,255,0.10);
+--text:#FFFFFF;--text2:#A9B4C8;--text3:#8C98AF;--faint:#6B7890;
+--brand:#4185F4;--brand-deep:#135ECB;--brand-light:#609CF6;
+--green:#22C55E;--amber:#F59E0B;--red:#F04545;
+--display:'Urbanist','Segoe UI',system-ui,sans-serif;--body:'Red Hat Display','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:linear-gradient(135deg,#010816 0%,#011126 55%,#0A1A2E 100%);background-attachment:fixed;
+ color:var(--text);font-family:var(--body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.beams{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+ linear-gradient(118deg,transparent 0 38%,rgba(65,133,244,.05) 38% 44%,transparent 44% 100%),
+ radial-gradient(ellipse at 85% 0%,rgba(65,133,244,.12),transparent 55%)}
+.page{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 16px 64px;
+ display:flex;flex-direction:column;gap:42px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.num{font-variant-numeric:tabular-nums}
+.label{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-light)}
+.muted{color:var(--text3)}
+.back{display:inline-block;color:var(--text3);font-size:13px;text-decoration:none;margin-bottom:4px}
+.back:hover{color:var(--brand-light)}
+header{display:flex;flex-direction:column;gap:20px}
+.logo svg{height:36px;width:auto;display:block;max-width:100%}
+.title-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+h1{font-size:clamp(28px,5vw,44px);font-weight:800;line-height:1.05}
+.sub{color:var(--text2);font-size:15px;margin-top:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:12px;
+ font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--brand);color:#fff}
+.verdict{border:1px solid rgba(65,133,244,.5);border-radius:16px;
+ background:linear-gradient(135deg,rgba(19,94,203,.22),rgba(5,15,36,.9));box-shadow:0 0 24px rgba(65,133,244,.22);
+ padding:22px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.verdict .v{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;margin-top:6px}
+.dot.g{background:var(--green);box-shadow:0 0 10px rgba(34,197,94,.6)}
+.dot.a{background:var(--amber);box-shadow:0 0 10px rgba(245,158,11,.6)}
+.dot.r{background:var(--red);box-shadow:0 0 10px rgba(240,69,69,.6)}
+.verdict b{font-family:var(--display);font-size:18px;display:block;line-height:1.2}
+.verdict span{color:var(--text2);font-size:14px}
+section{display:flex;flex-direction:column;gap:18px}
+.sec-head{display:flex;flex-direction:column;gap:6px}
+h2{font-size:25px;font-weight:700}
+.sec-head p{margin:0;color:var(--text2);max-width:70ch}
+.card{background:rgba(5,15,36,.85);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pace-legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--text3)}
+.pace-legend i{display:inline-block;vertical-align:middle;margin-right:6px}
+.lg-fill{width:18px;height:8px;border-radius:4px;background:var(--brand)}
+.lg-tick{width:2px;height:14px;background:#fff}
+.pace{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.pace .card{display:flex;flex-direction:column;gap:12px}
+.pace-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pace-name{font-weight:600;color:var(--text2);font-size:14px}
+.chip{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.g{color:var(--green);background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3)}
+.chip.a{color:var(--amber);background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3)}
+.chip.r{color:var(--red);background:rgba(240,69,69,.1);border:1px solid rgba(240,69,69,.3)}
+.chip.n{color:var(--text2);background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.big{font-family:var(--display);font-weight:800;font-size:34px;line-height:1}
+.big small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--text3);margin-left:6px}
+.track{position:relative;height:12px;border-radius:6px;background:rgba(255,255,255,.07)}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--brand-deep),var(--brand))}
+.fill.over{background:linear-gradient(90deg,var(--brand),var(--brand-light))}
+.tick{position:absolute;top:-5px;bottom:-5px;width:2px;background:#fff;border-radius:1px}
+.pace-foot{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--text3);flex-wrap:wrap}
+.pace-foot b{color:var(--text);font-weight:600}
+.cmp{display:flex;flex-direction:column;gap:10px}
+.cmp-row{display:grid;grid-template-columns:104px minmax(0,1fr) 84px;align-items:center;gap:12px;font-size:14px}
+.cmp-row .bar{height:22px;border-radius:6px}
+.cmp-row .val{text-align:right;font-weight:700}
+.funnel{display:flex;flex-direction:column}
+.f-step{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;align-items:center}
+.f-name{font-weight:600;color:var(--text2)}
+.f-bar-wrap{min-width:0}
+.f-bar{height:44px;border-radius:10px;display:flex;align-items:center;padding:0 16px;
+ background:linear-gradient(90deg,var(--brand-deep),var(--brand));font-family:var(--display);font-weight:800;font-size:21px;min-width:62px}
+.f-bar.zero{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);color:var(--text3)}
+.f-conv{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:8px 0}
+.f-conv .arrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13.5px;color:var(--text3);
+ padding-left:14px;border-left:2px solid rgba(65,133,244,.35);margin-left:14px}
+.f-conv .rate{font-weight:700;color:var(--text);font-size:15px}
+.callout{display:flex;gap:14px;align-items:flex-start;border-radius:12px;padding:16px 18px;
+ background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.3)}
+.callout.ok{background:rgba(34,197,94,.07);border-color:rgba(34,197,94,.3)}
+.callout b{font-family:var(--display);font-size:16px;display:block;margin-bottom:2px}
+.callout p{margin:0;color:var(--text2);font-size:14px}
+.camps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.camp h3{font-size:19px;font-weight:700}
+.camp .tag{color:var(--text3);font-size:13px;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px;margin-top:16px}
+.stat .k{font-size:12px;color:var(--text3)}
+.stat .v{font-family:var(--display);font-weight:700;font-size:21px}
+.camp-note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--text2)}
+.tablewrap{overflow-x:auto;max-width:100%}
+table.tb{width:100%;border-collapse:separate;border-spacing:0;min-width:620px;font-size:14px}
+table.tb th{text-align:right;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);
+ background:var(--head);padding:10px 12px;font-weight:700;white-space:nowrap}
+table.tb th:first-child{text-align:left;border-radius:10px 0 0 10px}
+table.tb th:last-child{border-radius:0 10px 10px 0}
+table.tb td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.tb td:first-child{text-align:left;color:var(--text2);font-weight:600;white-space:normal}
+table.tb tr.soma td{background:rgba(65,133,244,.08);font-weight:700;color:var(--text)}
+table.tb tr.soma td:first-child{color:var(--text)}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.act{display:flex;gap:16px;align-items:flex-start}
+.act .n{font-family:var(--display);font-weight:800;font-size:29px;line-height:1;flex:none;width:34px}
+.act .n.r{color:var(--red)}.act .n.a{color:var(--amber)}.act .n.b{color:var(--brand-light)}
+.act .when{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.act h3{font-size:16.5px;font-weight:700;margin:3px 0 6px}
+.act p{margin:0;color:var(--text2);font-size:14px}
+.band{border-radius:10px;padding:11px 16px;text-align:center;
+ background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+ font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.anom{display:flex;flex-direction:column;gap:10px}
+.anom .row{display:flex;gap:13px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}
+.anom .row:last-child{border-bottom:0}
+.anom .row b{font-family:var(--display);font-size:15.5px;display:block}
+.anom .row p{margin:2px 0 0;color:var(--text2);font-size:14px}
+.note{font-size:12.5px;color:var(--text3);line-height:1.6}
+.interno{display:flex;gap:13px;align-items:flex-start;border-radius:12px;padding:15px 18px;
+ background:rgba(240,69,69,.07);border:1px solid rgba(240,69,69,.26);color:#F0A0A0;font-size:13px;line-height:1.6}
+.interno b{color:#F08585}
+footer{color:var(--text3);font-size:13px;display:flex;flex-direction:column;gap:6px}
+
+.warn{display:flex;gap:14px;align-items:flex-start;border-radius:14px;padding:18px 20px;
+ background:rgba(245,158,11,.10);border:1px solid rgba(245,158,11,.42)}
+.warn b{font-family:var(--display);font-size:17px;display:block;margin-bottom:3px}
+.warn p{margin:0;color:var(--text2);font-size:14px}
+.up{color:var(--red);font-weight:700}
+.down{color:var(--green);font-weight:700}
+.flat{color:var(--text2);font-weight:700}
+.vol{color:var(--text);font-weight:700}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.kpi .card{display:flex;flex-direction:column;gap:9px}
+.kpi .sp{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.kpi .bd{display:flex;gap:16px;font-size:13px;color:var(--text3);flex-wrap:wrap}
+.kpi .bd b{color:var(--text2);font-weight:600}
+@media screen and (max-width:760px){
+ .verdict,.camps,.actions{grid-template-columns:1fr}
+ .f-step,.f-conv{grid-template-columns:62px minmax(0,1fr);gap:10px}
+ .f-bar{font-size:17px;height:38px}
+ .cmp-row{grid-template-columns:78px minmax(0,1fr) 72px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .page{padding:22px 14px 48px;gap:34px}
+ h2{font-size:21px}
+}
+</style>
+
+<style>
+.gridtab{display:flex;flex-direction:column;gap:10px}
+.conc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rank{display:flex;flex-direction:column;gap:12px}
+.rk{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:16px 18px;
+ background:rgba(5,15,36,.85);border:1px solid var(--line);border-radius:14px}
+.rk .pos{font-family:var(--display);font-weight:800;font-size:28px;line-height:1;color:var(--brand-light)}
+.rk h3{font-size:17px;font-weight:700;margin-bottom:4px}
+.rk .mm{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:13px;color:var(--text3)}
+.rk .mm b{color:var(--text);font-weight:700;display:block;font-size:15px}
+.rk p{margin:8px 0 0;color:var(--text2);font-size:14px}
+.esc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.esc .card{display:flex;flex-direction:column;gap:8px}
+.esc .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 10px}
+.esc .nm,.esc .chip{min-width:0;overflow-wrap:anywhere;white-space:normal}
+.esc .nm{font-weight:700;font-family:var(--display);font-size:15.5px}
+.esc p{margin:0;color:var(--text2);font-size:13.5px}
+.card,.rk,.esc .card,.camps .card,.conc .card,.tablewrap{min-width:0}
+.camps,.conc,.esc,.pace,.kpi,.actions,.rank{min-width:0}
+.camp-note,.esc p,.rk p,.note{overflow-wrap:anywhere}
+@media screen and (max-width:760px){.conc,.esc{grid-template-columns:1fr}}
+</style></head>
+<body>
+<div class="beams"></div>
+<div class="page">
+<header>
+  <a class="back" href="../">&larr; Todos os relatórios</a>
+  <div class="logo"><svg role="img" aria-label="Legacy Executoria" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 10330.57 2236.74"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil2 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:url(#id0);fill-rule:nonzero}
+    .fil0 {fill:url(#id1);fill-rule:nonzero}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="-0" y1="2209.34" x2="2343.59" y2="2335.91">
+   <stop offset="0" style="stop-opacity:1; stop-color:#4273BD"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#609CF6"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="0" y1="2209.34" x2="2343.59" y2="2335.91">
+  </linearGradient>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_828973680">
+   <polygon class="fil0" points="2874.75,2236.73 1319.62,2236.73 1458.89,1995.12 2442.01,1995.12 2008.7,1244.44 1950.43,1144.02 1862.79,992.02 1845.87,962.33 1436.69,253.84 1583.44,0 2097.19,889.91 2156.02,992.02 2735.52,1995.12 "/>
+   <polygon class="fil1" points="713.21,1506.88 431.36,1995.12 1249.42,1995.12 1109.92,2236.73 -0,2236.73 1290.78,1.11 1436.69,253.84 864.67,1244.44 1682.74,1244.44 1531.27,1506.88 "/>
+  </g>
+  <path class="fil2" d="M3149.62 1135.01l0 -774.16 77.41 0 0 696.75 355.56 0 0 77.41 -432.97 0zm554.63 0l0 -774.16 471.13 0 0 77.42 -393.72 0 0 243.31 325.7 0 0 77.41 -325.7 0 0 298.61 393.72 0 0 77.41 -471.13 0zm940.6 14.38c-53.08,0 -102.67,-10.51 -148.93,-31.34 -46.26,-20.83 -86.82,-49.77 -121.47,-86.82 -34.65,-37.05 -61.75,-79.81 -81.29,-128.29 -19.54,-48.48 -29.31,-100.27 -29.31,-155.57 0,-56.41 10.14,-108.94 30.41,-157.6 20.27,-48.66 48.11,-91.24 83.5,-127.55 35.39,-36.31 76.12,-64.51 122.02,-84.79 45.89,-20.28 94.56,-30.41 146.17,-30.41 59.35,0 115.57,13.82 168.47,41.47 52.9,27.65 97.69,66.91 134.55,117.78l-69.12 37.6c-29.5,-38.7 -64.88,-68.38 -106.36,-89.03 -41.47,-20.64 -84.23,-30.97 -128.11,-30.97 -41.66,0 -80.73,8.3 -117.41,25.07 -36.68,16.78 -69.12,40.18 -97.14,70.04 -28.02,29.86 -49.95,64.33 -65.8,103.41 -15.85,39.07 -23.78,81.1 -23.78,126.08 0,44.6 7.93,86.45 23.78,125.52 15.85,39.08 37.79,73.36 65.62,103.04 27.83,29.68 60.09,52.9 96.95,69.68 36.87,16.77 76.31,25.25 118.34,25.25 34.65,0 67.65,-6.08 98.8,-18.06 31.15,-11.98 59.54,-28.75 85.34,-50.51 25.8,-21.75 47.74,-47.18 65.62,-76.31 17.88,-29.12 30.78,-60.83 38.89,-95.11l-209.02 0 0 -70.23 299.16 0c-1.11,53.45 -11.8,103.59 -32.07,150.41 -20.28,46.82 -47.74,87.92 -82.58,123.5 -34.84,35.58 -74.84,63.41 -120,83.5 -45.16,20.09 -93.64,30.23 -145.25,30.23zm705.59 -788.53l96.22 0 282.01 774.16 -82.39 0 -60.27 -165.89 -374.36 0 -60.27 165.89 -82.39 0 281.46 -774.16zm-110.59 530.85l317.4 0 -158.7 -435.74 -158.7 435.74zm913.5 257.68c-52.35,0 -101.56,-10.51 -147.64,-31.34 -46.08,-20.83 -86.45,-49.58 -121.28,-86.26 -34.84,-36.68 -62.12,-79.26 -81.84,-127.92 -19.73,-48.66 -29.68,-100.64 -29.68,-155.94 0,-55.3 9.95,-107.28 29.68,-155.94 19.72,-48.66 47,-91.42 81.84,-128.11 34.84,-36.68 75.2,-65.44 121.28,-86.26 46.08,-20.83 95.3,-31.15 147.64,-31.15 62.67,0 120.36,14.56 173.08,43.68 52.72,29.12 96.4,67.83 131.05,116.12l-68.57 37.05c-27.28,-36.5 -61.75,-65.62 -103.59,-87.18 -41.84,-21.56 -85.89,-32.26 -131.98,-32.26 -42.39,0 -81.84,8.48 -118.52,25.62 -36.68,17.14 -68.94,40.74 -96.59,70.6 -27.65,29.86 -49.21,64.33 -64.7,103.41 -15.48,39.07 -23.22,80.55 -23.22,124.42 0,44.6 7.93,86.45 23.59,125.52 15.67,39.07 37.42,73.54 65.25,103.4 27.83,29.86 60.09,53.08 96.77,69.86 36.68,16.77 75.76,25.25 117.41,25.25 47.93,0 92.53,-11.06 133.64,-32.99 41.1,-21.93 75.02,-50.5 101.93,-85.89l68.57 37.05c-34.65,48.29 -78.34,86.82 -131.05,115.75 -52.72,28.93 -110.41,43.5 -173.08,43.5zm889.18 -788.53l91.24 0 -261 423.57 0 350.58 -77.42 0 0 -350.58 -260.45 -423.57 91.24 0 207.92 338.97 208.47 -338.97z"/>
+  <path class="fil2" d="M3117.62 2221.57l0 -816.6 520.29 0 0 174.99 -345.3 0 0 116.66 265.98 0 0 174.99 -265.98 0 0 174.99 345.3 0 0 174.99 -520.29 0zm613.62 0l298.64 -410.64 -295.15 -405.97 215.82 0 187.82 257.81 187.82 -257.81 215.81 0 -295.14 405.97 298.64 410.64 -216.99 0 -190.15 -261.32 -190.15 261.32 -216.98 0zm919.27 0l0 -816.6 520.3 0 0 174.99 -345.31 0 0 116.66 265.98 0 0 174.99 -265.98 0 0 174.99 345.31 0 0 174.99 -520.3 0zm1026.58 15.17c-55.22,0 -107.13,-11.08 -155.73,-33.05 -48.61,-21.97 -91.19,-52.3 -127.93,-91.19 -36.75,-38.89 -65.53,-83.99 -86.33,-135.13 -20.8,-51.13 -31.3,-105.77 -31.3,-164.1 0,-58.72 10.5,-113.74 31.3,-164.88 20.8,-51.13 49.58,-96.05 86.33,-134.74 36.75,-38.69 79.33,-69.02 127.93,-90.99 48.6,-21.97 100.51,-32.86 155.73,-32.86 66.11,0 126.96,15.17 182.57,45.69 55.61,30.53 101.69,71.35 138.24,122.3l-156.32 83.99c-20.22,-23.33 -44.52,-41.99 -72.91,-55.99 -28.39,-14 -58.91,-21 -91.58,-21 -31.11,0 -60.27,6.42 -87.69,19.25 -27.41,12.83 -51.52,30.53 -72.32,53.28 -20.81,22.75 -37.14,49.19 -48.8,79.13 -11.67,29.94 -17.5,62.22 -17.5,96.83 0,34.22 5.83,66.3 17.5,96.24 11.67,29.94 28,56.19 48.8,78.94 20.8,22.75 44.91,40.64 72.32,53.66 27.41,13.03 56.58,19.64 87.69,19.64 32.67,0 63.19,-7.19 91.58,-21.39 28.39,-14.19 52.69,-33.05 72.91,-56.77l156.32 85.16c-36.55,50.55 -82.63,91.19 -138.24,121.91 -55.61,30.72 -116.46,46.08 -182.57,46.08zm781.61 0c-65.33,0 -122.88,-15.94 -172.85,-47.83 -49.97,-31.89 -89.05,-74.86 -117.24,-128.72 -28.19,-53.85 -42.38,-113.55 -42.38,-179.26l0 -475.96 174.99 0 0 475.96c0,33.06 6.22,63.19 18.66,90.6 12.45,27.41 30.52,49.38 54.05,65.72 23.53,16.33 51.72,24.5 84.77,24.5 33.44,0 61.83,-8.16 85.16,-24.31 23.33,-16.14 41.02,-37.91 53.08,-65.32 12.06,-27.41 18.08,-57.75 18.08,-91.19l0 -475.96 174.99 0 0 475.96c0,49.38 -7.97,95.47 -23.92,138.44 -15.94,42.97 -38.69,80.88 -68.25,113.55 -29.55,32.66 -64.55,58.14 -104.99,76.41 -40.44,18.28 -85.16,27.41 -134.16,27.41zm1089.59 -831.77l0 174.99 -233.31 0 0 641.62 -174.99 0 0 -641.62 -233.31 0 0 -174.99 641.62 0zm449.13 831.77c-55.22,0 -107.13,-11.08 -155.74,-33.05 -48.61,-21.97 -91.38,-52.3 -128.32,-91.19 -36.94,-38.89 -65.91,-83.99 -86.91,-135.13 -21,-51.13 -31.49,-105.77 -31.49,-164.1 0,-58.33 10.5,-113.16 31.49,-164.3 21,-51.13 49.97,-96.05 86.91,-134.93 36.94,-38.89 79.71,-69.41 128.32,-91.38 48.61,-21.97 100.52,-32.86 155.74,-32.86 55.61,0 107.71,10.89 156.32,32.86 48.61,21.97 91.38,52.49 128.32,91.38 36.94,38.89 65.91,83.8 86.71,134.93 20.81,51.14 31.11,105.97 31.11,164.3 0,58.33 -10.3,112.96 -31.11,164.1 -20.8,51.13 -49.77,96.24 -86.71,135.13 -36.94,38.89 -79.72,69.22 -128.32,91.19 -48.61,21.97 -100.72,33.05 -156.32,33.05zm0 -174.99c31.11,0 60.47,-6.61 87.88,-19.64 27.41,-13.02 51.52,-30.91 72.52,-53.66 21,-22.75 37.53,-49 49.38,-78.94 11.86,-29.94 17.69,-62.02 17.69,-96.24 0,-34.22 -5.83,-66.3 -17.69,-96.24 -11.86,-29.94 -28.39,-56.39 -49.38,-79.13 -21,-22.75 -45.11,-40.63 -72.52,-53.66 -27.41,-13.03 -56.77,-19.44 -87.88,-19.44 -31.11,0 -60.27,6.42 -87.69,19.44 -27.41,13.03 -51.72,30.91 -72.72,53.66 -21,22.75 -37.33,49.19 -49.19,79.13 -11.86,29.94 -17.89,62.02 -17.89,96.24 0,34.22 6.03,66.3 17.89,96.24 11.86,29.94 28.19,56.19 49.19,78.94 21,22.75 45.3,40.64 72.72,53.66 27.41,13.03 56.58,19.64 87.69,19.64zm501.63 159.82l0 -816.6 332.47 0c44.72,0 85.16,11.28 121.33,33.83 36.16,22.55 64.94,52.69 86.13,90.6 21.19,37.91 31.69,79.72 31.69,125.21 0,35 -5.83,67.47 -17.5,97.6 -11.67,30.14 -28.19,56.78 -49.77,79.91 -21.58,23.13 -47.05,41.8 -76.22,55.8l193.65 333.64 -201.82 0 -184.32 -317.31 -60.66 0 0 317.31 -174.99 0zm174.99 -492.3l136.49 0c15.55,0 29.75,-4.08 42.58,-12.06 12.83,-7.97 23.14,-18.47 30.92,-31.69 7.78,-13.22 11.66,-27.8 11.66,-43.75 0,-15.94 -3.89,-30.52 -11.66,-43.74 -7.78,-13.22 -18.08,-23.92 -30.92,-31.89 -12.83,-7.97 -27.03,-11.86 -42.58,-11.86l-136.49 0 0 174.99zm557.62 492.3l0 -816.6 174.99 0 0 816.6 -174.99 0zm605.46 -816.6l197.15 0 296.31 816.6 -185.49 0 -46.66 -128.32 -325.47 0 -46.66 128.32 -185.48 0 296.31 -816.6zm0 513.29l197.15 0 -99.15 -270.65 -98 270.65z"/>
+ </g>
+</svg></div>
+  <div class="title-row">
+    <div>
+      <div class="label">Captação inbound &middot; campanhas 105 e 128</div>
+      <h1>Análise de Criativos</h1>
+      <div class="sub">Avaliação semanal de fadiga e rotação de anúncios. Janela de 7 dias de
+      <b>25/12 a 31/12/2026</b> comparada com a janela de 14 dias de <b>18/12 a 31/12/2026</b>.
+      É nesta entrega que o criativo é julgado: os MQL da semana anterior já passaram dos 7 dias de maturação.</div>
+    </div>
+    <div class="pill">Meta Ads + Pipedrive + planilhas</div>
+  </div>
+</header>
+
+<div class="verdict">
+  <div class="v"><span class="dot g"></span><div><b>1264 - FATURAMENTO NAO E LUCRO REAL é o vencedor da semana</b>
+    <span>Custo por venda de R$ 382,34 e ROAS de 23,54x com 15,0% da verba da 105. Venda confirmada no fundo, por data de ganho em 29/12.</span></div></div>
+  <div class="v"><span class="dot a"></span><div><b>1319 dá o primeiro sinal de fadiga de criativo</b>
+    <span>CTR caiu de 1,72% para 1,56% com CPM caindo 8,0%, de R$ 41,13 para R$ 37,85. Preço de impressão menor e menos clique é desgaste da peça, não leilão.</span></div></div>
+  <div class="v"><span class="dot a"></span><div><b>96,6% da verba da 128 em uma peça só</b>
+    <span>R$ 1.467,28 dos R$ 1.518,52 no 1319. Acima do corte de 70%, é risco estrutural e pede variação nova.</span></div></div>
+</div>
+<section>
+  <div class="sec-head"><div class="label">Escopo desta análise</div></div>
+  <div class="card">
+    <p style="margin:0 0 12px">Seleção dinâmica, feita na hora pela API: entram as campanhas de captação inbound que têm
+    <b>[CAD]</b> na nomenclatura e investimento maior que zero na janela. Nenhuma lista fixa.</p>
+    <p style="margin:0 0 12px"><b>Entraram:</b> 105 (Legado Empresarial) e 128 (Plano 2027).</p>
+    <p style="margin:0 0 12px"><b>Ficaram fora:</b> 119 e 121, que são tráfego para perfil e são julgadas por custo por
+    seguidor em análise separada; 127 (lançamento do Clailton), que encerrou em 16/12 e tem rotina própria; orgânico,
+    indicação e Quiz, que não são mídia paga. A <b>125 (Black Legacy)</b> está sem verba desde 06/12 e fica fora das duas
+    janelas.</p>
+    <p class="note" style="margin:0">Toda campanha que gastou na janela está dentro de um dos padrões de nomenclatura
+    ([CAD] ou [TRA]). Não há campanha com verba e nome fora do padrão nesta semana.
+    O investimento do escopo caiu 27,5% contra os 7 dias anteriores porque o plano de verba de dezembro prevê mão leve
+    a partir de 18/12. A queda de volume é decisão de plano, não perda de entrega.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><div class="label">Números do escopo</div>
+    <h2>O que as duas janelas mostram</h2>
+    <p>Uma métrica por bloco. A janela de 7 dias é a semana que fecha ontem; a de 14 dias serve de linha de base para medir tendência.</p></div>
+  <div class="kpi">
+    <div class="card"><div class="sp"><div class="pace-name">Investimento &middot; 7 dias</div><span class="chip n">volume</span></div>
+      <div class="big num">R$ 4.069,45</div>
+      <div class="bd"><b>14 dias:</b> R$ 9.683,70<br><b>7 dias anteriores:</b> R$ 5.614,25</div></div>
+    <div class="card"><div class="sp"><div class="pace-name">CPMQL &middot; 7 dias</div><span class="chip g">dentro da meta</span></div>
+      <div class="big num">R$ 61,66</div>
+      <div class="bd"><b>Meta da BP:</b> R$ 100<br><b>14 dias:</b> R$ 62,88</div></div>
+    <div class="card"><div class="sp"><div class="pace-name">MQL &middot; 7 dias</div><span class="chip n">volume</span></div>
+      <div class="big num">66</div>
+      <div class="bd"><b>14 dias:</b> 154<br><b>7 dias anteriores:</b> 88</div></div>
+    <div class="card"><div class="sp"><div class="pace-name">CPL &middot; 7 dias</div><span class="chip n">volume</span></div>
+      <div class="big num">R$ 36,01</div>
+      <div class="bd"><b>14 dias:</b> R$ 39,53<br>113 leads na janela</div></div>
+    <div class="card"><div class="sp"><div class="pace-name">Custo por reunião realizada &middot; 7 dias</div><span class="chip n">volume</span></div>
+      <div class="big num">R$ 813,89</div>
+      <div class="bd"><b>14 dias:</b> R$ 484,19<br>5 RR por entrada na etapa</div></div>
+    <div class="card"><div class="sp"><div class="pace-name">Faturamento atribuído &middot; 7 dias</div><span class="chip g">3 vendas</span></div>
+      <div class="big num">R$ 47.000,00</div>
+      <div class="bd"><b>Custo por venda:</b> R$ 1.356,48<br><b>ROAS:</b> 11,55x</div></div>
+  </div>
+  <p class="note">A meta de CPMQL de R$ 100 sai da aba "Dez/26 - Inbound total" da BP 2026, lida na hora. A BP não tem
+  meta de ROAS em dezembro: a linha foi removida pelo Paim, então ROAS entra como número, sem semáforo de atingimento.</p>
+</section>
+<section>
+  <div class="sec-head"><div class="label">Funil do escopo</div>
+    <h2>Funil e taxas entre etapas</h2>
+    <p>Reunião marcada e reunião realizada contam por <b>entrada na etapa dentro do período</b>, lidas no
+    histórico de mudanças do Pipedrive. Venda e faturamento contam por <b>data de ganho</b> do negócio.</p></div>
+  <div class="tablewrap"><table class="tb">
+    <thead><tr><th>Etapa do funil</th><th>7 dias (25 a 31/12)</th><th>14 dias (18 a 31/12)</th><th>7 dias anteriores</th></tr></thead>
+    <tbody>
+      <tr><td>Leads</td><td class="num">113</td><td class="num">245</td><td class="num">132</td></tr>
+      <tr><td>MQL</td><td class="num">66</td><td class="num">154</td><td class="num">88</td></tr>
+      <tr><td>Reuniões marcadas</td><td class="num">7</td><td class="num">23</td><td class="num">16</td></tr>
+      <tr><td>Reuniões realizadas</td><td class="num">5</td><td class="num">20</td><td class="num">15</td></tr>
+      <tr><td>Vendas</td><td class="num">3</td><td class="num">3</td><td class="num">0</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tablewrap" style="margin-top:14px"><table class="tb">
+    <thead><tr><th>Taxa entre etapas</th><th>7 dias</th><th>14 dias</th><th>7 dias anteriores</th><th>7 dias vs 14 dias</th></tr></thead>
+    <tbody>
+      <tr><td>Lead &rsaquo; MQL</td><td class="num">58,4%</td><td class="num">62,9%</td><td class="num">66,7%</td><td class="num down">-4,5 p.p.</td></tr>
+      <tr><td>MQL &rsaquo; RM</td><td class="num">10,6%</td><td class="num">14,9%</td><td class="num">18,2%</td><td class="num down">-4,3 p.p.</td></tr>
+      <tr><td>RM &rsaquo; RR</td><td class="num">71,4%</td><td class="num">87,0%</td><td class="num">93,8%</td><td class="num down">-15,6 p.p.</td></tr>
+      <tr><td>RR &rsaquo; Venda</td><td class="num">60,0%</td><td class="num">15,0%</td><td class="num">0,0%</td><td class="num up">+45,0 p.p.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Variação de taxa sempre em pontos percentuais (p.p.). Na semana de fim de ano as taxas de fundo
+  misturam safras: as 3 vendas de 25 a 31/12 vieram de reuniões realizadas antes da janela, então os 60,0% de reunião
+  realizada para venda não são a conversão das 5 reuniões desta semana, e sim o numerador de uma safra anterior sobre o
+  denominador da semana. O recado legítimo é o oposto do que a taxa sugere: <b>a entrada de reunião caiu</b>, de 16
+  marcadas e 15 realizadas para 7 e 5.</p>
+  <div class="callout"><span>&#9888;</span><div><b>O gargalo da semana é a passagem de MQL para reunião marcada</b>
+    <p>Com 66 MQL o time agendou 7 reuniões, 10,6% contra 18,2% da semana anterior, queda de 7,6 p.p. O topo não piorou:
+    o CPMQL do escopo ficou em R$ 61,66, 38,3% abaixo da meta de R$ 100 da BP. O estoque de MQL seguiu crescendo enquanto
+    a agenda comercial ficou parada no recesso. Leitura para levar ao comercial como sugestão, não ordem.</p></div></div>
+</section>
+<section>
+  <div class="sec-head"><div class="label">Campanha por campanha</div>
+    <h2>Cada campanha na janela de 7 dias</h2>
+    <p>Régua de MQL por faixa de faturamento declarada no formulário: a 105 conta de "De 71 mil à 100 mil" para cima; a 128
+    conta de "De 51 mil à 70 mil" para cima, régua herdada da Black.</p></div>
+  <div class="camps">
+    <div class="card camp">
+      <h3>105 &middot; Legado Empresarial</h3>
+      <div class="tag">105 - [Legado] - [CAD] - [CBO] - Legado Empresarial</div>
+      <div class="stats">
+        <div class="stat"><div class="k">Investimento</div><div class="v num">R$ 2.550,93</div></div>
+        <div class="stat"><div class="k">Leads</div><div class="v num">38</div></div>
+        <div class="stat"><div class="k">CPL</div><div class="v num">R$ 67,13</div></div>
+        <div class="stat"><div class="k">MQL</div><div class="v num">28</div></div>
+        <div class="stat"><div class="k">CPMQL</div><div class="v num">R$ 91,10</div><div class="k">vs R$ 100</div></div>
+        <div class="stat"><div class="k">Lead para MQL</div><div class="v num">73,7%</div></div>
+        <div class="stat"><div class="k">Reuniões marcadas</div><div class="v num">3</div></div>
+        <div class="stat"><div class="k">Custo por reunião marcada</div><div class="v num">R$ 850,31</div></div>
+        <div class="stat"><div class="k">Reuniões realizadas</div><div class="v num">1</div></div>
+        <div class="stat"><div class="k">Custo por reunião realizada</div><div class="v num">R$ 2.550,93</div></div>
+        <div class="stat"><div class="k">Vendas</div><div class="v num">2</div></div>
+        <div class="stat"><div class="k">Custo por venda</div><div class="v num">R$ 1.275,46</div></div>
+        <div class="stat"><div class="k">Faturamento</div><div class="v num">R$ 32.000,00</div></div>
+        <div class="stat"><div class="k">ROAS</div><div class="v num">12,54x</div></div>
+      </div>
+      <div class="camp-note">CPMQL de 14 dias: R$ 107,00. <b>A campanha entrou na meta de R$ 100 pela primeira vez em
+      dezembro:</b> R$ 91,10 contra R$ 122,35 da semana anterior, queda de 25,5%. As duas vendas têm data de ganho em 28
+      e 29/12, R$ 23.000 no 1294 e R$ 9.000 no 1264, e vieram de reuniões realizadas antes desta janela.</div>
+    </div>
+    <div class="card camp">
+      <h3>128 &middot; Plano 2027</h3>
+      <div class="tag">128 - [New Legado] - [CAD] - [CBO] - Plano 2027</div>
+      <div class="stats">
+        <div class="stat"><div class="k">Investimento</div><div class="v num">R$ 1.518,52</div></div>
+        <div class="stat"><div class="k">Leads</div><div class="v num">75</div></div>
+        <div class="stat"><div class="k">CPL</div><div class="v num">R$ 20,25</div></div>
+        <div class="stat"><div class="k">MQL</div><div class="v num">38</div></div>
+        <div class="stat"><div class="k">CPMQL</div><div class="v num">R$ 39,96</div><div class="k">vs R$ 100</div></div>
+        <div class="stat"><div class="k">Lead para MQL</div><div class="v num">50,7%</div></div>
+        <div class="stat"><div class="k">Reuniões marcadas</div><div class="v num">4</div></div>
+        <div class="stat"><div class="k">Custo por reunião marcada</div><div class="v num">R$ 379,63</div></div>
+        <div class="stat"><div class="k">Reuniões realizadas</div><div class="v num">4</div></div>
+        <div class="stat"><div class="k">Custo por reunião realizada</div><div class="v num">R$ 379,63</div></div>
+        <div class="stat"><div class="k">Vendas</div><div class="v num">1</div></div>
+        <div class="stat"><div class="k">Custo por venda</div><div class="v num">R$ 1.518,52</div></div>
+        <div class="stat"><div class="k">Faturamento</div><div class="v num">R$ 15.000,00</div></div>
+        <div class="stat"><div class="k">ROAS</div><div class="v num">9,88x</div></div>
+      </div>
+      <div class="camp-note"><b>Primeira venda da campanha desde que ela entrou, em 06/12:</b> R$ 15.000 com data de ganho
+      em 30/12. CPMQL de 14 dias: R$ 36,96. O ponto de atenção é a qualidade do lead: Lead para MQL caiu de 58,4% para
+      50,7%, 7,7 p.p., com CPL estável em R$ 20,25.</div>
+    </div>
+  </div>
+  <p class="note">A venda da 128 não é atribuível a uma peça: o negócio está sem utm_term no Pipedrive. Por isso ela
+  aparece na linha de soma da campanha e não em nenhuma linha de criativo.</p>
+</section>
+<section>
+  <div class="sec-head"><div class="label">Criativo por criativo</div>
+    <h2>Todas as peças que gastaram na janela de 7 dias</h2>
+    <p>Nome de cada peça conforme a aba Nomenclatura da planilha de controle de ads: número de 4 dígitos mais o trecho
+    final da nomenclatura. Topo de funil vem da API da Meta; lead e MQL vêm da planilha de cada campanha, atribuídos por
+    utm_term; reunião, venda e faturamento vêm do Pipedrive.</p></div>
+
+  <h3 style="font-size:17px;margin-bottom:10px">105 &middot; Legado Empresarial</h3>
+  <div class="tablewrap"><table class="tb">
+    <thead><tr><th>Peça</th><th>Gasto</th><th>% da campanha</th><th>CPM</th><th>CTR</th><th>Leads</th><th>CPL</th>
+    <th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo por RM</th><th>RR</th><th>Custo por RR</th>
+    <th>Vendas</th><th>Custo por venda</th><th>Faturamento</th><th>ROAS</th></tr></thead>
+    <tbody>
+      <tr><td>1294 - POR QUE TOMAM O MOUNJARO</td><td class="num">R$ 1.771,26</td><td class="num">69,4%</td><td class="num">R$ 89,73</td><td class="num">1,97%</td><td class="num">24</td><td class="num">R$ 73,80</td><td class="num">16</td><td class="num">R$ 110,70</td><td class="num">3</td><td class="num">R$ 590,42</td><td class="num">1</td><td class="num">R$ 1.771,26</td><td class="num">1</td><td class="num">R$ 1.771,26</td><td class="num">R$ 23.000,00</td><td class="num">12,99x</td></tr>
+      <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL</td><td class="num">R$ 382,34</td><td class="num">15,0%</td><td class="num">R$ 107,91</td><td class="num">1,61%</td><td class="num">9</td><td class="num">R$ 42,48</td><td class="num">7</td><td class="num">R$ 54,62</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">1</td><td class="num">R$ 382,34</td><td class="num">R$ 9.000,00</td><td class="num">23,54x</td></tr>
+      <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</td><td class="num">R$ 189,72</td><td class="num">7,4%</td><td class="num">R$ 96,70</td><td class="num">1,89%</td><td class="num">1</td><td class="num">R$ 189,72</td><td class="num">1</td><td class="num">R$ 189,72</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">R$ 0,00</td><td class="num">0,00x</td></tr>
+      <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA</td><td class="num">R$ 103,82</td><td class="num">4,1%</td><td class="num">R$ 59,56</td><td class="num">1,32%</td><td class="num">2</td><td class="num">R$ 51,91</td><td class="num">2</td><td class="num">R$ 51,91</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">R$ 0,00</td><td class="num">0,00x</td></tr>
+      <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL</td><td class="num">R$ 85,47</td><td class="num">3,4%</td><td class="num">R$ 123,87</td><td class="num">0,72%</td><td class="num">1</td><td class="num">R$ 85,47</td><td class="num">1</td><td class="num">R$ 85,47</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">R$ 0,00</td><td class="num">0,00x</td></tr>
+      <tr><td>1293 - IMPOSTO DIRETO DO SEU CAIXA</td><td class="num">R$ 12,37</td><td class="num">0,5%</td><td class="num">R$ 220,89</td><td class="num">1,79%</td><td class="num">1</td><td class="num">R$ 12,37</td><td class="num">1</td><td class="num">R$ 12,37</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">R$ 0,00</td><td class="num">0,00x</td></tr>
+      <tr><td>1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO</td><td class="num">R$ 5,95</td><td class="num">0,2%</td><td class="num">R$ 141,67</td><td class="num">0,00%</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">R$ 0,00</td><td class="num">0,00x</td></tr>
+      <tr class="soma"><td>Soma da campanha</td><td class="num">R$ 2.550,93</td><td class="num">100,0%</td><td class="num">R$ 92,01</td><td class="num">1,83%</td><td class="num">38</td><td class="num">R$ 67,13</td><td class="num">28</td><td class="num">R$ 91,10</td><td class="num">3</td><td class="num">R$ 850,31</td><td class="num">1</td><td class="num">R$ 2.550,93</td><td class="num">2</td><td class="num">R$ 1.275,46</td><td class="num">R$ 32.000,00</td><td class="num">12,54x</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Taxa de furo do utm_term e do utm_content na 105: <b>0%</b>. Os 69 leads da janela de 14 dias na planilha
+  Base de Dados Form trazem os dois campos preenchidos, e os 15 negócios da campanha que passaram por etapa de funil no
+  Pipedrive também. A atribuição por peça desta tabela é integral, então zero em reunião e venda é zero de verdade, não
+  dado faltando.</p>
+  <h3 style="font-size:17px;margin:28px 0 10px">128 &middot; Plano 2027</h3>
+  <div class="tablewrap"><table class="tb">
+    <thead><tr><th>Peça</th><th>Gasto</th><th>% da campanha</th><th>CPM</th><th>CTR</th><th>Leads</th><th>CPL</th>
+    <th>MQL</th><th>CPMQL</th><th>RM</th><th>Custo por RM</th><th>RR</th><th>Custo por RR</th>
+    <th>Vendas</th><th>Custo por venda</th><th>Faturamento</th><th>ROAS</th></tr></thead>
+    <tbody>
+      <tr><td>1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA]</td><td class="num">R$ 1.467,28</td><td class="num">96,6%</td><td class="num">R$ 37,85</td><td class="num">1,56%</td><td class="num">73</td><td class="num">R$ 20,10</td><td class="num">38</td><td class="num">R$ 38,61</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td></tr>
+      <tr><td>1323 - EM 2027 ISSO VAI SAIR CARO</td><td class="num">R$ 36,08</td><td class="num">2,4%</td><td class="num">R$ 51,91</td><td class="num">2,30%</td><td class="num">2</td><td class="num">R$ 18,04</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td></tr>
+      <tr><td>1320 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [ALEX]</td><td class="num">R$ 8,18</td><td class="num">0,5%</td><td class="num">R$ 29,42</td><td class="num">1,08%</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td></tr>
+      <tr><td>1322 - EMPRESAS FECHARAM AS PORTAS</td><td class="num">R$ 4,35</td><td class="num">0,3%</td><td class="num">R$ 49,43</td><td class="num">1,14%</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td></tr>
+      <tr><td>1321 - O QUE ACONTECEU COM AS GIGANTES</td><td class="num">R$ 2,63</td><td class="num">0,2%</td><td class="num">R$ 65,75</td><td class="num">0,00%</td><td class="num">0</td><td class="num">-</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td></tr>
+      <tr class="soma"><td>Soma da campanha</td><td class="num">R$ 1.518,52</td><td class="num">100,0%</td><td class="num">R$ 37,98</td><td class="num">1,57%</td><td class="num">75</td><td class="num">R$ 20,25</td><td class="num">38</td><td class="num">R$ 39,96</td><td class="num">4</td><td class="num">R$ 379,63</td><td class="num">4</td><td class="num">R$ 379,63</td><td class="num">1</td><td class="num">R$ 1.518,52</td><td class="num">R$ 15.000,00</td><td class="num">9,88x</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Taxa de furo do utm_term na 128: <b>0% na planilha de leads e 100% no Pipedrive</b>. Os 75 leads da semana
+  na planilha Fluxo Nina têm utm_term e utm_content preenchidos, o que permite abrir lead e MQL por peça. Já os 14
+  negócios da campanha que passaram por etapa de funil no Pipedrive estão todos sem utm_term, e o utm_content deles traz
+  o nome do conjunto ("Plano 2027"), que não identifica a peça. Por isso reunião, venda e faturamento aparecem só na
+  linha de soma: as 4 reuniões marcadas, as 4 realizadas e a venda de R$ 15.000 existem e estão contadas, mas não dá para
+  dizer de qual criativo vieram. Corrigir a propagação do utm_term no fluxo de criação de negócio segue na lista desde
+  11/12.</p>
+</section>
+<div class="band">FADIGA DE CRIATIVO OU LEILAO</div>
+
+<section>
+  <div class="sec-head"><div class="label">Fadiga</div>
+    <h2>Quem está em fadiga, e de que tipo</h2>
+    <p>CPMQL e CTR da janela de 7 dias contra a de 14 dias, peça por peça. A causa importa porque o remédio é diferente:
+    <b>CPMQL subindo com CPM estável ou em queda e CTR caindo é fadiga de criativo</b> e pede gancho novo; <b>CPM subindo
+    é leilão</b> e pede ajuste de lance, público ou horário, não troca de anúncio.</p></div>
+  <div class="tablewrap"><table class="tb">
+    <thead><tr><th>Peça</th><th>CPMQL 7d</th><th>CPMQL 14d</th><th>Variação</th><th>CPM 7d</th><th>CPM 14d</th><th>Variação</th>
+    <th>CTR 7d</th><th>CTR 14d</th><th>Variação</th><th>Diagnóstico</th></tr></thead>
+    <tbody>
+      <tr><td>1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA]<br><span class="muted" style="font-size:12.5px">campanha 128</span></td><td class="num">R$ 38,61</td><td class="num">R$ 36,84</td><td class="num down">+4,8%</td><td class="num">R$ 37,85</td><td class="num">R$ 41,13</td><td class="num up">-8,0%</td><td class="num">1,56%</td><td class="num">1,72%</td><td class="num down">-0,15 p.p.</td><td>Fadiga de criativo</td></tr>
+      <tr><td>1294 - POR QUE TOMAM O MOUNJARO<br><span class="muted" style="font-size:12.5px">campanha 105</span></td><td class="num">R$ 110,70</td><td class="num">R$ 108,86</td><td class="num down">+1,7%</td><td class="num">R$ 89,73</td><td class="num">R$ 86,42</td><td class="num down">+3,8%</td><td class="num">1,97%</td><td class="num">1,78%</td><td class="num up">+0,19 p.p.</td><td>Leilão, sem fadiga</td></tr>
+      <tr><td>1264 - FATURAMENTO NAO E LUCRO REAL<br><span class="muted" style="font-size:12.5px">campanha 105</span></td><td class="num">R$ 54,62</td><td class="num">R$ 72,11</td><td class="num up">-24,3%</td><td class="num">R$ 107,91</td><td class="num">R$ 102,75</td><td class="num down">+5,0%</td><td class="num">1,61%</td><td class="num">1,57%</td><td class="num up">+0,04 p.p.</td><td>Sem fadiga</td></tr>
+      <tr><td>1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO<br><span class="muted" style="font-size:12.5px">campanha 105</span></td><td class="num">R$ 189,72</td><td class="num">R$ 279,51</td><td class="num up">-32,1%</td><td class="num">R$ 96,70</td><td class="num">R$ 89,39</td><td class="num down">+8,2%</td><td class="num">1,89%</td><td class="num">1,49%</td><td class="num up">+0,40 p.p.</td><td>Amostra pequena</td></tr>
+      <tr><td>1261 - FATURA BEM MAS O CAIXA NAO FECHA<br><span class="muted" style="font-size:12.5px">campanha 105</span></td><td class="num">R$ 51,91</td><td class="num">R$ 193,87</td><td class="num up">-73,2%</td><td class="num">R$ 59,56</td><td class="num">R$ 66,09</td><td class="num up">-9,9%</td><td class="num">1,32%</td><td class="num">1,07%</td><td class="num up">+0,25 p.p.</td><td>Saiu da fadiga</td></tr>
+      <tr><td>1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL<br><span class="muted" style="font-size:12.5px">campanha 105</span></td><td class="num">R$ 85,47</td><td class="num">R$ 73,65</td><td class="num down">+16,1%</td><td class="num">R$ 123,87</td><td class="num">R$ 114,72</td><td class="num down">+8,0%</td><td class="num">0,72%</td><td class="num">1,13%</td><td class="num down">-0,40 p.p.</td><td>Leilão e criativo, amostra curta</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Só entram aqui as peças com gasto nas duas janelas e volume que permita leitura. Peça com gasto
+  irrisório não tem variação legível e aparece no bloco da escada de troca como "esperar". A janela de 14 dias contém a
+  de 7, então a variação mede tendência e não dois períodos isolados.</p>
+  <div class="anom" style="margin-top:18px">
+    <div class="row"><b>📌 1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA] &middot; campanha 128</b>
+      <p>É o caso de fadiga de criativo da semana, e o mais relevante porque a peça leva 96,6% da campanha. O CPM
+      <b>caiu</b> 8,0%, de R$ 41,13 para R$ 37,85, ou seja a impressão ficou mais barata, e mesmo assim o CPMQL subiu
+      4,8%: o que piorou foi a atenção, com CTR de 1,72% para 1,56%. Leilão mais barato e menos clique é desgaste da peça.
+      A peça vende: a campanha fechou R$ 15.000 em 30/12 e ela é a única com volume, então o caminho é gancho novo ao
+      lado, não cortar o que está rodando.</p></div>
+    <div class="row"><b>📌 1294 - POR QUE TOMAM O MOUNJARO &middot; campanha 105</b>
+      <p>O CPMQL subiu 1,7%, mas não é a peça: o CPM subiu 3,8% e o CTR melhorou 0,19 p.p., de 1,78% para 1,97%. Atenção
+      em alta com impressão mais cara é leilão, não fadiga. Ela fez 1 venda de R$ 23.000 nesta janela, ROAS 12,99x, e
+      concentra 69,4% da verba da campanha.</p></div>
+    <div class="row"><b>✅ 1261 - FATURA BEM MAS O CAIXA NAO FECHA &middot; campanha 105</b>
+      <p>Saiu da fadiga apontada na semana passada: o CTR subiu de 1,07% para 1,32%, o CPM caiu 9,9% e voltaram 2 leads e
+      2 MQL com R$ 103,82, CPMQL de R$ 51,91. Ainda é gasto baixo para concluir, mas a direção inverteu sem troca de
+      peça.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><div class="label">Concentração de verba</div>
+    <h2>Quanto da campanha está em uma única peça</h2>
+    <p>Acima de 70% em um só criativo é risco estrutural: o dia em que a peça cansa, a campanha inteira cai junto, e o
+    orçamento por campanha não tem para onde mandar a verba.</p></div>
+  <div class="tablewrap"><table class="tb">
+    <thead><tr><th>Campanha</th><th>Investimento 7 dias</th><th>Peça que concentra</th><th>Gasto dela</th><th>% da campanha</th><th>Peças com gasto</th><th>Peças com 1% ou mais</th></tr></thead>
+    <tbody>
+      <tr><td>128 &middot; Plano 2027</td><td class="num">R$ 1.518,52</td><td>1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA]</td><td class="num">R$ 1.467,28</td><td class="num">96,6%</td><td class="num">5</td><td class="num">2</td></tr>
+      <tr><td>105 &middot; Legado Empresarial</td><td class="num">R$ 2.550,93</td><td>1294 - POR QUE TOMAM O MOUNJARO</td><td class="num">R$ 1.771,26</td><td class="num">69,4%</td><td class="num">7</td><td class="num">5</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><span>⚠️</span><div><b>A 128 está em 96,6% numa peça só, e ela é justamente a que está em fadiga</b>
+    <p>O 1319 leva R$ 1.467,28 dos R$ 1.518,52 da campanha, e as outras quatro peças somam R$ 51,24. O 1323 subiu de
+    R$ 20,67 para R$ 36,08 e trouxe 2 leads, mas nenhum MQL, então nenhuma das quatro tem volume para assumir se a
+    principal cair. A 105 ficou em 69,4%, logo abaixo do corte de 70% e subindo contra os 63,6% da semana passada. Não é
+    emergência do dia, é fragilidade de estrutura: a sugestão é pedir variações novas para a 128 agora, porque criativo
+    novo leva alguns dias para sair do aprendizado.</p></div></div>
+</section>
+<div class="band">ESCADA DE TROCA E RANKING</div>
+
+<section>
+  <div class="sec-head"><div class="label">Escada de troca de anúncio</div>
+    <h2>O que a escada diz de cada peça</h2>
+    <p>A escada para no primeiro gatilho e compara o CPMQL de cada peça contra a <b>meta de R$ 100 da BP de dezembro</b>.
+    A classificação da escada é diagnóstico de topo: quando a peça tem resultado comercial, o resultado comercial manda.</p></div>
+  <div class="esc">
+    <div class="card"><div class="top"><div class="nm">1264 - FATURAMENTO NAO E LUCRO REAL</div><span class="chip g">Vencedor</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 382,34 &middot; CPMQL 7 dias R$ 54,62</div>
+      <p>CPMQL de R$ 54,62, 45,4% abaixo da meta, melhorando contra os R$ 72,11 de 14 dias. <b>E tem fundo confirmado:</b>
+      1 venda de R$ 9.000 com data de ganho em 29/12, custo por venda de R$ 382,34 e ROAS de 23,54x com 15,0% da verba da
+      campanha. Vencedor de topo pela escada e vencedor de fato pelo comercial.</p></div>
+    <div class="card"><div class="top"><div class="nm">1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA]</div><span class="chip g">Vencedor de topo (provisório)</span></div>
+      <div class="muted" style="font-size:13px">campanha 128 &middot; gasto R$ 1.467,28 &middot; CPMQL 7 dias R$ 38,61</div>
+      <p>CPMQL de R$ 38,61, 61,4% abaixo da meta. Vencedor de topo pela escada, mas <b>provisório</b>: o fundo de funil da
+      128 não é atribuível por peça porque os negócios estão 100% sem utm_term. Atenção: é a peça em fadiga de criativo,
+      com CTR caindo e CPM em queda.</p></div>
+    <div class="card"><div class="top"><div class="nm">1294 - POR QUE TOMAM O MOUNJARO</div><span class="chip a">Monitorar 1 semana</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 1.771,26 &middot; CPMQL 7 dias R$ 110,70</div>
+      <p>CPMQL de R$ 110,70, entre 1x e 1,5x a meta: monitorar, terceira semana seguida nessa faixa. Vendeu R$ 23.000 em
+      28/12, ROAS 12,99x, e é a única peça da 105 que gerou reunião na semana, com 3 marcadas. O encarecimento é de
+      leilão, não de peça.</p></div>
+    <div class="card"><div class="top"><div class="nm">1202 - FATURAR ALTO NAO SIGNIFICA TER LUCRO</div><span class="chip n">Esperar</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 189,72 &middot; CPMQL 7 dias R$ 189,72</div>
+      <p>Gasto abaixo de 3x a meta, que são R$ 300: a escada para no primeiro gatilho e manda esperar. 1 lead e 1 MQL na
+      semana, sem leitura possível.</p></div>
+    <div class="card"><div class="top"><div class="nm">1261 - FATURA BEM MAS O CAIXA NAO FECHA</div><span class="chip n">Esperar</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 103,82 &middot; CPMQL 7 dias R$ 51,91</div>
+      <p>Gasto abaixo de 3x a meta. CPMQL de R$ 51,91 com 2 MQL, recuperando da fadiga da semana passada. Merece verba
+      para confirmar.</p></div>
+    <div class="card"><div class="top"><div class="nm">1295 - VOCE DOMINA SEU PRODUTO MAS QUEM DOMINA O FINANCEIRO E O COMERCIAL</div><span class="chip n">Esperar</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 85,47 &middot; CPMQL 7 dias R$ 85,47</div>
+      <p>Gasto abaixo de 3x a meta. CTR caiu 0,40 p.p. e o CPM é o mais caro entre as peças com volume, mas com R$ 85,47
+      não há leitura: o gasto caiu 59,1% contra a semana anterior.</p></div>
+    <div class="card"><div class="top"><div class="nm">1293 - IMPOSTO DIRETO DO SEU CAIXA</div><span class="chip n">Esperar</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 12,37 &middot; CPMQL 7 dias R$ 12,37</div>
+      <p>Gasto de R$ 12,37 e 56 impressões. O CPMQL de R$ 12,37 é ruído de amostra, não eficiência.</p></div>
+    <div class="card"><div class="top"><div class="nm">1263 - O SEU NEGOCIO TRABALHA PRA VOCE OU PARA O BANCO</div><span class="chip n">Esperar</span></div>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; gasto R$ 5,95 &middot; CPMQL 7 dias -</div>
+      <p>Gasto de R$ 5,95, 42 impressões e zero clique. Volume pequeno demais para condenar a peça.</p></div>
+    <div class="card"><div class="top"><div class="nm">1323 - EM 2027 ISSO VAI SAIR CARO</div><span class="chip n">Esperar, em aprendizagem</span></div>
+      <div class="muted" style="font-size:13px">campanha 128 &middot; gasto R$ 36,08 &middot; CPMQL 7 dias -</div>
+      <p>Gasto abaixo de 3x a meta. 2 leads e nenhum MQL nesta semana, 1 MQL em 14 dias. Em aprendizagem desde 06/12.</p></div>
+    <div class="card"><div class="top"><div class="nm">1320 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [ALEX]</div><span class="chip n">Esperar, em aprendizagem</span></div>
+      <div class="muted" style="font-size:13px">campanha 128 &middot; gasto R$ 8,18 &middot; CPMQL 7 dias -</div>
+      <p>Gasto de R$ 8,18 e 278 impressões. Em aprendizagem, sem leitura possível.</p></div>
+    <div class="card"><div class="top"><div class="nm">1322 - EMPRESAS FECHARAM AS PORTAS</div><span class="chip n">Esperar, em aprendizagem</span></div>
+      <div class="muted" style="font-size:13px">campanha 128 &middot; gasto R$ 4,35 &middot; CPMQL 7 dias -</div>
+      <p>Gasto de R$ 4,35 e 88 impressões. Em aprendizagem, sem leitura possível.</p></div>
+    <div class="card"><div class="top"><div class="nm">1321 - O QUE ACONTECEU COM AS GIGANTES</div><span class="chip n">Esperar, em aprendizagem</span></div>
+      <div class="muted" style="font-size:13px">campanha 128 &middot; gasto R$ 2,63 &middot; CPMQL 7 dias -</div>
+      <p>Gasto de R$ 2,63, 40 impressões e zero clique. Ruído puro.</p></div>
+  </div>
+  <p class="note">Peça nova em aprendizagem pode ficar acima de R$ 100 nos primeiros dias sem ser classificada como ruim:
+  1320, 1321, 1322 e 1323 entraram em 06/12 e seguem sem verba suficiente para julgamento, então ficam separadas da
+  classificação definitiva.</p>
+</section>
+<section>
+  <div class="sec-head"><div class="label">Ranking final</div>
+    <h2>Quem vence pelo que importa: custo por venda e ROAS</h2>
+    <p>Vencedor não se elege por métrica de topo. O ranking é por custo por venda e ROAS, com venda contada por data de
+    ganho do negócio no Pipedrive e atribuída pelo utm_term.</p></div>
+  <div class="rank" style="margin-top:16px">
+    <div class="rk"><div class="pos num">1</div><div>
+      <h3>1264 - FATURAMENTO NAO E LUCRO REAL</h3>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; janela de 7 dias</div>
+      <div class="mm"><div>Custo por venda<b class="num">R$ 382,34</b></div><div>ROAS<b class="num">23,54x</b></div>
+      <div>Vendas<b class="num">1</b></div><div>Faturamento<b class="num">R$ 9.000,00</b></div><div>Gasto<b class="num">R$ 382,34</b></div></div>
+      <p>Melhor custo por venda e melhor ROAS do escopo, com 15,0% da verba da campanha. O topo acompanha: CPMQL de
+      R$ 54,62, 45,4% abaixo da meta, e CTR estável. Amostra de 1 venda na semana, então o valor exato não é previsão,
+      mas é a terceira semana seguida em que a peça aparece no fundo do funil.</p></div></div>
+    <div class="rk"><div class="pos num">2</div><div>
+      <h3>1294 - POR QUE TOMAM O MOUNJARO</h3>
+      <div class="muted" style="font-size:13px">campanha 105 &middot; janela de 7 dias</div>
+      <div class="mm"><div>Custo por venda<b class="num">R$ 1.771,26</b></div><div>ROAS<b class="num">12,99x</b></div>
+      <div>Vendas<b class="num">1</b></div><div>Faturamento<b class="num">R$ 23.000,00</b></div><div>Gasto<b class="num">R$ 1.771,26</b></div></div>
+      <p>Maior faturamento absoluto da semana e a peça de maior volume do escopo: 24 leads, 16 MQL e as 3 reuniões
+      marcadas da 105. Custo por venda 4,6 vezes o do 1264, porque ela carrega 69,4% da verba. CPMQL de R$ 110,70 pede
+      monitoramento, mas o encarecimento é de leilão.</p></div></div>
+    <div class="rk"><div class="pos num">3</div><div>
+      <h3>1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA]</h3>
+      <div class="muted" style="font-size:13px">campanha 128 &middot; provisório, sem fundo atribuível por peça</div>
+      <div class="mm"><div>Custo por venda<b class="num">-</b></div><div>ROAS<b class="num">-</b></div>
+      <div>Vendas<b class="num">-</b></div><div>Faturamento<b class="num">-</b></div><div>Gasto<b class="num">R$ 1.467,28</b></div></div>
+      <p>Melhor topo de funil do escopo por larga margem: R$ 38,61 de CPMQL contra meta de R$ 100. A campanha fechou a
+      primeira venda dela, R$ 15.000 em 30/12, com custo por venda de R$ 1.518,52 e ROAS de 9,88x no nível de campanha,
+      mas o negócio veio sem utm_term, então não dá para creditar a peça. Enquanto só houver topo atribuível, a posição é
+      provisória.</p></div></div>
+  </div>
+  <div class="callout"><span>⚠️</span><div><b>Ruído de amostra, para não confundir com vencedor</b>
+    <p>O 1293 aparece com CPMQL de R$ 12,37 e o 1261 com R$ 51,91: são 1 MQL com R$ 12,37 de gasto e 2 MQL com R$ 103,82.
+    Número bom com gasto irrisório não é eficiência, é amostra pequena, e por isso nenhum dos dois entra no ranking nem
+    vira recomendação de escala. O ROAS de 23,54x do 1264 também tem amostra curta, mas vem de gasto acima do corte de 3x
+    a meta e se repete em janelas sucessivas, por isso entra como sinal.</p></div></div>
+</section>
+<section>
+  <div class="sec-head"><div class="label">Próximos passos</div>
+    <h2>Para onde vai a verba na semana que vem</h2>
+    <p>Tudo aqui é sugestão de mídia. Nenhuma alteração de campanha, verba, público ou anúncio foi executada.</p></div>
+  <div class="actions">
+    <div class="act"><div class="n r">1</div><div><div class="when">Hoje</div>
+      <h3>Escalar o 1264 - FATURAMENTO NAO E LUCRO REAL</h3>
+      <p>Melhor custo por venda do escopo com 15,0% da verba.</p></div></div>
+    <div class="act"><div class="n r">2</div><div><div class="when">Hoje</div>
+      <h3>Subir gancho novo do 1319 - QUANTO A REFORMA VAI TIRAR DO SEU CAIXA [IA]</h3>
+      <p>CTR caindo com CPM em queda: fadiga de criativo.</p></div></div>
+    <div class="act"><div class="n a">3</div><div><div class="when">Esta semana</div>
+      <h3>Pedir peças novas para a 128</h3>
+      <p>96,6% da verba em um criativo só.</p></div></div>
+    <div class="act"><div class="n a">4</div><div><div class="when">Esta semana</div>
+      <h3>Levar ao comercial o estoque de MQL</h3>
+      <p>66 MQL viraram 7 reuniões, 10,6% contra 18,2%.</p></div></div>
+    <div class="act"><div class="n b">5</div><div><div class="when">Esta semana</div>
+      <h3>Corrigir o utm_term no fluxo do Plano 2027</h3>
+      <p>Os 14 negócios do funil seguem sem o campo.</p></div></div>
+  </div>
+</section>
+
+<div class="interno">
+  <span>🔒</span>
+  <div><b>Documento interno da Legacy.</b> Contém investimento, faturamento, vendas e desempenho
+  por criativo. O link abre sem login: não encaminhe para fora da empresa.</div>
+</div>
+
+<footer class="note">
+  <p><b>Período:</b> janela de 7 dias de 25/12 a 31/12/2026, comparada com a janela de 14 dias de 18/12 a 31/12/2026.
+  A janela de "7 dias anteriores" é o recorte de 18/12 a 24/12/2026.</p>
+  <p><b>Publicado em:</b> 01/01/2027 pela Aiyka, agente de Marketing e Tráfego Pago da Legacy.</p>
+  <p><b>Fontes:</b> investimento, impressões, CPM e CTR da API da Meta Ads (conta act_746137414111847, Graph v21.0,
+  nível de anúncio, leitura em 01/01/2027). Lead e MQL da planilha Base de Dados Form (campanha 105) e da planilha
+  Fluxo Nina - Plano 2027 (campanha 128), contados lead a lead e atribuídos por utm_term, com filtro de mídia por
+  utm_source igual a facebook. Reunião marcada e reunião realizada do Pipedrive (pipeline 2 FUNIL LEGADO, etapas 9 e 10),
+  contadas por entrada na etapa no histórico de mudanças do negócio, com filtro aplicado antes da busca: 1.789 negócios
+  do pipeline 2 com última atividade, atualização ou ganho no recorte, dos quais 892 com utm_campaign de 105 ou 128.
+  Venda e faturamento do Pipedrive por data de ganho (won_time), valor do campo Valor do negócio. Nome de cada peça
+  conferido na aba Nomenclatura da planilha de controle de ads, coluna K, trecho depois do último hífen.</p>
+  <p><b>Metas:</b> aba "Dez/26 - Inbound total" da BP 2026 (planilha 177RHFVXcz), lida em 01/01/2027: investimento
+  R$ 45.000, CPMQL R$ 100, MQL 450 e faturamento inbound R$ 112.000. A escada de troca compara o CPMQL de cada peça
+  contra os R$ 100 da BP. A meta de ROAS foi removida da aba pelo Paim e não é usada.</p>
+  <p><b>Recorte:</b> só mídia paga das campanhas de captação inbound com [CAD] na nomenclatura e gasto maior que zero na
+  janela, selecionadas na hora pela API. Campanhas de tráfego para perfil ([TRA]), lançamento, orgânico, indicação e Quiz
+  ficam fora. Nenhum dado pessoal de lead foi lido: apenas etapa, data, valor e UTM, sempre agregados. Recomendação de
+  troca ou escala é sugestão, nunca execução.</p>
+</footer>
+</div>
+</body>
+</html>
